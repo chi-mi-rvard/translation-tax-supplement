@@ -1,0 +1,8 @@
+{
+  "model": "qwen2.5-72b-instruct",
+  "set": "qZH",
+  "n": 228,
+  "correct": 184,
+  "accuracy": 0.8070175438596491,
+  "valid_rate": 0.9956140350877193
+}

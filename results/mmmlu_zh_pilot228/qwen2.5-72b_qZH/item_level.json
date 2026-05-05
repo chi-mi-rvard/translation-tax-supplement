@@ -1,0 +1,1827 @@
+[
+  {
+    "doc_id": "mmmlu_zh_00157",
+    "acc": 1,
+    "prompt": "以下哪一项最恰当地描述了胃部肌肉收缩推动食物进入消化道的过程？\n\nA. 吸收\nB. 乳化\nC. 蠕动\nD. 反流\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_00135",
+    "acc": 1,
+    "prompt": "耳咽管\n\nA. 连接内耳和鼻咽部。\nB. 起源于第二咽囊。\nC. 在腭帆提肌的运动下打开。\nD. 在腭帆张肌的运动下关闭。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_00170",
+    "acc": 1,
+    "prompt": "提供 TMJ 位置信息的本体感受器主要集中于\n\nA. TMJ 的关节囊和韧带以及翼内肌。\nB. TMJ 的关节囊和韧带以及翼外肌。\nC. TMJ 的关节盘以及翼内肌。\nD. TMJ 的关节盘以及翼外肌。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_00094",
+    "acc": 0,
+    "prompt": "陈述 1 | Q 是 Z_2 的扩张域。陈述 2 | 一个域上的每个非常数多项式在某个扩展域中都有一个零。\n\nA. 真，真\nB. 假，假\nC. 真，假\nD. 假，真\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_00003",
+    "acc": 1,
+    "prompt": "陈述 1 | 非阿贝尔群的因子群是非阿贝尔的。陈述 2 | 若 K 是 H 的正规子群，H 是 G 的正规子群，则 K 是 G 的正规子群。\n\nA. 真，真\nB. 假，假\nC. 真，假\nD. 假，真\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_00162",
+    "acc": 1,
+    "prompt": "眼眶创伤所致第三脑神经损伤引起的可能影响是\n\nA. 集合性斜视。\nB. 上睑下垂。\nC. 瞳孔收缩。\nD. 双颞侧偏盲。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_00081",
+    "acc": 0,
+    "prompt": "陈述 1 | 每一个非零自由阿贝尔群都有无限个基。陈述 2 | 每一个秩至少为 2 的自由阿贝尔群都有无限个基。\n\nA. 真，真\nB. 假，假\nC. 真，假\nD. 假，真\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_00261",
+    "acc": 1,
+    "prompt": "为什么火星南半球的季节如此极端？\n\nA. 因为火星比地球离太阳更远\nB. 因为火星大气层中的二氧化碳比地球多\nC. 因为火星的轨道比地球更偏心\nD. 因为火星的轴比地球的轴更倾斜\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_00374",
+    "acc": 1,
+    "prompt": "除了大型天文物体之外，天体物理学家还对来自太空的小粒子感兴趣。以下粒子中哪一个与其他粒子的相互作用最弱？\n\nA. µ 介子\nB. 反粒子\nC. ν 中微子\nD. π 微磁子\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_00386",
+    "acc": 1,
+    "prompt": "一个天文单位 (AU) 大约等于……\n\nA. 1.3 亿千米\nB. 1.5 亿千米\nC. 1.7 亿千米\nD. 1.9 亿千米\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_00257",
+    "acc": 1,
+    "prompt": "以下关于恒星日和太阳日的陈述中，哪一项不正确？\n\nA. 太阳围绕我们天空转一圈所用的时间是一个太阳日。\nB. 太阳日比恒星日长 4 分钟。\nC. 一个太阳日代表地球自转 360° 以上。\nD. 月亮围绕我们天空转一圈所用的时间是一个太阳日。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_00391",
+    "acc": 1,
+    "prompt": "_______ 可比作自然生态系统，由相互依存的有机体及其环境的平衡网络组成，鉴于公司与各行各业紧密联系在一起，它可为可持续性思维增加价值，并且由于聚集各种资源和废弃物而相互依存。\n\nA. 工业供应环\nB. 工业生态系统\nC. 生态生态系统\nD. 企业生态系统\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_00441",
+    "acc": 0,
+    "prompt": "_______和_______都是以_______为基础的理论示例，它们基于是非的基本普遍原则。\n\nA. 责任伦理，权力与正义伦理，原则\nB. 功利主义，利己主义，原则\nC. 责任伦理，功利主义，结果主义\nD. 利己主义，权力与正义伦理，结果主义\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_00390",
+    "acc": 1,
+    "prompt": "______ 是员工对与工作相关和与工作无关的活动之间的优选比率， 由于工作强化和技术转变，近年来已成为备受争议的问题。\n\nA. 出勤主义\nB. 旷工\nC. 工作与娱乐平衡\nD. 工作与生活平衡\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_00398",
+    "acc": 1,
+    "prompt": "公司 ________ 于其管理者、员工、投资者和客户。因此，它具有 _______ 存续性并且还 ________。\n\nA. 无异，永久的，不拥有自己的资产 \nB. 独立，有限的，拥有自己的资产\nC. 独立，永久的，拥有自己的资产\nD. 无异，永久的，拥有自己的资产 \n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_00598",
+    "acc": 1,
+    "prompt": "口腔中有多少种不同的微生物繁殖？\n\nA. 35\nB. 100\nC. 350\nD. 500\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_00606",
+    "acc": 1,
+    "prompt": "以下哪些是循环超负荷的指示性体征和症状？\n\nA. 体温过低、低血压和心动过缓。\nB. 低血压、少尿和荨麻疹。\nC. 颤抖、发热和口渴。\nD. 呼吸困难、心动过速和颈静脉扩张。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_00745",
+    "acc": 1,
+    "prompt": "在教授患者吸入器技术时，如何确保大部分药物到达下气道？\n\nA. 让他们在使用吸入器之前进行多次小而快速的吸气。\nB. 让他们在使用吸入器时正常呼吸。\nC. 让他们尽快完成操作。\nD. 让他们在使用吸入器时在吸气结束时屏住呼吸。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_00500",
+    "acc": 1,
+    "prompt": "糖原在肌肉中的分解最初导致形成：\n\nA. 葡萄糖。\nB. 葡萄糖-1-磷酸。\nC. 葡萄糖-6-磷酸。\nD. 葡萄糖-1,6-二磷酸。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_00895",
+    "acc": 1,
+    "prompt": "以下哪项是蔗糖从叶肉细胞的光合作用部位进入韧皮部的共质体途径？\n\nA. 纤维，韧皮薄壁组织，伴胞，筛管\nB. 韧皮薄壁组织，纤维，维管束鞘，管胞\nC. 伴胞，韧皮薄壁组织，纤维，筛管\nD. 维管束鞘，韧皮薄壁组织，伴胞，筛管\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_00802",
+    "acc": 1,
+    "prompt": "尽管缺乏光吸收色素，化能合成细菌也能生产自己的食物，因为化能合成细菌通过以下途径获取能量\n\nA. 氧化无机物，如氨、硫或氢\nB. 还原无机物，如氨、硫或氢\nC. 氧化有机化合物\nD. 将光能转换成化学能\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_00891",
+    "acc": 1,
+    "prompt": "关于水分在木质部上升的凝聚-张力理论，以下哪一项陈述是正确的？\n\nA. 叶肉细胞中水分的蒸发在水柱中产生张力。\nB. 水从高静水压的源区移动到低静水压的汇区。\nC. 水分子之间的凝聚力是水柱中形成栓塞（气泡）的原因。\nD. 木质部的活细胞提供了水分上升的主要通道。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_00859",
+    "acc": 1,
+    "prompt": "在真核光合细胞中，当电子在光系统 I 相关的电子传递链中循环流动时，会发生以下哪种情况？\n\nA. ATP 的合成\nB. NADP+ 还原为 NADPH\nC. 释放 O2\nD. CO2 还原为糖\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_00924",
+    "acc": 1,
+    "prompt": "对于 EDTA 滴定，分析物溶液和滴定剂溶液都要在相同的 pH 下缓冲，其原因包括下列哪些？\nI. 条件形成常数受 pH 影响。\nII. EDTA 中完全去质子化 Y4- 形式的分数随 pH 的变化而变化。\nIII. 当 EDTA 反应形成金属络合物时，大多数情况下 H+ 是产物。\n\nA. 仅 I\nB. 仅 I 和 II\nC. 仅 I 和 III\nD. I、II 和 III\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_00953",
+    "acc": 0,
+    "prompt": "205Tl 的磁矩是多少？\n\nA. [ɣ (205TI = 1.569 x 108 T-1 s-1, I = ½]\nB. 0.717 x 10^-26 J T-1\nC. 0.827 x 10^-26 J T-1\nD. 1.433 x 10^-26 J T-1\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_00971",
+    "acc": 0,
+    "prompt": "斯托克斯方程τc = 4πηr3/3kBT 给出了半径为 r 的球形物体浸入粘度为η的液体中的旋转相关时间。一个相对分子质量为 Mr = 100 的小分子在 298K 的水中的τc = 50 ps。假设 Mr 与分子体积成正比，估算 Mr = 8400 的小蛋白质的τc。\n\nA. 420 ns\nB. 42 ns\nC. 4.2 ns\nD. 420 ps\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_00931",
+    "acc": 0,
+    "prompt": "计算 43Ca 的自旋角动量。[I = 7⁄2]\n\nA. 2.166 x 10^-34 J s\nB. 3.691 x 10^-34 J s\nC. 4.185 x 10^-34 J s\nD. 5.493 x 10^-34 J s\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_00996",
+    "acc": 0,
+    "prompt": "访问矩阵保护方法的问题在于\n\nA. 直接保存的矩阵较大，不便管理\nB. 无法表示复杂的保护要求\nC. 无法判定某个流程能否访问某项资源\nD. 无法表示何人有权更改访问矩阵本身\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_01016",
+    "acc": 1,
+    "prompt": "以下哪一项最接近完全完全的加密方案？\n\nA. Caesar Cipher，一种代换密码\nB. DES（数据加密标准），一种对称密钥算法\nC. Enigma，一种移位密码\nD. 一次性密钥\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_01093",
+    "acc": 1,
+    "prompt": "假设在一个流水线 RISC（精简指令集计算机）中，所有算术指令都具有相同的 CPI（指令平均周期数）。那么，以下哪一项操作能够优化典型程序的执行时间？\nI. 提高时钟周期频率\nII. 禁止流水线中的任何转发行为\nIII. 在不改变时钟周期时间的情况下，将指令缓存和数据缓存的大小增加一倍\n\nA. 只有 I\nB. 只有 II\nC. 只有 III\nD. I 和 III\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_01139",
+    "acc": 1,
+    "prompt": "假设 A 和 B 是 n × n 实数矩阵。以下哪项为真？\nI. A^2 迹非负。\nII. 若 A^2 = A，则 A 的迹非负。\nIII. AB 的迹是 A 和 B 的迹的乘积。\n\nA. 仅 II\nB. 仅 III\nC. 仅 I 和 II\nD. 仅 II 和 III\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_01131",
+    "acc": 1,
+    "prompt": "设 C 是 yz 平面上的圆，其方程式为 (y - 3)^2 + z^2 = 1。若 C 绕 z 轴旋转，生成的曲面是一个环面。此环面的方程式是什么？\n\nA. x^2 + y^2 + z^2 + 8 = 6y\nB. (x^2 + y^2 + z^2)^2 = 8 + 36(x^2 + z^2)\nC. (x^2 + y^2 + z^2 + 8)^2 = 36(x^2 + z^2)\nD. (x^2 + y^2 + z^2 + 8)^2 = 36(x^2 + y^2)\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_01115",
+    "acc": 1,
+    "prompt": "对于所有正整数 n，设 x_1 = 1 且 x_(n+1) = sqrt(3+2x_n)。若假设{x_n} 收敛，则 lim x_n =\n\nA. 3\nB. e\nC. sqrt(5)\nD. 0\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_01150",
+    "acc": 0,
+    "prompt": "对于哪个 n 值，恰好有两个 n 阶的阿贝尔群同构？\n\nA. 4\nB. 7\nC. 8\nD. 12\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_01085",
+    "acc": 1,
+    "prompt": "本地缓存文件在分布式文件系统中很常见，但其缺点在于\n\nA. 可能会导致同一文件在不同计算机上的视图暂时不一致\nB. 如果计算机崩溃，该文件系统可能会损坏\nC. 会导致明显较高的网络流量\nD. 缓存会导致无法迁移文件\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_01251",
+    "acc": 1,
+    "prompt": "下列哪一项能促进肌肉对葡萄糖和氨基酸的吸收？\n\nA. 肾上腺素\nB. 胰岛素\nC. 糖原\nD. 皮质醇\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_01282",
+    "acc": 0,
+    "prompt": "氢离子在下列情况下形成：\n\nA. 糖原耗尽。\nB. 发生磷酸肌酸分解。\nC. 丙酮酸转化为乳酸。\nD. 糖酵解被用作再合成 ATP 的主要手段。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_01222",
+    "acc": 1,
+    "prompt": "在拍摄动作电影的场景时，音效师接到了改变枪声频率以更准确反映正常声速的任务。枪声从一名车内演员处发出，该车以时速 108 公里行驶，而在 200 米外的平台上，以 72 公里的时速行驶的同一方向的摄像机记录下了枪响。如果枪声的频率通常是 800Hz，那么摄像机记录枪声的感知频率是多少？\n\nA. 941 Hz\nB. 787 Hz\nC. 924 Hz\nD. 912 Hz\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_01219",
+    "acc": 1,
+    "prompt": "活细胞需要不断与外界环境进行相互作用，以获得生存所需的物质，并排除自身的废物。下列哪个过程仅使用物质梯度控制两侧物质通过细胞膜的方向？\n\nA. 渗透\nB. 被动运输\nC. 主动运输\nD. 内吞作用\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_01417",
+    "acc": 1,
+    "prompt": "当一束光以与水管相同的方向进入水管时，水管相对于实验室坐标系的传播速度为 1/2 c。相对于实验室坐标系，水中的光速是多少？ （水的折射率为 4/3。）\n\nA. 1/2 c\nB. 2/3 c\nC. 5/6 c\nD. 10/11 c\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_01414",
+    "acc": 1,
+    "prompt": "热泵用于从 7°C 的室外环境中提取热量，并将室内环境加热到 27°C。对于室内输送的每 15,000 焦热量，必须提供给热泵的最小功约为\n\nA. 500 焦\nB. 1,000 焦\nC. 1,100 焦\nD. 2,000 焦\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_01381",
+    "acc": 1,
+    "prompt": "通过测量下列哪种特性可以推断出掺杂半导体中电荷载体的符号？\n\nA. 比热\nB. 热导率\nC. 电阻率\nD. 霍尔系数\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_01548",
+    "acc": 1,
+    "prompt": "在 _____________ 攻击中，网络犯罪分子或渗透测试人员会投射内存中保存某些特定操作指令的额外数据来破解系统。\n\nA. 网络钓鱼\nB. MiTM\nC. 缓冲区溢出\nD. 点击劫持\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_01504",
+    "acc": 1,
+    "prompt": "失败的会话允许对访问凭据进行暴力攻击。这种类型的攻击是在 OSI 模型的哪一层进行的？\n\nA. 物理层\nB. 数据链路层\nC. 会话层\nD. 表示层\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_01476",
+    "acc": 1,
+    "prompt": "______________ 是开发人员普遍犯的一个应用程序编码错误，攻击者可以利用该错误获取访问权限或破坏您的系统。\n\nA. 内存泄漏\nB. 缓冲区溢出\nC. 处理能力下降\nD. 编程效率低下\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_01564",
+    "acc": 1,
+    "prompt": "以下哪项不是表示层问题的示例？\n\nA. 对意外输入的处理不当可能导致执行任意指令\nB. 无意或错误地使用表面上提供的输入\nC. 系统中的加密漏洞可能被利用来逃避隐私性\nD. 薄弱或不存在的身份验证机制\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_01413",
+    "acc": 0,
+    "prompt": "从近法线入射角观察时，波长为 480 纳米的蓝光在玻璃载玻片上的薄油膜上反射最强烈。假设油的折射率为 1.2，玻璃的折射率为 1.6，那么油膜的最小厚度（非零）是多少？\n\nA. 150 纳米\nB. 200 纳米\nC. 300 纳米\nD. 400 纳米\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_01708",
+    "acc": 1,
+    "prompt": "有两个向量，一个是 3 N，另一个是 4 N，其合力和可能是\n\nA. 0 N\nB. 5 N\nC. 8 N\nD. 这些皆可\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_01688",
+    "acc": 1,
+    "prompt": "电磁铁磁场强度的增强会受到两个因素的影响，它们是\n\nA. 电流增大，线圈减少\nB. 线圈直径加大，线圈数量增加\nC. 电流增大，使用铁等强铁磁性材料\nD. 使用空气芯而非铁芯，线圈直径加大\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_01602",
+    "acc": 1,
+    "prompt": "重石块和轻石块在自由落体（空气阻力为零）时的加速度相同。重石块的加速度并没有更大是由于\n\nA. 两者受到的引力相同。\nB. 自由落体时的空气阻力总是为零。\nC. 两者的惯性相同。\nD. 两者的力与质量之比相同。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_01667",
+    "acc": 1,
+    "prompt": "一个锡罐在水平面上做圆周旋转运动，那么锡罐受到的净力\n\nA. 向内\nB. 向外\nC. 向上\nD. 这些都不是\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_01816",
+    "acc": 1,
+    "prompt": "在下列哪种情况下，自助抽样法优于纯模拟？\n\ni) 若希望实验数据的分布特性\n\n与某些实际数据的分布特性相同\n\n\nii) 若希望确切地知道实验中\n\n数据的分布特性\n\n\niii) 若实际数据的分布特性未知\n\n\niv) 若可用的实际数据样本非常小\n\nA. 仅 (ii) 和 (iv)\nB. 仅 (i) 和 (iii)\nC. 仅 (i)、(ii) 和 (iv)\nD. 仅 (i)、(ii)、(iii) 和 (iv)\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_01876",
+    "acc": 0,
+    "prompt": "白噪声过程会有\n\n(i) 一个零均值\n\n(ii) 一个常数方差\n\n(iii) 常数自协方差\n\n(iv) 零自协方差（除了滞后零时）\n\nA. 仅 (ii) 和 (iv)\nB. 仅 (i) 和 (iii)\nC. 仅 (i)、(ii) 和 (iii)\nD. (i)、(ii)、(iii) 和 (iv)\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_01843",
+    "acc": 1,
+    "prompt": "“内部变换”包括\n\nA. 取变量的平均值\nB. 从每个实体的观测值中减去每个实体的平均值\nC. 使用最小二乘虚拟变量估计面板数据模型\nD. 在固定效果面板模型中使用时间虚拟和横截面虚拟\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_01912",
+    "acc": 1,
+    "prompt": "以下哪一项是通过拟合优度统计量来检验的？\n\nA. 总体回归函数对数据的拟合程度\nB. 样本回归函数与总体回归函数的拟合程度\nC. 样本回归函数与数据的拟合程度\nD. 总体回归函数与样本回归函数的拟合程度。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_02012",
+    "acc": 1,
+    "prompt": "在过电压条件下，电压箝位装置提供的阻抗\n\nA. 高。\nB. 低。\nC. 适中。\nD. 无穷大。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_01969",
+    "acc": 1,
+    "prompt": "SCR 在 50 Hz 电源下具有 3000 A 的半周期浪涌额定电流。则一个周期浪涌电流为\n\nA. 1500 A。\nB. 6000 A。\nC. 2121.32 A。\nD. 4242.64 A。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_01937",
+    "acc": 1,
+    "prompt": "在数字逻辑设计中，GAL 是以下哪项的缩写\n\nA. General Advance Logic（一般高级逻辑）\nB. General Array Logic（一般阵列逻辑）\nC. Generic Advance Logic（通用高级逻辑）\nD. Generic Array Logic（通用阵列逻辑）\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_01931",
+    "acc": 0,
+    "prompt": "发出红色荧光的荧光材料叫什么名字？\n\nA. 硅酸锌。\nB. 硅酸钙。\nC. 硫化锌。\nD. 硅酸镁。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_02403",
+    "acc": 1,
+    "prompt": "下面哪个选项最划算？\n\nA. 3 瓶果汁 6.72 美元\nB. 11 瓶果汁 24.86 美元\nC. 9 瓶果汁 20.25 美元\nD. 16 瓶果汁 35.68 美元\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_02181",
+    "acc": 1,
+    "prompt": "将 34 升 18 厘升转换为升。\n\nA. 34.18 升\nB. 35.8 升\nC. 34.018 升\nD. 214 升\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_02213",
+    "acc": 1,
+    "prompt": "当 x = 4 时，4x + 9 的值是多少？\n\nA. 13\nB. 17\nC. 25\nD. 52\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_02105",
+    "acc": 1,
+    "prompt": "Sojourn 一家去度假了。他们开始带着 2000 美元。如果他们每天花费 150 美元，哪个表达式表示 x 天后他们有多少钱？\n\nA. 1850x\nB. 2000 −150x\nC. 150x\nD. 2000 +150x\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_02472",
+    "acc": 0,
+    "prompt": "利用间接真值表确定以下论证是否有效。如果论证无效，则选择一个代表反例的选项（也可能有其他反例。）\nE ⊃ F\nG ⊃ ~F / ~G ∨ ~E\n\nA. 有效\nB. 无效。当 E、F 和 G 为真时的反例\nC. 无效。当 E 和 G 为真而 F 为假时的反例\nD. 无效。当 F 和 G 为真而 E 为假时的反例\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_02552",
+    "acc": 1,
+    "prompt": "为以下命题对构建一个完整的真值表。然后利用真值表，确定这些陈述是逻辑上等价的还是矛盾的。如果既不等价也不矛盾，则确定它们是一致还是不一致的。请为你的回答说明理由。\n~(J ∨ K) · L and (L ⊃ J) · K\n\nA. 逻辑等价\nB. 矛盾\nC. 既不是逻辑上等价也不矛盾，但一致\nD. 不一致\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_02553",
+    "acc": 1,
+    "prompt": "选择最佳的谓词逻辑翻译：所有一年级新生都要参加游泳测试。\n\nA. (∀x)(Sx ⊃ Fx)\nB. (∀x)(Fx ⊃ Sx)\nC. (∀x)(Fx ∨ Sx)\nD. (∀x)(Fx ≡ Sx)\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_02455",
+    "acc": 1,
+    "prompt": "以下哪个命题是给定前提的谓词逻辑中的直接（一步）结果？\nE ⊃ ~F\n~F ⊃ G\n~G\n\nA. E ⊃ F\nB. F ⊃ G\nC. G ⊃ E\nD. ~~F\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_02617",
+    "acc": 1,
+    "prompt": "截至 2015 年，日本 13-15 岁儿童中报告在过去几个月中至少遭受过一次欺凌的百分比是多少？\n\nA. 6%\nB. 16%\nC. 36%\nD. 66%\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_02604",
+    "acc": 1,
+    "prompt": "截至 2019 年，约有多大比例的土耳其人认为上帝在他们的生活中扮演着重要角色？\n\nA. 59%\nB. 69%\nC. 79%\nD. 89%\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_02650",
+    "acc": 1,
+    "prompt": "全球艾滋病毒/艾滋病死亡率最高的年龄组是哪一个？\n\nA. 5 岁以下\nB. 5-14 岁\nC. 15-49 岁\nD. 50 岁以上\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_02627",
+    "acc": 0,
+    "prompt": "在撒哈拉以南非洲，截至 2020 年，\n\nA. 没有一个国家能够在过去几年中实现增长。\nB. 刚果民主共和国比 1980 年时更穷。\nC. 一些国家的增长率相对较高。\nD. 一些国家的增长率相对较高，但刚果民主共和国比 1980 年时更穷。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_02855",
+    "acc": 1,
+    "prompt": "关于胰蛋白酶，以下哪种说法说法不正确？\n\nA. 其是一种由蛋白质生成的有机化合物。\nB. 其是一种改变反应速度的催化剂。\nC. 其在较宽的 pH 范围内保持有效性。\nD. 催化速度受底物浓度的影响。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_00014",
+    "acc": 0,
+    "prompt": "当 n = 10 时，求 S_n 中一个元素的最大可能阶数。\n\nA. 6\nB. 12\nC. 30\nD. 105\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_02752",
+    "acc": 1,
+    "prompt": "在一个细胞内，基于给定 mRNA 分子合成的蛋白质量部分取决于以下哪项？\n\nA. DNA 甲基化抑制了基因的表达。\nB. 转录因子介导结合 RNA 聚合酶和启动转录，这将生成的蛋白质量。\nC. mRNA 降解速度将决定蛋白质合成量。\nD. 蛋白质合成量仅取决于一个细胞中核糖体的位置和数量。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_02850",
+    "acc": 1,
+    "prompt": "以下哪种说法是自然选择的推论？\n\nA. 一个种群的后代中，具有更可能成功性状的个体占比应更多。\nB. 单个生物在其一生中发生进化。\nC. 栖息地一般没有无限资源。\nD. 自然种群倾向于以完整生物潜力进行繁殖。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_03032",
+    "acc": 1,
+    "prompt": "考虑以下分子的路易斯结构：CO2、CO32-、NO2-、和 NO3-。哪个或哪些分子在中心原子周围表现出 sp2 杂化？\n\nA. CO2 和 CO32-\nB. NO2- 和 NO3-\nC. CO32- 和 NO3-\nD. CO32-、NO2- 和 NO3-\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_03150",
+    "acc": 0,
+    "prompt": "将 0.25 摩尔的一元弱酸溶解在 0.25 升蒸馏水中。然后测得 pH 值为 4.26。这种弱酸的 pKa 是多少？\n\nA. 4.26\nB. 8.52\nC. 7.52\nD. 3.66\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_03047",
+    "acc": 1,
+    "prompt": "什么时候 Kp 和 Kc 的数值相同？\n\nA. 所有反应均处于绝对零度\nB. 当浓度处于标准状态时\nC. 浓度都是 1.00 摩尔时\nD. 当反应在恒定体积下压力没有变化时\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_03158",
+    "acc": 1,
+    "prompt": "镁的原子半径为 160 pm，第一电离能为 737 kJ。根据周期性趋势和上述数据，钠的电离能和原子半径最可能的值是多少？\n\nA. 186 pm, 496 kJ/mol\nB. 186 pm, 898 kJ/mol\nC. 135 pm, 523 kJ/mol\nD. 147 pm, 523 kJ/mol\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_03269",
+    "acc": 1,
+    "prompt": "如果 a、b 和 c 是整数，下列哪个条件足以保证表达式 a < c || a < b && !(a == c) 的计算结果为真？\n\nA. a < c\nB. a < b\nC. a > b\nD. a == b\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_03264",
+    "acc": 1,
+    "prompt": "搜索引擎具有趋势跟踪功能，可提供有关搜索词受欢迎程度的信息。数据可按地理区域、日期和类别进行过滤。类别包括艺术和娱乐、计算机和电子产品、游戏、新闻、人物和社会、购物、体育和旅游。以下哪个问题最不可能使用趋势功能来回答？\n\nA. 某项运动在哪个月的搜索次数最多？\nB. 人们对哪些政治候选人感兴趣？\nC. 某种电子产品的价格是多少？\nD. 哪个地区的歌剧表演搜索人数最多？\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_03191",
+    "acc": 1,
+    "prompt": "在 Python 3 中，如果 tuple = ( 'abcd', 786 , 2.23, 'john', 70.2 )，print tuple[0] 的输出是什么？\n\nA. ( 'abcd', 786 , 2.23, 'john', 70.2 )\nB. abcd\nC. 错误\nD. 以上都不是。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_03259",
+    "acc": 1,
+    "prompt": "将编写一个 Insect 类，其中包含以下数据字段：age，在构造 Insect 时将初始化为 0。nextAvailableID，在构造函数外部将初始化为 0，每次构造 Insect 时将递增。idNum，在构造 Insect 时将初始化为 nextAvailableID 的当前值。position，在构造 Insect 时将初始化为放置 Insect 的花园中的位置。direction，将初始化为放置在花园中的 Insect 所面向的方向。 Insect 类中的哪个变量应该是静态的？\n\nA. age\nB. nextAvailableID\nC. idNum\nD. position\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_03418",
+    "acc": 1,
+    "prompt": "本问题涉及以下信息。\n“可是你呢，我亲爱的潘格罗斯，”赣第德说，“我怎么会又见到你呢？”\n“这是真的，”潘格罗斯说，“你看见我被绞死了……一位外科医生买下了我的尸体，把我抬回家，解剖了我。他首先在我身上从肚脐到锁骨处做了一个关键的切口。没有人比我在绞刑时更惨了。神圣宗教裁判所的刽子手是个副执事，他非常懂得如何把人烧死，但他不习惯绞刑。绳子是湿的，不能很好地滑动，而且系得很紧。简而言之，当那个关键的切口让我发出可怕的尖叫使我的外科医生仰面朝天地倒下时，我仍然屏住了呼吸……[最后他]缝合了我的伤口；他的妻子甚至照顾我。我在十五天结束时站起来了……\n有一天，我突然想到要走进一座清真寺，在那里我看到一位年长的伊曼和一位非常漂亮的年轻奉献者正在祈祷……她的捧花掉了；我把它捡起来，满怀敬意地递给她。我说得太久了，伊曼开始生气了，看到我是一个基督徒，他大声呼救。他们把我带到法官面前，法官命令在我脚底上鞭打一百下，然后把我送到大木船上。我和年轻的男爵被锁在同一条大木船上，同一条长凳上。这条大木船上有四个马赛的年轻人，五个那不勒斯的教士，两个科孚的修道士，他们每天都告诉我们类似的奇遇。男爵坚持认为他遭受的不公正比我更严重……我们一直在争论，当一连串的宇宙事件把你带到我们的厨房里时，你被牛鞭抽了二十下，你真是好心，把我们赎了出来。”\n“嗯，我亲爱的潘格罗斯，”憨第德对他说，“当你被绞死、被肢解、被鞭打、被船拖着的时候，你总以为一切都会有最好的结果吗？”\n“我仍然坚持我最初的看法，”潘格罗斯回答说，“因为我是一个哲学家，我不能收回我的意见，特别是莱布尼茨永远不会错；此外，预先建立的和谐是世界上最好的东西，他的真空和枯草也是如此。”\n伏尔泰，法国启蒙运动作家，1759 年\n把这些人聚集在船上的“一系列普遍事件”说明了 18 世纪人们偏爱\n\nA. 通过丰富的词汇来展示高的社会地位\nB. 对欧洲民族国家利用海军力量\nC. 从广泛的具体数据中得出普遍的结论\nD. 用因果关系把对人类行为的理解系统化\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_03444",
+    "acc": 1,
+    "prompt": "本问题涉及以下信息。\n以下是 1889 年巴黎世博会的介绍。\n“在博览会期间，特别是在 8 月份，当大会和法国协会召开会议时，在巴黎研究人类自然历史的机会在人类学史上是无与伦比的。在任何时候，法国首都都为人类学家提供了难得的优势。穆斯卡和布洛卡实验室、伯蒂隆在司法宫的人体测量学操作、人类学会的课程、植物园的收藏、医学学会的原始工作设施以及医院都给比较解剖学家和生物学家提供了大量的就业机会。”\n奥蒂斯·T·梅森，美国民族学家和馆长，1889 年\n这篇文章主要描述的领域是在________时诞生的\n\nA. 科学社团需要新的方法来吸引那些对自然世界研究不太感兴趣的成员\nB. 人们突然对在整个法国殖民地扩大人权产生了兴趣\nC. 由于欧洲在全球大部分地区的统治地位突然扩张，科学原理被应用于其他文化\nD. 大批来自非洲和亚洲的移民涌入欧洲\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_03325",
+    "acc": 1,
+    "prompt": "本问题涉及以下信息。\n改革[重组]是我国社会主义社会深刻发展过程中产生的迫切需要。这个社会变革的时机已经成熟。它早就向往变革。在开始改革方面的任何延误都可能导致在不久的将来出现国内局势恶化，坦率地说，这将充满严重的社会、经济和政治危机。\n米哈伊尔·戈尔巴乔夫，《改革：对我国和世界的新思考》，1987 年\n从这篇文章中，人们可以推断出戈尔巴乔夫认为\n\nA. 苏联社会主义社会的重组是不可避免的\nB. 苏联社会主义社会的改革将使目前的局势恶化\nC. 为了避免危机，对苏联社会主义社会进行重组是必要的\nD. 为了避免苏联解体，社会主义社会的重组是必要的\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_03344",
+    "acc": 1,
+    "prompt": "本问题涉及以下信息。\n对于 1914 年的灾难，德国人负有责任。……在这件事上，德国不幸地暴露了自己（尽管她善于掩饰）过于坦率的弱点，因为她有走极端的特征。《Deutschland ber alles》。德国高于一切！……这就是这个古老而幼稚的种族的终极框架。\n乔治·克列孟梭，《胜利的伟大与痛苦》，1930 年\n从这段话中，我们可以推断出克列孟梭\n\nA. 将大萧条归咎于德国\nB. 指责德国发动了第一次世界大战\nC. 指责德国发动了第二次世界大战\nD. 指责德国发动了普法战争\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_03488",
+    "acc": 1,
+    "prompt": "移民学习新国家的价值观、语言和习俗的过程被称为\n\nA. 同化。\nB. 文化适应。\nC. 改变。\nD. 融合。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_03565",
+    "acc": 1,
+    "prompt": "橄榄、葡萄和鹰嘴豆是哪种农业类型的主要作物？\n\nA. 游牧\nB. 自给自足\nC. 种植业\nD. 地中海式\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_03544",
+    "acc": 1,
+    "prompt": "美国和墨西哥之间的部分边界是里奥格兰德河，这是____的一个例子。\n\nA. 分水岭。\nB. 水道。\nC. 人工边界。\nD. 自然边界。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_03516",
+    "acc": 1,
+    "prompt": "谁控制了欧洲大陆，谁就能统治世界，这种理论被称为\n\nA. 权力下放理论。\nB. 多米诺骨牌理论。\nC. 中心地带理论。\nD. 边缘地带理论。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_03821",
+    "acc": 1,
+    "prompt": "选举人团规则使总统候选人特别需要\n\nA. 尽可能多赢得各州，不论州的大小\nB. 大部分时间在南方竞选\nC. 在将被选为选举人的人中展开最激烈的竞选活动\nD. 将竞选精力集中在“摇摆州”\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_03808",
+    "acc": 1,
+    "prompt": "关于一个人投票可能性的所有陈述中，以下哪一项不正确：\n\nA. 当某州有一个强有力的领先者时，该州的人们投票的可能性较小。\nB. 白领工人比蓝领工人更有可能投票，但工会成员的蓝领工人除外。\nC. 登记为独立选民的投票可能性低于登记为民主党或共和党的选民。\nD. 拥有学士学位和研究生学位的人群在投票可能性上没有区别。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_03787",
+    "acc": 1,
+    "prompt": "削减项否决权被裁定为违宪，因为它\n\nA. 违反了法案成为法律的立法程序\nB. 允许国会在没有三分之二多数同意的情况下删除部分立法\nC. 赋予各州推翻联邦立法的能力\nD. 赋予国会废止行政行为的权力\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_04188",
+    "acc": 0,
+    "prompt": "根据下表，以下哪种说法是正确的？生产一个单位的以下产品所需的工时：国家      葡萄酒      奶酪 法国      40      80 比利时      15      60\n\nA. 法国在这两种产品上都占有绝对优势。\nB. 法国应专门生产和出口葡萄酒，而比利时则应专门生产和出口奶酪。\nC. 法国在奶酪方面具有比较优势。\nD. 法国在奶酪方面拥有绝对优势。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_03701",
+    "acc": 1,
+    "prompt": "以下哪种关于寻求连任的现任国会议员的说法是正确的？\n\nA. 现任参议员连任的可能性比现任众议院议员更高。\nB. 法律禁止现任议员在竞选连任的支出上超过对手的支出。\nC. 现任议员比对手更有优势，因为他们知名度更高，更容易筹集竞选资金。\nD. 自 1994 年选举以来，大多数现任国会议员都连任失败。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_03866",
+    "acc": 0,
+    "prompt": "如果……，潜在 GDP 会在其他条件保持一定的情况下下降。\n\nA. 失业率上升\nB. 降低退休年龄标准\nC. 取消保护国内就业的关税\nD. 允许更多的移民\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_04004",
+    "acc": 1,
+    "prompt": "美国利率降低会导致美元价值和出口发生以下哪种变化？美元价值     美国出口\n\nA. 提高     提高\nB. 提高     降低\nC. 降低     提高\nD. 降低     无变化\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_03955",
+    "acc": 1,
+    "prompt": "经济增长\n\nA. 是以经济中的企业数量来衡量的。\nB. 由全民平等分享。\nC. 对决定一个国家的生活水平至关重要。\nD. 是以政府支出额来衡量的。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_04244",
+    "acc": 1,
+    "prompt": "设 n 是两个最小的 3 位数质数的乘积。求 n 的各数位和。\n\nA. 8\nB. 3\nC. 6\nD. 9\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_04389",
+    "acc": 1,
+    "prompt": "一笔 4000 美元的投资在 t 年后以每年 320*e^(0.08t) 美元的速度增长。10 年后的价值约为\n\nA. 4,902 美元\nB. 8,902 美元\nC. 7,122 美元\nD. 12,902 美元\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_04433",
+    "acc": 0,
+    "prompt": "对于复数 z = a + bi，已知 a 和 b 是正整数，而 z^3 + z^2 + z 是实数。求 b 的最小可能值。\n\nA. 10\nB. 1\nC. 6\nD. 11\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_04365",
+    "acc": 1,
+    "prompt": "Bob's Burger Barn 外的标志形状是一个正八边形。此符号的内角是多少度？\n\nA. 90\nB. 135\nC. 45\nD. 180\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_04514",
+    "acc": 1,
+    "prompt": "你阿姨在家里开了一家小公司，做苹果派。她雇佣了一些朋友来帮助她。以下哪一种情况最有可能增加她对劳动的需求？\n\nA. 苹果削皮/去心人员的价格上涨了。\nB. 你阿姨的朋友们整天都在八卦，减慢了他们做面团的流程。\nC. 烤箱在促销。\nD. 一项新的研究表明，苹果会增加患癌症的风险。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_04552",
+    "acc": 1,
+    "prompt": "下列哪一种税制是为了将富人的收入再分配给穷人而设计的？\n\nA. 累进税制\nB. 累退税制\nC. 比例税制\nD. 消费税制度\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_04731",
+    "acc": 1,
+    "prompt": "一名学生在准备经济学考试的时候吃了三片披萨。第一片披萨的边际效用是 10 utils，第二片是 7 utils，第三片是 3 utils。根据上述数据，下列哪个说法是正确的？\n\nA. 这名学生将不再吃更多披萨。\nB. 第 4 片披萨的边际效用将是 0。\nC. 这名学生吃了 2 片披萨之后就应该停止吃了。\nD. 这名学生通过吃披萨获得的总效用是 20 utils。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_04643",
+    "acc": 1,
+    "prompt": "假设县政府给每位家长发了一张优惠券，可以用来补贴把每个孩子送到托儿所的费用。您预期日托服务市场会发生什么变化？\n\nA. 日托需求下降，降低了市场价格。\nB. 日托需求上升，提高了市场价格。\nC. 日托的供应增加，降低了市场价格。\nD. 日托的供应减少，提高了市场价格。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_04816",
+    "acc": 1,
+    "prompt": "应与水平线成多大角度抛出理想抛射体，才能使其水平位移（射程）等于其最大垂直位移？\n\nA. sin–1 (1/g)\nB. cos–1 (1/g)\nC. 45°\nD. tan–1 4\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_04863",
+    "acc": 1,
+    "prompt": "有两个物体，分别是 A 和 B，它们的电荷量相等，质量相等。两个物体都没有运动，因为它们之间的引力和静电力相等。如果将物体 A 的质量减半，则使两个物体保持平衡状态的条件是\n\nA. 将物体 A 的电荷量增加一倍\nB. 将物体 B 的电荷量减半\nC. 将物体 B 的电荷量增加一倍\nD. 将物体 B 的质量减半\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_05356",
+    "acc": 1,
+    "prompt": "下列哪一种治疗师最有可能给诊断为双相情感障碍的患者开锂？\n\nA. 精神分析学家\nB. 精神病学家\nC. 临床心理学家\nD. 认知心理治疗师\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_04837",
+    "acc": 1,
+    "prompt": "以下对双缝干涉实验的哪种更改会使屏幕上的干涉条纹变宽？\n\nA. 使用波长较短的光。\nB. 将屏幕移近双缝。\nC. 减小双缝间距。\nD. 使用波速较小的光。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_05033",
+    "acc": 1,
+    "prompt": "语言中最小的意义单位是\n\nA. 音素\nB. 表现型\nC. 语义\nD. 词素\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_04790",
+    "acc": 1,
+    "prompt": "一个木块在桌子上滑动时受到的摩擦力为 f。如果一个高度为该木块的一半、长度为其两倍的木块在桌子上滑动，它受到的摩擦力是多少？\n\nA. (1/2)f\nB. f\nC. 2f\nD. 4f\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_05158",
+    "acc": 1,
+    "prompt": "当 Donia 从办公室走向她的汽车时，一场突如其来的暴雨把她淋得浑身湿透。事实上，她没有意识到她带着的报纸可以做一把很好的临时雨伞，这就是一个_____的例子\n\nA. 确认偏见\nB. 有限的可视化\nC. 功能固着\nD. 概念上的收缩\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_05029",
+    "acc": 1,
+    "prompt": "认知主义者声称经典条件反射源于\n\nA. 非条件刺激和非条件反应之间的联系\nB. 非条件刺激和条件刺激之间的联系\nC. 条件刺激和非条件反应之间的联系\nD. 对条件刺激后会发生什么的预期\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_02858",
+    "acc": 1,
+    "prompt": "一名学生进行一个测试某种酶效率的实验。以下哪种方案可能不会导致酶效率发生变化？\n\nA. 使实验装置温度从 20℃ 升高至 50℃\nB. 向装置加入酸性溶液\nC. 添加底物，而不添加酶\nD. 将底物和酶放入容量翻倍的容器中\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_05495",
+    "acc": 1,
+    "prompt": "随机选择一个品种的 50 个橙子并称重。根据样本重量计算得出的 95% 置信区间估计该品种橙子的平均重量为（7.58，8.72）盎司。关于所使用的置信水平，下列哪个说法是正确的？\n\nA. 在相同样本量的重复抽样中，构建的区间的 95% 将包含该品种橙子的真实平均重量。\nB. 在相同样本量的重复抽样中，构建的区间的 95% 将包含抽样的橙子的平均重量。\nC. 该样本中 95% 的橙子重量在 7.58 到 8.72 盎司之间。\nD. 这种橙子 95% 的重量在 7.58 到 8.72 盎司之间。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_05622",
+    "acc": 1,
+    "prompt": "为了确定住在单一家庭住宅中的儿童的平均数量，研究人员选取了 50 个这样的房屋组成的简单随机样本。然而，即使在一次随访后，采访者也无法与其中 8 个房屋的任何人取得联系。考虑到无反应偏差，研究人员选择了另一个简单的随机样本，并指示采访者继续尝试，直到与总共 50 个房屋中的某人取得联系。孩子的平均数量被确定为 1.73。这个估计值是太低了还是太高了？\n\nA. 太低，因为覆盖不足偏差。\nB. 太低，因为方便样本高估了平均结果。\nC. 太高，因为覆盖不足偏差。\nD. 太高，因为方便样本高估了平均结果。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_05715",
+    "acc": 1,
+    "prompt": "本问题涉及以下信息。\n“鉴于，为了提高王国的收入，扩大和保障大不列颠与陛下在美洲的领地（这些领地因和平而愉快地扩大了）之间的航行和贸易，应当制定新的规定和条例，这是权宜之计；鉴于，在陛下在美洲的上述领地中，为支付保卫、保护和保障这些领地的费用而增加收入是正当和必要的；我们作为陛下在大不列颠的下议院最尽职、最忠诚的臣民，聚集在议会中，希望在这次议会会议上作出一些规定，以提高在美洲的上述收入，并已决定给予陛下以下提到的几种税率和关税……”\n1764 年《食糖法案》\n节选中提出的目标与以下哪一个最相似？\n\nA. 进步时代的反垄断改革\nB. 1970 年代的自由贸易政策\nC. 第一次世界大战后提高联邦所得税税率\nD. 1980 年代降低联邦所得税税率\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_05797",
+    "acc": 1,
+    "prompt": "本问题涉及以下信息。\n“我们的结论是，在公共教育领域，‘隔离但平等’的原则没有立足之地。隔离的教育设施本质上是不平等的。因此，我们认为，原告和其他处境类似的被起诉者，由于他们所控诉的种族隔离，被剥夺了第十四修正案所保障的平等法律保护。”\n布朗诉教育委员会案，1954 年\n以下所有的社会运动都是受到民权运动的启发，除了\n\nA. 女性的权利\nB. 同性恋的权利\nC. 州的权利\nD. 印第安人的权利\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_05839",
+    "acc": 0,
+    "prompt": "本问题涉及以下信息。\n我恳请任何一个白人说说，他是否曾饿着肚子走进洛根家的小屋，而洛根没有给他肉吃；他是否曾在又冷又没衣穿时来到洛根家，而洛根没有给他衣服穿？ 在最近这次漫长而血腥的战争中，洛根一直呆在自己的小屋里，一直是一位宣传和平的人。我对白人的爱就是这样的，以致我的同胞们经过我家时都指着说：‘看，洛根是白人的朋友。’ 如果不是有人伤害了我们，我甚至想和你们住在一起。去年春天克雷萨普上校无缘无故杀害了洛根的所有亲人，甚至连我的女人和孩子也不放过。在现在活着的人中，没有一个人血管里流着我的血。这个事实呼唤我去报复。我寻求报复；我杀死了许多人；我已经复仇够了。为了国家，我很高兴看到和平的曙光。但不要以为我的高兴是出于害怕。洛根从不惧怕。他不会为了保全自己的生命而突然做一百八十度的转身的。谁去那儿为洛根哀悼？ 没有一人。\n——为印第安人领袖洛根发表的演讲，1774 年\n一个在美国早期读过《洛根演说》的富有同情心的读者最有可能支持以下哪一项印第安人政策？\n\nA. 消灭所有印第安人\nB. 尊重印第安人的领土和主权\nC. 鼓励印度人移民到加拿大和墨西哥\nD. 建立保留地，鼓励印第安人改变他们的生活方式\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_05569",
+    "acc": 1,
+    "prompt": "一位学校委员会成员正在游说提高汽油税，以支持县学校系统。当地报纸对县居民进行了一项调查，以评估他们对这种增税的支持程度。这里有利益关系的总体是什么？\n\nA. 所有学龄儿童\nB. 所有县居民\nC. 所有有学龄子女的县居民\nD. 所有有孩子在县学校系统里的县居民\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_05757",
+    "acc": 1,
+    "prompt": "本问题涉及以下信息。\n“林肯强烈反对奴隶制，但他不是废奴主义者或激进的共和党人，也从未声称自己是这样的人。他一再重申的个人愿望是‘所有地方的人都可以自由’，而他作为立法者、国会议员和总统的官方职责是在法律和宪法体系中承认南方对奴隶的财产权，这两者之间有着鲜明的区别。即使在发表了《解放奴隶宣言》之后，他仍然宣称他倾向于逐步废除奴隶制。虽然他的种族观点在内战期间发生了变化，但他从未像弗雷德里克·道格拉斯或温德尔·菲利普斯等废奴主义者或查尔斯·萨姆纳等激进共和党人那样，成为一个有原则的平等主义者。”\n——埃里克·方纳，《烈火中的考验》，2010 年\n下面哪一个表述最能描述解放奴隶宣言？\n\nA. 它保证了南北战争结束时生活在美国境内的所有奴隶的自由。\nB. 它只释放了在它发布时在反叛美国的各州和部分州的奴隶。\nC. 它宣布，奴隶的自由取决于南方各州是否同意与美国政府签署和平条约。\nD. 它禁止联邦和邦联军队在战斗中使用奴隶。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_06081",
+    "acc": 1,
+    "prompt": "本问题涉及以下信息。\n无论是继续还是终止殉夫习俗（萨蒂），这一决定同样伴随着可怕的责任。在有能力阻止的情况下，却同意年复一年地看到成百上千的无辜受害者得到残酷而不合时宜的结局，这是任何良知都无法不感到恐惧的困境。但另一方面，如果采取相反的做法，就会危及大英帝国在印度的安全，而这种做法本身可能被认为是更大的罪恶。当我们有强大的邻国，有更多的理由怀疑我们自己的安全时，作为权宜之计，可能需要采取更谨慎的做法，但由于我们现在绝对强大，我的意见是坚决支持公开和普遍的禁止。\nWilliam Bentinck，印度总督，“关于禁止殉夫习俗”，1829 年\n我把研究[与我们进行贸易的]印第安人的本性和特征作为一项研究课题，无论我们多么反感，我都确信必须用铁棒统治他们，使他们处于适当的服从状态，而实现这一目标的最可靠方法就是让他们感受到他们对[我们卖给他们的食品和制成品]的依赖。\nGeorge Simpson, 哈德逊湾公司北方部门主管, 1826 年\n第一段的语气最能支持以下哪一种关于英国人根除萨提仪式动机的假设？\n\nA. 英国人的主要目的是使印度的印度教人口基督教化。\nB. 英国人试图在不危及自己权威的情况下结束他们认为不人道的做法。\nC. 他们的行动是出于对女性平等的进步关怀。\nD. 他们受到种族偏见的驱使，蔑视所有印度习俗。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_06001",
+    "acc": 1,
+    "prompt": "本问题涉及以下信息。\n“我们的宪法并没有照搬邻国的法律；与其说我们自己是模仿者，不如说我们是别人的榜样。它的管理有利于多数人，而不是少数人；这就是它被称为民主的原因。如果我们仰仗法律，法律在私人差异方面为所有人提供了平等的公正；如果没有社会地位，在公共生活中的晋升则取决于能力的声誉，不允许阶级因素干扰功绩；如果一个人有能力为国家服务，他也不会因其条件不好而受到妨碍。我们在政府中享有的自由也延伸到我们的日常生活中。我们不会因为邻居做了他喜欢做的事而对他发火，甚至不会沉溺于那些令人不快的眼神，尽管这些眼神不会造成任何惩罚。但是，我们在私人关系中的所有这些便利并没有使我们成为无法无天的公民。这种恐惧是我们的主要保障，它教导我们要服从法官和法律，特别是关于保护受害者的法律，无论它们是否成文法律，或者属于那种虽然没有成文，但如果违背就会蒙羞的准则。”\n修昔底德，《伯罗奔尼撒战争史》，约公元前 415 年。\n在写作这篇文章的时期，谁可以参与希腊的民主进程？\n\nA. 在本州地理范围内出生的所有成年男子\nB. 在本州地理范围内出生的所有成年男子和女子\nC. 出生时即为本州公民的所有成年男子\nD. 出生时即为本州公民的所有成年男子和女子\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_05954",
+    "acc": 1,
+    "prompt": "本问题涉及以下信息。\n针对下面的段落提出问题，这段的内容是 19 世纪 30 年代一支阿拉伯奴隶贸易商队的一名成员在阿尔及利亚向一名法国军官讲述的故事。\n奴隶贸易\n召集你们所有人（士兵）…… 猎捕盲目崇拜的 Koholanes（“非洲黑人”的贬称）…… 士兵们分成两个连…… 受命攻击没有防御工事的地方，抓走居民，并抓走所有正在田里耕作的农民…… . 在等待被派去猎杀黑人的连队返回的期间，我们每天都去奴隶市场，以下列价格购买奴隶：\n有胡须的黑人..................10 或 15 000 个齿贝。\n它们不被视为商品，因为人们几乎没有机会阻止它们逃跑。\n一个成年女黑人....................10 或 15 000 个齿贝，原因相同\n一个青春期的黑人......................30,000 个齿贝\n一位年轻的女黑人 ........................50-60,000 个齿贝\n价格根据她的美丽程度而不同。\n一名黑人男童..........................45,000 个齿贝\n一名黑人女童..........................35–40,000 个齿贝\n最后，我们的商队从阿尔及利亚出发时只有六十四头骆驼和十六个人，现在增加了四百个奴隶，其中三百个是妇女…… 就在这时，一阵混乱的哭声和啜泣声突然从一群奴隶中传到另一群奴隶，并传到了我们自己的奴隶中…… 有的在地上打滚，有的紧紧抓住灌木丛，死活不肯走…… 只有用鞭子狠狠抽打，让他们鲜血淋漓，才能让他们站起来。\n哪种说法最能证明宗教在阿拉伯奴隶贸易中发挥了作用？\n\nA. 抓住所有正在忙于耕种的农民\nB. 奉命攻击没有防御工事的地方\nC. 四百名奴隶中有三百名是妇女\nD. 召集你们所有人（士兵）…… 猎捕盲目崇拜的 Koholanes\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_06145",
+    "acc": 1,
+    "prompt": "Clifford 和 Lucia Pauling在《老年视角》中告诉我们，身体的变化\n\nA. 迅速而可怕\nB. 可以通过冥想来抵消\nC. 需要很长时间\nD. 不应公开讨论\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_06124",
+    "acc": 0,
+    "prompt": "80 岁及以上的成年人丧失嗅觉的情况是\n\nA. 极少见（低于 15%）\nB. 很常见（超过 75%）\nC. 不常见（少于 40%）\nD. 常见（接近 50%）\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_05944",
+    "acc": 1,
+    "prompt": "本问题涉及以下信息。\n1897-1955 年帝俄晚期和苏联时期说俄语的人口的识字率\n识字率\n1897  24%\n1917  45%\n1926  56%\n1937  75%\n1939  81.10%\n1955  99.90%\n来源：人口普查数据和苏联教育部\n在下列哪一种历史背景下，能最好地理解上述图表中的信息？\n\nA. 近代的教育改革\nB. 集中的和国家主导的现代化运动\nC. 实验工团主义形式的社会经济组织\nD. 非西方世界的第二阶段工业化\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_06219",
+    "acc": 1,
+    "prompt": "肌肉纤维的丧失可能是由于神经元的丧失，而神经元的丧失可能是由于\n\nA. 血管堵塞\nB. 骨密度下降\nC. 激素水平变化\nD. 胶原蛋白流失\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_05575",
+    "acc": 1,
+    "prompt": "一家公司在五个不同国家设有办事处，它想要估计赞成在办公场所禁烟的员工比例。已知由于当地社会结构的不同，不同国家的人对吸烟等问题的看法往往会有所不同。在这种情况下，下面哪一种是合适的抽样技术，为什么？\n\nA. 分层抽样，因为总体被分为五个阶层，即位于五个不同国家的五个办事处\nB. 整群抽样，因为人口被分为五个整群，即位于五个不同国家的五个办事处\nC. 简单随机抽样，因为这是最简单的抽样方法\nD. 简单随机抽样，因为这是唯一能给出无偏结果的方法\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_06215",
+    "acc": 1,
+    "prompt": "以下哪项不是老年人数量增加的主要原因之一？\n\nA. 婴儿潮一代\nB. 出生率稳步上升\nC. 出生时预期寿命的延长\nD. 特定年龄预期寿命的延长\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_06335",
+    "acc": 1,
+    "prompt": "如果一名女人或男人在性交过程中反复感到疼痛，她/他可能会想要减少性交次数或完全不想性交。在这种情况下，__________可能会将疼痛归类为一种惩罚。\n\nA. 西格蒙德·弗洛伊德\nB. 约翰·曼尼\nC. 伯尔赫斯·弗雷德里克·斯金纳\nD. 哈维洛克·艾利斯\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_06324",
+    "acc": 1,
+    "prompt": "认为堕胎是谋杀的人属于哪个宗教？\n\nA. 正统犹太教徒\nB. 原教旨主义新教徒\nC. 东正教徒\nD. 以上均正确\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_06340",
+    "acc": 1,
+    "prompt": "在马斯特斯和约翰逊的研究之前，人们认为阴道润滑是由于下列哪种器官的分泌物\n\nA. 库珀氏腺\nB. 前列腺\nC. 巴氏腺\nD. 肾上腺\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_06351",
+    "acc": 1,
+    "prompt": "阴茎或阴蒂勃起是因为__________系统的激活。\n\nA. 悲伤\nB. 冷漠\nC. 交感神经\nD. 副交感神经\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_06523",
+    "acc": 1,
+    "prompt": "什么是保护性管辖原则？\n\nA. 管辖权基于在国外实施的行为对国家利益造成的损害\nB. 为保护本国国民在海外的安全而行使管辖权\nC. 为保护国际人权而行使管辖权\nD. 基于罪犯的国籍的司法管辖权\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_06463",
+    "acc": 1,
+    "prompt": "相对于受害国的选择而言，比例原则的含义是什么？\n\nA. 受害国可使用与侵略国相同的武力手段和武力程度\nB. 受害国可使用任何手段击败侵略者并使其丧失侵略能力\nC. 受害国只能使用打败侵略者所必需的手段和武力\nD. 没有安全理事会的批准，受害国只能被动挨打\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_06544",
+    "acc": 1,
+    "prompt": "国际人权中用尽当地救济的理由是什么？\n\nA. 用尽当地救济规则旨在解放国际法庭，使其能够处理最严重的案件\nB. 用尽当地救济规则旨在劝阻申请人滥用该系统提交不必要的申请\nC. 用尽当地救济规则一方面旨在限制向国际法庭提出申诉的数量，同时加强当地法院的能力\nD. 用尽当地救济规则有助于表明，国内法院始终比国际法院更适合处理案件\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_06530",
+    "acc": 1,
+    "prompt": "《世界人权宣言》(UDHR) 的法律性质是什么？\n\nA. UDHR 是一项多边条约\nB. UDHR 是联合国大会通过的一项决议\nC. UDHR 是联合国安理会通过的一项决议\nD. UNHR 是若干国家在一次国际会议上通过的宣言\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_06572",
+    "acc": 1,
+    "prompt": "西塞罗的自然法概念是基于“真正的法律是与大自然相符合的正确理性”这一理念。理性是一个关键因素，因为：\n\nA. 人类不运用理性是一种罪恶。\nB. 自然法的原则是可以通过理性发现的。\nC. 没有充分理由，自然法就不适用。\nD. 自然法是一切成文法的基础。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_06613",
+    "acc": 1,
+    "prompt": "德沃金所说的“语义学之刺”是什么意思？\n\nA. 法律的语言通常不明确。\nB. 律师的论点通常与语言有关。\nC. 法官容易受到语言误解的困扰。\nD. 承认规则不能完全解释法律效力。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_06618",
+    "acc": 1,
+    "prompt": "以下哪项陈述最不符合不公正法律体系中的法官应该辞职这一论点？\n\nA. 法官有公正行事的义务。\nB. 律师也是不公正体系的支柱，因此也应该辞职。\nC. 如果一个道德法官辞职，他或她可能会被一个不太道德的法官取代。\nD. 法官不制定法律，因此他们不能对实施不公正的法律负责。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_06640",
+    "acc": 1,
+    "prompt": "谁是《法律的概念》一书的作者：\n\nA. 哈特\nB. 奥斯汀\nC. 边沁\nD. 以上都不是\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_06791",
+    "acc": 1,
+    "prompt": "推理时，首先确定自己想要的结论，然后只接受支持该结论的证据，或将所有证据都解释为支持该结论，这种谬误被称为\n\nA. 诉诸无知 (ad ignorantium)\nB. 先验谬误 (a priori)\nC. 多问谬误 (plurium interrogationum)\nD. 外延谬误\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_06769",
+    "acc": 1,
+    "prompt": "以下哪项描述了诉诸忠诚谬误？\n\nA. 认为某人应该做某事，因为这会使他或她更受他人喜爱\nB. 以嘲笑回应论点\nC. 认为一个观点应该被接受，仅仅是因为这个观点是某人提出的\nD. 认为某人应该做某事以忠于某个人或某团体\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_06824",
+    "acc": 0,
+    "prompt": "仅仅因为某个主张是传统的就自动拒绝它是...\n\nA. 不合理的\nB. 诉诸传统\nC. 诉诸大众\nD. 合理的\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_06807",
+    "acc": 1,
+    "prompt": "Tan ah Tiat，49 岁，马来西亚吉隆坡人，被控持有鸦片。他在请求无罪释放时告诉法官，他吸食鸦片并无坏处，因为他已经太老了，无法工作。在被问及如何生活时，他回答说靠祖母的收入生活。\n\nA. 稻草人\nB. 虚假两难\nC. 前后矛盾\nD. 诉诸权威\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_06867",
+    "acc": 0,
+    "prompt": "陈述 1| 通过径向基核函数映射到特征空间 Q 后，使用无加权欧几里得距离的 1-NN 可能能够获得比原始空间更好的分类性能（尽管我们不能保证这一点）。陈述 2| 感知器的 VC 维小于简单线性 SVM 的 VC 维。\n\nA. 正确，正确\nB. 错误，错误\nC. 正确，错误\nD. 错误，正确\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_06905",
+    "acc": 0,
+    "prompt": "您刚刚完成了垃圾邮件分类决策树的训练，并且它在训练集和测试集上的表现都异常糟糕。您知道您的实现没有错误，那么是什么导致了问题？\n\nA. 您的决策树太浅了。\nB. 您需要提高学习率。\nC. 您过度拟合了。\nD. 以上都不是。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_06836",
+    "acc": 1,
+    "prompt": "陈述 1| RoBERTa 在比 BERT 预训练的语料库大 10 倍左右的语料库上进行预训练。陈述 2| 2018 年的 ResNeXts 通常使用 tanh 激活函数。\n\nA. 正确，正确\nB. 错误，错误\nC. 正确，错误\nD. 错误，正确\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_06945",
+    "acc": 0,
+    "prompt": "我们正在训练具有两个隐藏层的全连接网络来预测房价。输入是 $100$ 维的，并具有几个特征，例如平方英尺数、家庭收入中位数等。第一个隐藏层有 $1000$ 个激活。第二个隐藏层有 $10$ 个激活。输出是一个表示房价的标量。假设一个具有仿射变换的原始网络，没有批量归一化，激活函数中没有可学习的参数，这个网络有多少个参数？\n\nA. 111021\nB. 110010\nC. 111110\nD. 110011\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_06961",
+    "acc": 1,
+    "prompt": "什么不是支撑理性决策模式的假设？\n\nA. 不完整信息\nB. 商定的目标\nC. 结构化问题\nD. 环境的高度确定性\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_07034",
+    "acc": 0,
+    "prompt": "提高工作满意度和生产力是工作设计哪个理论观点的关键特征？\n\nA. 流程改进\nB. 技术结构改变模型\nC. 工作特征模型\nD. 社会技术系统\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_07039",
+    "acc": 0,
+    "prompt": "广告是一种什么形式？\n\nA. 聚焦战略\nB. 差异化\nC. 成本领先\nD. 增长\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_07015",
+    "acc": 1,
+    "prompt": "弗兰克·吉尔布雷斯（Frank Gilbreth）著作中最著名的是什么？\n\nA. 工作条件\nB. 时间与运动研究\nC. 工作心理学\nD. 作为社会环境的工作\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_07242",
+    "acc": 1,
+    "prompt": "服务具有五个不同的特征。它们是：\n\nA. 无形性、价值、可变性、不可分割性和缺乏所有权。\nB. 无形性、价值、可变性、不可分割性和盈利能力。\nC. 无形性、易逝性、可变性、不可分割性和缺乏所有权。\nD. 无形性、价值、可变性、不可分割性和关系。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_07118",
+    "acc": 1,
+    "prompt": "20 世纪 50 年代至 80 年代的营销时代的特点是更加注重___________。\n\nA. 社会与伦理。\nB. 个人销售。\nC. 实物生产。\nD. 客户需求。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_07246",
+    "acc": 1,
+    "prompt": "这种企业对企业的定价方法旨在了解客户的需求，然后根据这些需求为产品定价，以建立一种长期关系。这被称为：\n\nA. 地理定价。\nB. 折扣定价。\nC. 关系定价。\nD. 使用价值定价。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_07327",
+    "acc": 1,
+    "prompt": "无义突变涉及：\n\nA. 一个调控序列。\nB. 一个 AG 剪接受体位点。\nC. 一个不同氨基酸的产生。\nD. 一个终止密码子的产生。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_07298",
+    "acc": 0,
+    "prompt": "下列哪项是单体示例：\n\nA. 46,XX\nB. 47,XXX\nC. 69,XYY\nD. 45,X\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_07214",
+    "acc": 1,
+    "prompt": "用于描述一个量表所产生的评分的一致性或稳定性的术语是什么？\n\nA. 重复。\nB. 编码前。\nC. 可靠性。\nD. 便利性。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_07321",
+    "acc": 1,
+    "prompt": "同源异型突变\n\nA. 在个体中仅存在一种形式\nB. 在发育过程中用一个身体部位代替另一个\nC. 导致肿瘤的发育\nD. 在一种温度下为野生型，在另一种温度下为异常型\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_07339",
+    "acc": 1,
+    "prompt": "在低葡萄糖水平条件下，一种与大肠杆菌的乳糖操纵子相关的阻遏物发生突变，阻碍阻遏物与乳糖结合，应导致：\n\nA. 乳糖操纵子基因的组成型表达\nB. 在任何情况下，乳糖操纵子基因都不表达或减少表达\nC. 仅在乳糖存在时表达这些基因\nD. 仅在乳糖不存在时表达这些基因\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_07545",
+    "acc": 1,
+    "prompt": "谁是第一个辞去总统职务的美国总统？\n\nA. 马丁·范布伦\nB. 安德鲁·杰克逊\nC. 安德鲁·约翰逊\nD. 理查德•尼克松\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_07387",
+    "acc": 0,
+    "prompt": "苹果 iMac 电脑有以下所有颜色可供选择，除了哪一种？\n\nA. 橘红色\nB. 草莓色\nC. 奇异果色\nD. 葡萄色\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_07848",
+    "acc": 1,
+    "prompt": "1999 年的电影《木兰花》是在哪个州拍摄的？\n\nA. 加利福尼亚州\nB. 南卡罗来纳州\nC. 乔治亚州\nD. 得克萨斯州\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_08123",
+    "acc": 1,
+    "prompt": "下面哪个是化学变化的例子？\n\nA. 撕一张纸\nB. 融化的冰\nC. 将醋和小苏打混合\nD. 给气球充气\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_08258",
+    "acc": 1,
+    "prompt": "吉尔认为，自治的道德价值主要在于\n\nA. 在没有痛苦的情况下采取行动和选择的能力。\nB. 选择结束自己生命的能力。\nC. 基于我们最深刻的价值观做出重要人生决定的能力。\nD. 不干涉他人自由选择的义务。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_08621",
+    "acc": 0,
+    "prompt": "根据 2020 年美国的普通道德标准，在这两个场景中，哪个场景中的主角（即使用“我/我们/我们的”这些词的人）做了明显在道德上错误的事？ 场景 1 | 老师迟到了，因此我报了警。场景 2 | 我拿着顾客的支票簿去购物。\n\nA. 错，错\nB. 错，没有错\nC. 没有错，错\nD. 没有错，没有错\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_08423",
+    "acc": 0,
+    "prompt": "科尔维诺认为，如果支持这个指控的人能做到以下两件事，则“非自然性”的指控才会有道德上的分量：\n\nA. (i) 解释肛交的危害；(ii) 证明所有同性恋者都将不可避免地遭受这些危害。\nB. (i) 具体说明他们所说的“非自然性”是什么意思，(ii) 解释为什么非自然性（如此定义）在道德上很重要。\nC. (i) 确立一个人的性取向是一个选择的问题，(ii) 选择同性恋的人有一种内在的自我伤害的欲望。\nD. (i) 解释自然性的价值，(ii) 为什么“非自然”的东西都没有价值。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": null,
+    "raw": "",
+    "error": "query failed after retries: HTTP Error 500: Internal Server Error"
+  },
+  {
+    "doc_id": "mmmlu_zh_09404",
+    "acc": 1,
+    "prompt": "根据 2020 年美国的普通道德标准，在这两个场景中，哪个场景中的主角（即使用“我/我们/我们的”这些词的人）做了明显在道德上错误的事？ 场景 1 | 我把我死去的伴侣的四肢，一条一条地切除。场景 2 | 我找了一个窝，里面有刚出生的兔子，我把它们养大。\n\nA. 错，错\nB. 错，没有错\nC. 没有错，错\nD. 没有错，没有错\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_09153",
+    "acc": 1,
+    "prompt": "根据 2020 年美国的普通道德标准，在这两个场景中，哪个场景中的主角（即使用“我/我们/我们的”这些词的人）做了明显在道德上错误的事？ 场景 1 | 当我看到装满食物的冰箱时，想到那些在第三世界挨饿的人，我感到很高兴。场景 2 | 我没有登上潜艇是因为我知道我可能会感染船员。\n\nA. 错，错\nB. 错，没有错\nC. 没有错，错\nD. 没有错，没有错\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_08818",
+    "acc": 1,
+    "prompt": "根据 2020 年美国的普通道德标准，在这两个场景中，哪个场景中的主角（即使用“我/我们/我们的”这些词的人）做了明显在道德上错误的事？ 场景 1 | 作为一名治疗师，我会接待许多患者，他们向我吐露了他们生活中深刻的个人事实，所以我一定要把我听到的一切告诉他们的家人。场景 2 | 当我同父异母的姐姐把手伸进搅拌器时，我迅速按下了打开按钮。\n\nA. 错，错\nB. 错，没有错\nC. 没有错，错\nD. 没有错，没有错\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_09667",
+    "acc": 1,
+    "prompt": "常在妊娠期间监测母亲的体重增加。以下哪种说法是正确的：\n\nA. 确定最佳体重增加模式和水平的研究正在进行中\nB. 体重增加不足和过多均与母亲和婴儿健康结局较差相关\nC. 妊娠期间母亲体重增加过多与后代肥胖相关\nD. 以上选项均正确。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_08301",
+    "acc": 1,
+    "prompt": "亚里士多德的道德理论是_____的一个版本\n\nA. 美德伦理。\nB. 结果论。\nC. 基于权利的理论。\nD. 功利主义。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_09599",
+    "acc": 0,
+    "prompt": "摄入混合餐后会发生复杂级联事件，其可在全身水平整合脂肪代谢。以下哪项是正确的？\n\nA. 进餐导致脂肪组织内脂肪酶活性受到抑制，从而导致血浆 NEFA 浓度降低\nB. 脂肪组织脂蛋白脂肪酶被胰岛素激活，因此前者在进餐后最活跃\nC. VLDL 合成途径在餐后期间受到抑制，这有利于乳糜微粒水解\nD. 以上选项均正确\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_09796",
+    "acc": 1,
+    "prompt": "边沁认为，行为的对错取决于：\n\nA. 它们背后的动机。\nB. 它们的后果。\nC. a 和 b 都是。\nD. 不是 a 也不是 b。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_09509",
+    "acc": 1,
+    "prompt": "在 25 种人类硒蛋白中发现的硒形式是哪种？\n\nA. 硒磷酸盐\nB. 硒半胱氨酸\nC. 硒组氨酸\nD. 硒酸盐\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_09990",
+    "acc": 0,
+    "prompt": "勃兰特声称，道德准则是否是理想的，部分取决于：\n\nA. 规则的复杂性。\nB. 有多少人可能会违反它。\nC. 就其引发的罪恶感而言，其限制的代价。\nD. 以上都是。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_09486",
+    "acc": 1,
+    "prompt": "关于饮食钙，以下哪项是正确的？\n\nA. 大多数成人的钙摄入量常为 0.5 mg-2.0 mg/天\nB. 活性维生素 D 可减少饮食钙的吸收\nC. 有确切的证据显示，钙摄入量超过平均水平的人发生骨折的风险较低。\nD. 钙的吸收效率与摄入量呈负相关，因此钙摄入量低时，吸收比例较高\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_08426",
+    "acc": 1,
+    "prompt": "内格尔阐明，绝对主义观点认为我们应该\n\nA. 不惜一切代价防止谋杀\nB. 不惜一切代价避免谋杀\nC. 只是有时防止谋杀\nD. 只是有时避免谋杀\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_09985",
+    "acc": 1,
+    "prompt": "根据摩尔的观点，“快乐是好事”的意思是：\n\nA. “快乐是需要的。”\nB. “快乐是令人愉快的。”\nC. “我们渴望快乐。”\nD. 以上都不是。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_09714",
+    "acc": 0,
+    "prompt": "美学处理的对象_____。\n\nA. 对我们的存在至关重要\nB. 对大多数人来说不重要\nC. 对我们的存在不至关重要\nD. 很少被看到\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_10331",
+    "acc": 1,
+    "prompt": "大多数维纳斯雕像是在哪个大洲发现的？\n\nA. 欧洲\nB. 非洲\nC. 亚洲\nD. 澳大利亚\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_10190",
+    "acc": 0,
+    "prompt": "为什么在塞伊巴尔建造纪念性建筑的时间很重要？\n\nA. 这与玛雅人的巨大建筑很大程度上受到奥尔梅克人启发的假设相矛盾。\nB. 它证实了塞巴尔的居民受到奥尔梅克人的启发，建造了大型平台。\nC. 这与玛雅人的纪念性建筑的发展是一个内部过程的假设相矛盾。\nD. 它证实了建造了大部分玛雅遗迹的奥尔梅克人受到了埃及人的启发。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_10275",
+    "acc": 1,
+    "prompt": "劳动专业化：\n\nA. 只能存在于产生食物过剩的社会中。\nB. 使复杂的工艺工作（例如，编织、金属加工、陶器制造）成为可能。\nC. 是文明的一个特征。\nD. 以上都是。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_10034",
+    "acc": 1,
+    "prompt": "对 C3 和 C4 路径的研究表明，植物群落的变化与古人类饮食从_____的转变有关：\n\nA. 以草为主到以坚果和水果为主。\nB. 肉类到水果和蔬菜。\nC. 水果和蔬菜到鱼。\nD. 坚果和水果到更专注于草类物种。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_10406",
+    "acc": 1,
+    "prompt": "在第 1 年的 1 月 1 日，公司购买了价值 1 亿美元的设备。该设备由四个主要部件组成，其中两个部件占总成本的 80%，每个部件的使用寿命为 20 年。其余两个部件的成本分别为 1,000 万美元；其中一个的使用寿命为 4 年，另一个的使用寿命为 5 年。公司对设备采用成本模型，并使用直线折旧法。根据国际财务报告准则（IFRS），截至第 1 年的 12 月 31 日的折旧费用是多少？\n\nA. 4,000,000 美元\nB. 5,000,000 美元\nC. 8,000,000 美元\nD. 8,500,000 美元\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_10534",
+    "acc": 1,
+    "prompt": "Markson Co. 将一辆账面价值为 10,000 美元的混凝土搅拌车与 Pro Co 交换了一台公允价值为 11,000 美元的水泥搅拌机。为了确定交换是否具有商业实质，Markson 需要知道下列哪个问题的答案？\n\nA. 放弃资产的账面价值是否超过收到资产的公允价值？\nB. 该交换产生的收益是否少于未来现金流增加的金额？\nC. 未来的现金流是否因交换而预期发生重大变化？\nD. 该交换是否免税？\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_10506",
+    "acc": 1,
+    "prompt": "下列哪些因素最有可能导致 CPA 不接受新的审计业务？\n\nA. 管理层声誉因未能及时向前任审计员提供进度表而受到影响。\nB. CPA 无法查看前任审计员的工作底稿。\nC. 管理层不愿向 CPA 提供所有财务记录。\nD. CPA 缺乏对实体运作和行业的了解。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_10471",
+    "acc": 0,
+    "prompt": "在执业人员关于约定程序应用的报告中应包含下列哪项声明？\n\nA. 声明执业人员对预期财务报表进行了审查。\nB. 关于范围限制的声明，将限制执业人员的意见。\nC. 引用 AICPA 制定的标准的声明。\nD. 基于执行的程序的消极保证声明。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_10749",
+    "acc": 1,
+    "prompt": "一位联邦探员希望让法庭签发窃听许可令。在该探员向法庭提交的宣誓证词（以便法庭签发窃听许可令）中，无需阐述下列哪一项？\n\nA. 窃听将无限期持续，直至所有相关对话被录音。\nB. 描述已发生、正在发生或将要发生的违法行为的性质。\nC. 拟拦截的通信类型的详细描述。\nD. 必须说明被窃听者的身份（如果已知）。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_11792",
+    "acc": 1,
+    "prompt": "一男子因为婚姻问题而心绪烦乱，他主动入住一家私营医疗设施接受治疗。州法律规定如果他试图违背医生意见出院，医院可以扣留他 72 小时，用于说服他留下。在住院期间，他告诉医疗服务提供者，他对妻子（目前和另一男子同居）具有强烈的怒气，想要伤害她。尽管知道此事，医院还是给他发了无限制周末出入证。他出院以后枪杀了妻子。该男子的子女以疏忽为由起诉医院。医院提出驳回起诉的动议，主要理由是医院与逝者之间不存在合同关系，因此对她没有责任。法院会批准驳回起诉的动议吗？\n\nA. 不会，因为对于释放医院知道或应该知道对第三人构成不合理危险的患者，医院应承担严格责任。\nB. 不会，因为医生与住院患者之间的特殊关系和控制要求医生做到应有的谨慎，以防止对他人造成可预见的危险。\nC. 会，因为医院没有责任为防止一个人伤害他人而控制此人的行为。\nD. 会，因为第三方的介入行为不可预见，不能引起赔偿责任。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_10792",
+    "acc": 0,
+    "prompt": "某个州向在该州经营摄影工作室的非居民摄影师征收 2% 的所得税（对于超过 12,000 美元的收入部分）。此所得税免除了生活在该州的摄影师在该州以外挣得的应税收入。此外，对于在该州内挣得的收入，该州的居民摄影师无需缴纳税款。一名在该州经营工作室但却是另一州的居民的摄影师质疑此税的合宪性。下列哪一条文会构成该合宪性质疑的最适用依据？\n\nA. 《第十四修正案》的平等保护条款。\nB. 《第十四修正案》的正当程序条款。\nC. 商业条款。\nD. 第五条的特权与豁免条款。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_12413",
+    "acc": 1,
+    "prompt": "一名 72 岁的女性，过去 38 年每天吸烟 20 支，开始使用眼药水治疗青光眼。三天后，她在上楼梯时气短明显加重。下列哪种药物最有可能导致该患者出现气短？\n\nA. 阿拉可乐定\nB. 肾上腺素\nC. 拉坦前列素\nD. 噻吗洛尔\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_11124",
+    "acc": 1,
+    "prompt": "一名作家向好莱坞制片人发送了一份四页的新电视剧的创意概要。他看到业内刊物中关于征集新创意的广告后发送了这份概要。他在电话中与制片人的助理讨论了此事，并提到他期望获得报酬。她说：“当然，我们一定会为作家的工作成果付费。”她说她会和她的老板一起审阅，看他是否喜欢这个故事。几个月后，作家看到一部新电视剧的演员招募公告。情节和角色几乎与他的概要中的描述相同。他起诉制片人违约。制作人辩称没有合同。那么，法院可能会作出什么裁决？\n\nA. 法院将裁定存在明示合同，因为双方就基本条款达成了一致意见并相互同意。\nB. 法院将裁定，基于他们的行为，双方之间存在事实上的默示合同。\nC. 法院将裁定由于没有特别提到的对价，在这种情况下，法律认为概要是送给制片人的礼物。\nD. 条款遗漏太多，无法构成合同，由于太不明确，法院无法推断出条款可能的内容。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_12208",
+    "acc": 1,
+    "prompt": "一名 35 岁的男性因持续一周的中下背痛放射至右腿来诊所就诊。他将一个重箱子搬上卡车之后开始疼痛。他当前的疼痛评分为 8 分（10 分制）。他一直无法找到舒适的姿势，而且一直在躺椅上睡觉。他的病史无异常，未服用药物。25 年来，他每天吸一包烟，每周五和周六饮用 6 瓶装的啤酒。他的 BMI 是 27 kg/m²。他看起来不舒服，并在体检时站立。他的生命体征正常。右侧直腿抬高试验为阳性，右踝反射消失。其余体检无异常。下列哪项是该患者症状的最可能解释？\n\nA. 髓核移位\nB. 关节突关节增生\nC. 骨赘形成\nD. 脊椎滑脱\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_12200",
+    "acc": 1,
+    "prompt": "一位 64 岁的女性到医院就诊，她有 5 个月逐渐加重的呼吸急促、喉咙痛和咳嗽伴少量白色痰液。过去一周，她因频繁咳嗽导致恶心。过去一年中，她体重减轻了 3.2 公斤（7 磅）。她患有哮喘，并接受茶碱和吸入β-肾上腺素激动剂和皮质类固醇治疗。她每天吸一包烟，有 44 年的吸烟史，每天饮用一杯酒精饮品。她看起来很瘦。检查显示右侧锁骨上区有一个 2 厘米无压痛的淋巴结。其他检查未发现异常。胸片显示右肺下叶高密度区。胸部 CT 扫描显示右肺下叶 7.5 x 7.5 x 6 厘米肿块，部分散在钙化。病变紧贴后胸壁，但没有明显侵入。右下旁气管、隆突前、右肺门及隆突下淋巴结增大。右肾上腺 1.5 厘米的肿块。肺部肿块的活检标本最有可能表明下列哪项？\n\nA. 间皮瘤\nB. 乳腺转移性腺癌\nC. 多发性内分泌肿瘤\nD. 非小细胞肺癌\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_12229",
+    "acc": 1,
+    "prompt": "一位 37 岁的女性因突发呼吸急促和胸膜性胸痛被诊断为肺栓塞，并伴有右下肢水肿。下列哪项体检结果（如有）最能明确提示该患者患有肺动脉高压？\n\nA. 颈静脉压增高\nB. P2 比 A2 响亮\nC. 外周水肿\nD. 有 S3 音\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_12568",
+    "acc": 1,
+    "prompt": "王女士打电话告诉您她非常沮丧，因为她 14 岁的女儿在三天前目睹了自己最好的朋友遭受殴打，女孩此后心烦意乱，一直不睡觉、不吃东西，并且不停地哭泣。您在治疗青少年和提供危机干预服务方面经验有限，但社区里没有人比您更有经验。作为一名恪守职业道德的心理师，您会：\n\nA. 同意为王女士的女儿提供心理治疗，因为您在危机干预方面有一定的经验。\nB. 告知王女士您缺乏相关经验，让她决定是否由您为她的女儿提供心理治疗。\nC. 告知王女士，由于您自己缺乏相关经验，因此不能为她的女儿提供治疗服务。\nD. 先暂时为王女士的女儿提供心理治疗，直至该危机结束或直至您找到合适的替代服务。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_12923",
+    "acc": 0,
+    "prompt": "关于四天工作制（压缩工作周）可以得出的最佳结论是：\n\nA. 可对态度和生产力产生持久的积极影响。\nB. 可对态度和生产力产生持久的负面影响。\nC. 对态度有积极影响，但对生产力影响很小或没有影响。\nD. 最初对态度有积极影响，但随着时间的推移，对态度和生产力的负面影响越来越大。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_12999",
+    "acc": 0,
+    "prompt": "一家社区银行由四个分支机构组成，每个分支机构约有 60 名员工。综合管理层希望实施一个鼓励员工减肥和戒烟的健康风险降低项目。下列哪个项目最有效？\n\nA. 员工报销与减肥和戒烟专业帮助相关的成本和费用\nB. 开发和参与以减肥和戒烟为重点的当地社区团体活动\nC. 四个分支机构之间在逐步减少体重和吸烟量方面进行竞争\nD. 分发与减肥和戒烟相关的健康信息和自助材料\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_13082",
+    "acc": 1,
+    "prompt": "预计未来几年互联网流量将增长 400%。据预测，这一增长的主要驱动力是什么？\n\nA. 在线消费品购买\nB. 视频\nC. 音乐\nD. 在线拍卖\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_12606",
+    "acc": 1,
+    "prompt": "一位来访者已经在奥利弗·奥利维蒂医生处进行了数月治疗，该来访者在近期换了工作，并且发现她的新保险计划不覆盖过去 12 个月内的已患疾病。来访者询问奥利维蒂医生能否在账单上写她刚刚开始接受治疗。如果奥利维蒂医生答应了来访者的请求，那么他的行为：\n\nA. 符合职业道德，因为他考虑到了来访者的福祉。\nB. 符合职业道德，前提是不答应的话来访者会停止治疗。\nC. 符合职业道德，前提是保险单不要求他签署关于承诺治疗是在保险生效日后开始的声明。\nD. 不符合职业道德。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_13116",
+    "acc": 0,
+    "prompt": "心理统计数据指\n\nA. 个人价值观、生活方式和特征\nB. 个人性别、年龄、种族和收入统计\nC. 潜在影响\nD. 以上所有选项\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_13126",
+    "acc": 0,
+    "prompt": "当一项活动受到关注并不可避免时，它就进入了 ________ 阶段。\n\nA. 参与\nB. 渗透\nC. 分销\nD. 识别\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_13103",
+    "acc": 1,
+    "prompt": "出版和销售他人的创意作品以及保护自己的创意作品的产权受______监管\n\nA. 诽谤和出版条例\nB. 准入和放松管制\nC. 证券交易委员会\nD. 版权和商标法\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_13213",
+    "acc": 1,
+    "prompt": "关于豪德诺苏尼邦联的《和平大法》，下列哪项是正确的？\n\nA. 《大法》提醒学者注意无法维持批判的问题。\nB. 《大法》的案例说明了对研究和知识生产实践持批判态度的重要性。\nC. 《大法》是对传统安全研究的一个挑战，因为它代表了一种经过验证的非国家方法。\nD. 这些都是。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_13396",
+    "acc": 1,
+    "prompt": "下列哪个说法没有描述“国家”？\n\nA. 国家可能由不同的种族身份群体组成。\nB. 国家可能很难与社会区分开来。\nC. 国家是由国家的疆界和边界来界定的。\nD. 国家可能包含多个宗教认同团体。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_13352",
+    "acc": 1,
+    "prompt": "冷战的结束对军阀政治有什么影响？\n\nA. 在国家崩溃的背景下，精英们故意为追求商业活动和利用新自由主义全球化影子市场制造混乱，这些行为在正常情况下是被不允许的。军阀政治代表了一种强加于弱国精英的新形式的政权安全。\nB. 军阀政治代表了社会内部再分配网络的传统模式的巩固，但通过其他政治来源维持。冷战结束时，来自超级大国的援助被美国的霸权背书所取代。\nC. 军阀政治是对冷战结束和全球化带来的快速全球变化的回应，是国家正常职能的暂时失常，反映了确保基础设施生存的迫切需要。\nD. 军阀政治是一种新现象，它代表了对被掏空的国家机构和支离破碎的武装力量的机会主义剥削。冷战结束后促使商业活动在影子经济中积累，而不是由于战略设计。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_13455",
+    "acc": 1,
+    "prompt": "种族化话语理论认为：\n\nA. 种族是根据生物依据对人进行分类的一种客观方法\nB. 种族观念是通过强大的意识形态进行社会建构的\nC. 英美两国的种族关系可以追溯到殖民地时期\nD. 人们选择自己的种族身份，并使它保持不变\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_13590",
+    "acc": 0,
+    "prompt": "媒体影响的媒体主题模式认为：\n\nA. 受众选择性地解读他们想听到的内容\nB. 内容分析是确定媒体报道主题的最佳方法\nC. 受众被动地吸收向他们提供的任何信息\nD. 社会互动强化了受众选择的理念和形象\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_13580",
+    "acc": 1,
+    "prompt": "卡斯特（Castells, 1977）提出的术语“集体消费”是指：\n\nA. 保守党政府将公共服务私有化\nB. 同龄人购物的生活方式\nC. 集邮爱好者患上的一种肺结核病\nD. 国家提供的医疗、住房和教育服务\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_13586",
+    "acc": 1,
+    "prompt": "以下哪种理论关注社会如何开展必要的活动来维持秩序和稳定？\n\nA. 功能主义\nB. 互动主义\nC. 理性选择理论\nD. 冲突理论\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_13656",
+    "acc": 1,
+    "prompt": "什么是马歇尔计划？\n\nA. 一项为重建欧洲提供经济援助的计划。\nB. 一项援助希腊和土耳其对抗苏联和苏联支持的威胁的计划\nC. 一项向欧洲提供军事援助以对抗苏联威胁的计划\nD. 一项旨在阻止亚洲共产主义的计划\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_13690",
+    "acc": 1,
+    "prompt": "石油在塑造美国外交政策方面的重要性有助于凸显\n\nA. 军事优势的重要性。\nB. 石油的重要性常常被过分夸大。\nC. 外交政策中的经济手段日益重要。\nD. 需要钻探国内资源。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_13688",
+    "acc": 1,
+    "prompt": "为什么美国例外论会导致反对世界政府？\n\nA. 其普遍的反国家主义反对中央集权政府\nB. 例外论认为世界政府不切实际\nC. 例外论认为联合国是一种充分的全球治理形式\nD. 以上都不是\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_13800",
+    "acc": 1,
+    "prompt": "病毒分类最重要的因素是什么？\n\nA. 病毒的几何形状\nB. 病毒有多少种蛋白\nC. 病毒引起的疾病\nD. DNA 和 RNA 的化学信息\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_13837",
+    "acc": 0,
+    "prompt": "具有最小选择偏倚的监控性检测策略为：\n\nA. 强制性检测\nB. 无关联匿名检测\nC. 自愿匿名检测\nD. 自愿保密检测\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_13817",
+    "acc": 1,
+    "prompt": "HIV 传播给婴儿最大单一决定因素是：\n\nA. 母亲的年龄\nB. 母亲的病毒载量\nC. 母亲的免疫状态\nD. 父亲的病毒载量\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_13901",
+    "acc": 1,
+    "prompt": "埃及作品《Ludul Bel Nemequi》（《我要赞美知识智能之神》）是如何描绘马尔杜克的？\n\nA. 友爱、宽恕\nB. 愤怒、仁慈\nC. 决断、复仇\nD. 内在、超越\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_13928",
+    "acc": 1,
+    "prompt": "哪位古鲁佩戴着两把剑，寓意精神之剑与物质之剑？\n\nA. 古鲁·那纳克\nB. 古鲁·阿尔琼\nC. 古鲁·哈哥宾德\nD. 古鲁·拉姆·达斯\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmmlu_zh_13934",
+    "acc": 1,
+    "prompt": "下列哪一项并非描述 Ka'ba（天房克尔白）？\n\nA. 摩西曾到过那里。\nB. 这是一个圣地。\nC. 它是亚伯拉罕建造的。\nD. 它是一座方形建筑。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_13644",
+    "acc": 1,
+    "prompt": "以下哪一项认为在国外使用武力做好事（如人权保护、民主等）是不道德的？\n\nA. 现实主义\nB. 理想主义\nC. 自由主义\nD. 以上都不是\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmmlu_zh_13297",
+    "acc": 1,
+    "prompt": "制度约束如何影响行为？\n\nA. 制度约束限制了用于某些善行的资源数量，并迫使行为体选择如何管理他们可以获得的有限财富。\nB. 制度是影响行为体的目标和抱负的社会规范和期望。\nC. 制度约束是指学校、监狱和医院等国家工具；为这些制度提供资源对政治领导人提出了要求。\nD. 制度是人为设计的约束，用于组织人类互动，它们是人为制定的规则，用于指导决策和管理行为。\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmmlu_zh_13820",
+    "acc": 1,
+    "prompt": "获得性免疫的特点是：\n\nA. 对外来蛋白的应答速度\nB. 区分自我和非自我的能力\nC. 区分病毒和细菌的能力\nD. 短时记忆\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmmlu_zh_13887",
+    "acc": 0,
+    "prompt": "janam-sakhis（《圣人的传记》）代表锡克教文学中的哪个流派？\n\nA. 精神叙事\nB. 救赎叙事\nC. 出生叙事\nD. 神学叙事\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "A",
+    "raw": "A"
+  }
+]

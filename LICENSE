@@ -1,0 +1,19 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+This package is released for reviewer reproducibility of the analyses
+reported in the accompanying NeurIPS 2026 E&D Track submission.
+
+The raw normalized benchmark text files in data/ are derived from publicly
+released benchmarks (MMMLU by OpenAI, Belebele by Meta AI, INCLUDE by
+Cohere Labs). License and redistribution terms for those benchmarks follow
+their original upstream dataset cards. This package is for reproducibility
+of reported analyses, not a redistribution of those benchmarks.
+
+For the analysis code, scoring outputs, derived JSON files, figures, and
+written documentation:
+
+  Permission is granted, free of charge, to any person to use, copy,
+  modify, and distribute this material for any purpose, provided that
+  attribution to the (currently anonymous) authors is preserved on
+  publication. The full CC BY 4.0 license text is at
+  https://creativecommons.org/licenses/by/4.0/legalcode.

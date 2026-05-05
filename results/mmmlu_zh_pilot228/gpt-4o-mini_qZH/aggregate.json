@@ -1,0 +1,8 @@
+{
+  "model": "gpt-4o-mini",
+  "set": "qZH",
+  "n": 228,
+  "correct": 153,
+  "accuracy": 0.6710526315789473,
+  "valid_rate": 0.9956140350877193
+}

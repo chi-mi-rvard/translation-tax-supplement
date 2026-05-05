@@ -1,0 +1,8 @@
+{
+  "model": "gpt-4o",
+  "set": "qEN",
+  "n": 228,
+  "correct": 188,
+  "accuracy": 0.8245614035087719,
+  "valid_rate": 1.0
+}

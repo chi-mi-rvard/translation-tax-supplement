@@ -1,0 +1,8 @@
+{
+  "model": "glm-4-air",
+  "set": "qZH",
+  "n": 228,
+  "correct": 164,
+  "accuracy": 0.7192982456140351,
+  "valid_rate": 0.9956140350877193
+}

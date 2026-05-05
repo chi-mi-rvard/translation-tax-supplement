@@ -1,0 +1,670 @@
+\documentclass{article}
+
+\usepackage[eandd]{neurips_2026}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsfonts}
+\usepackage{amsmath, amssymb}
+\usepackage{txfonts}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{multirow}
+\usepackage{graphicx}
+
+\title{The Translation Tax Is Not a Scalar: A Pilot Audit of English-Source Cue Inheritance in Chinese Multilingual Benchmarks}
+
+\author{%
+  Anonymous Authors\thanks{Author names and affiliations withheld for
+    double-blind review.}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Translated multilingual benchmarks are often criticized for preserving English-source
+artifacts, but the size and direction of this effect are rarely measured. We treat the
+Translation Tax as a latent quantity and evaluate three imperfect proxies in an
+English-to-Chinese audit. The main finding is not a large uniform inflation effect.
+Strict-QC back-translation gaps are small; an item-clustered estimate across Group-A
+models is positive at $+0.022\,[+0.001,+0.044]$ but parser-fragile (removing
+gpt-5.4-mini returns the CI to $[-0.008, +0.039]$); annotation calibration does not
+support item-level cue exploitation; and a six-of-nine native-control comparison
+reveals a model-family split rather than a scalar tax (two of three Chinese-optimized
+models substantially better on native INCLUDE, the third in the opposite direction).
+The paper treats translation-cue identifiability as a validity dimension for
+translated benchmarks and contributes a reporting checklist for the estimators,
+parser-fragility checks, and subgroup contrasts that audit papers should disclose.
+\end{abstract}
+
+\section{Introduction}
+
+The de facto standard for evaluating multilingual capability of LLMs depends on translated
+benchmarks. MMMLU is the multilingual translation of MMLU \citep{hendrycks2021mmlu} released
+by OpenAI in 2024; the source English MMLU contains approximately 14{,}042 test items across
+57 subjects, and the Chinese (\texttt{ZH\_CN}) subset matches this count.\footnote{We confirmed
+the actual item count programmatically; earlier drafts of this paper reported 15{,}908 items
+following a citation that conflated the MMLU benchmark size with a related dataset; we
+correct this here.} Belebele \citep{bandarkar2024belebele} is a parallel reading comprehension
+dataset spanning 122 language variants with approximately 900 items per variant. XCOPA
+\citep{ponti2020xcopa} covers 11 languages with all non-English data translated from English
+COPA. The translation processes were carefully implemented, but the structural fact that all
+non-English items derive from a common English source introduces a systematically
+underestimated side effect: model performance on non-English items may reflect not only true
+language understanding but also identification of English cues preserved through translation.
+\citet{artetxe2020translation} demonstrated precisely this mechanism in cross-lingual transfer,
+showing that translation introduces subtle artifacts that models exploit as non-semantic
+shortcuts.
+
+The NeurIPS 2025 workshop \emph{Centering Low Resource Languages and Cultures in the Age of
+Large Language Models} demonstrated rapidly rising community attention to multilingual
+evaluation. \citet{sitaram2025} explicitly identified three core challenges of multilingual
+benchmark evaluation: coverage, representativeness, and trust/scientific rigor. Translated
+English benchmarks were listed alongside US-centric framing as the two main representativeness
+deficiencies. \citet{wu2025} sharpened this concern by showing that translated benchmarks
+align far worse with local human judgments than natively constructed alternatives (Spearman
+$0.47$ vs.\ $0.68$). Yet rigorous quantification of how much benchmark score is driven by
+translation cues rather than true language understanding remains scarce.
+
+\paragraph{Contributions.} We make three contributions.
+\begin{enumerate}
+\item \textbf{Conceptual.} The paper defines the Translation Tax as the cue-driven
+component of translation-induced score shift, distinguished from semantic translation
+error, and gives estimator-specific decompositions with explicit identification
+assumptions.
+\item \textbf{Empirical.} The empirical study executes the back-translation estimator
+and a partial INCLUDE native-control comparison, with directional consistency analysis
+and a strict quality-controlled subset analysis. Point estimates and confidence
+intervals are reported as observed, including small effect sizes and wide CIs.
+\item \textbf{Reporting.} The paper proposes a translation cue identifiability reporting
+checklist that translated multilingual benchmark papers can adopt as a standard validity
+dimension at submission time.
+\end{enumerate}
+
+\paragraph{Scope.} The point estimates reported here are small ($1$--$5$ percentage
+points) and most individual cells do not exclude zero. The paper does not claim to have
+measured the latent Translation Tax; it reports proxy estimates with their identification
+assumptions disclosed. The full bilingual-human E2 estimator is not executed; the paper
+reports only a $30$-item single-annotator rubric-calibration run, which is treated as
+calibration evidence rather than as the full annotation estimator
+(Section~\ref{sec:annotation_pilot}). The study uses English-to-Chinese as a single
+case pair to enable detailed within-pair analysis rather than thin breadth across many
+languages.
+
+\section{Related Work}
+
+XNLI \citep{conneau2018xnli} extending MultiNLI to 14 non-English languages explicitly
+discussed translation effects on evaluation validity. XCOPA \citep{ponti2020xcopa} discussed
+translation effects in its Limitations section. Belebele \citep{bandarkar2024belebele}
+detailed its FLORES-200 translation pipeline quality control while acknowledging traces
+detectable by models. \citet{artetxe2020translation} systematically analyzed how translation
+artifacts in cross-lingual benchmarks create exploitable shortcuts: independent translation
+of premises and hypotheses reduced lexical overlap relative to English originals,
+introducing a spurious signal. Their work is the most direct predecessor to ours, though
+they focused on diagnosing artifact types rather than quantifying score inflation across
+benchmarks.
+
+\citet{wu2025}, surveying over 2{,}000 multilingual benchmarks published between 2021 and 2024,
+provided the most comprehensive recent evidence that translation quality directly undermines
+the validity of human preference alignment in multilingual evaluation. \citet{clark2020tydiqa}
+introduced TyDi QA, designed to avoid translationese artifacts by collecting questions
+natively. INCLUDE \citep{romanou2025include} sources items natively from regional exam pools
+across 44 languages; we use its Chinese subset as the non-translation control source for E3.
+
+Prompt sensitivity \citep{mizrahi2024multiprompt, zhuo2024prosa} is complementary to our
+focus on the linguistic validity of evaluation data. The work nearest to ours is
+\citet{artetxe2020translation}, which we extend by separating cue inheritance from
+translation noise and by quantifying score-level effects rather than diagnosing artifact
+types.
+
+\section{Formal Definitions and Identification}
+\label{sec:formal}
+
+\paragraph{Translation Tax.} For a translated benchmark $B$ in target language $L$ and model
+$M$, let $\text{score}_L(M)$ denote the observed score on the translated benchmark and
+$\text{score}_L^{\text{natural}}(M)$ denote the (unobservable) score on a hypothetical
+natural-$L$ version of the same items. The translation effect decomposes as:
+\[
+\text{score}_L(M) - \text{score}_L^{\text{natural}}(M) = \text{TT} + E,
+\]
+where $\text{TT}$ is the Translation Tax (cue-driven inflation from residual source-language
+structures) and $E$ is the Semantic Error Effect (degradation from meaning distortion). Since
+$\text{score}_L^{\text{natural}}$ is unobservable, TT is not directly identified from a
+single observable contrast. We use three complementary proxy estimators, each with its own
+identification assumptions, and triangulate (Figure~\ref{fig:triangulation}).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.7\linewidth]{figures/triangulation_diagram.png}
+\caption{Triangulation design. Three proxy estimators each provide partial evidence about
+the latent Translation Tax under different identification assumptions; no single estimator
+identifies TT alone. We report converging evidence with assumptions disclosed.}
+\label{fig:triangulation}
+\end{figure}
+
+\subsection{Estimator E1 (Back-Translation): Identification and Failure Modes}
+
+For an English-centric model $M_{\text{EN}}$, let $T_{\text{back}}$ denote the L-to-English
+back-translation pipeline and $q_L^{\text{back}} = T_{\text{back}}(q_L)$. The back-translation
+estimator is:
+\[
+\text{TT}_{\text{back}}(B, L, M_{\text{EN}}) = \text{score}_{\text{EN}}^{q_{\text{EN}}}(M_{\text{EN}})
+- \text{score}_{\text{EN}}^{q_L^{\text{back}}}(M_{\text{EN}}).
+\]
+
+\paragraph{What E1 identifies.} TT$_{\text{back}}$ measures the score gap that an
+English-centric model exhibits when shown items derived from English originals versus items
+derived from English originals translated to L and back. If the back-translation perfectly
+preserves semantic content, this gap reflects only the structural cue residue lost during
+the round trip---which is what we want.
+
+\paragraph{Failure modes (where E1 does not identify TT).}
+\begin{enumerate}
+\item[(F1)] \textbf{Back-translation noise.} Real back-translation pipelines introduce
+semantic noise $E_{\text{back}}$, so $\text{TT}_{\text{back}} \approx \text{TT} + E_{\text{back}}$.
+This makes $\text{TT}_{\text{back}}$ a noisy upper bound, not a clean identification of TT.
+BLEU and BERTScore quality control reduce but do not eliminate $E_{\text{back}}$.
+\item[(F2)] \textbf{Naturalness loss.} Back-translation may produce English text that is
+grammatical but unnatural; even an English-centric model may be confused by unnatural
+phrasing in ways unrelated to cue inheritance. The quantity we observe could therefore
+include English-text-quality penalties that have nothing to do with translation cues per se.
+\item[(F3)] \textbf{Asymmetric translation difficulty.} Some content (e.g., Chinese-specific
+cultural items in MMMLU's localized subjects) may be harder to back-translate than to translate
+forward, biasing $E_{\text{back}}$ in ways correlated with subject.
+\end{enumerate}
+
+This is why we explicitly do \emph{not} interpret a positive $\text{TT}_{\text{back}}$ as
+evidence of cue exploitation by itself. We treat it as one of three triangulating signals.
+
+\subsection{Estimator E2 (Bilingual Native Annotation): Planned}
+
+For a stratified random sample of items, two or more bilingual native annotators score each
+item on a 5-point Likert scale for three dimensions: \emph{cue identifiability}
+(can English-source structure be recognized?), \emph{cultural residue} (do non-Chinese
+cultural assumptions appear?), and \emph{syntactic residue} (does English syntactic structure
+persist?). We then compute Spearman correlation between cue identifiability and item-level
+TT$_{\text{back}}$ signal, reported separately by model subgroup.
+
+\paragraph{What E2 identifies.} If TT is real, items with higher human-rated cue identifiability
+should also exhibit larger model-level signals of cue exploitation. The key identification
+assumption is that human annotators can recognize cue residue with reliability above chance,
+measured by inter-annotator agreement (target weighted Cohen's $\kappa > 0.7$, with
+contingency procedures detailed in Section~\ref{sec:design}).
+
+\paragraph{Bias mitigation protocol.} Author-annotators introduce a potential expectation
+bias. The full E2 protocol blinds annotators to all model outputs, uses rubric anchor
+examples calibrated against held-out items, reports weighted $\kappa$ and Krippendorff's
+$\alpha$ (both appropriate for ordinal Likert data) rather than only unweighted $\kappa$,
+includes at least one external bilingual annotator, and reports a sensitivity analysis
+excluding items with disagreement.
+
+\paragraph{Status.} The empirical study includes a 30-item rubric-calibration run with one
+LLM-rubric annotator only; this is not the full bilingual-human estimator, and we report
+the calibration result in Section~\ref{sec:annotation_pilot} as a null/negative finding.
+
+\subsection{Estimator E3 (INCLUDE Non-Translation Control): Identification Scope}
+
+INCLUDE \citep{romanou2025include} sources items natively from Chinese regional exam pools
+rather than via translation. The paper compares model performance on translated benchmark
+Chinese items against INCLUDE Chinese items at the aggregate (per-model) level.
+
+\paragraph{What E3 identifies.} If models score systematically differently on translated
+versus natively-sourced Chinese items, the gap is suggestive of a translation-pipeline-
+specific signal beyond Chinese ability. Availability was confirmed: INCLUDE-base-44
+Chinese has 545 test items plus 40 validation items, all 4-choice multiple choice across
+57 topics including Driving License, professional exams, and academic content.
+
+\paragraph{Identification scope.} INCLUDE Chinese items are drawn from different content
+distributions than MMMLU Chinese (regional exams vs.\ academic subjects). The comparison
+implemented in this paper is an unmatched aggregate native-control comparison: it does
+not match items on difficulty, topic, or register. E3 is therefore an external-validity
+comparison rather than an item-level counterfactual; item-level effects cannot be
+isolated from content-distribution effects.
+
+\section{Experimental Design}
+\label{sec:design}
+
+\subsection{Benchmarks and Models}
+
+\paragraph{Benchmarks.} (1) MMMLU Chinese subset: the \texttt{ZH\_CN} test split released
+by OpenAI contains 14{,}042 items across 57 subjects, matching the MMLU test split used
+by the released MMMLU dataset; we draw a stratified subset of 228 items at 4 per subject
+(seed 42).
+(2) Belebele Chinese subset (\texttt{zho\_Hans}; 900 items); subset of 100 items (seed 42).
+(3) INCLUDE Chinese subset as non-translation control (545 test items, 4-choice).
+
+\paragraph{Models.} Nine total in three groups, all accessed via a unified provider gateway:
+\begin{itemize}
+\item Group A (English-centric frontier): gpt-4o, gpt-4o-mini, gpt-5.4-mini.
+\item Group B (Chinese-optimized): deepseek-chat, qwen-max, glm-4.5.
+\item Group C (Open-source multilingual mid-sized): llama-3.3-70b-instruct,
+qwen2.5-72b-instruct, glm-4-air.
+\end{itemize}
+Anthropic Claude and Google Gemini could not be included because the gateway provider's
+channels for both were unavailable during the analysis window. This narrows Group A's
+coverage and is discussed in Limitations.
+
+\subsection{Scoring Protocol}
+
+\paragraph{What we actually do.} Provider-API access does not uniformly expose log-probabilities
+across all nine models, so we use a \textbf{fixed-prompt, single-letter-extraction protocol},
+not the \texttt{lm-evaluation-harness} library. Specifically: zero-shot prompting with
+the question, four labeled choices, and an instruction to respond with a single letter
+(A, B, C, or D); answer parsing extracts the first matching letter from the response.
+We report parser validity rates per model (the proportion of responses that yielded a parsable
+letter); models with low validity rates are flagged. We use 0-shot for all benchmarks at this stage; a 5-shot replication is not part of this
+study.
+
+\paragraph{Why this matters.} The original literature on these benchmarks reports 5-shot
+results for MMMLU. The 0-shot setup here is therefore not directly comparable to published
+benchmark numbers in absolute terms; it is internally consistent across our three
+quantities ($q_{\text{ZH}}$, $q_{\text{EN}}$, $q_{\text{back}}$) for the same model, which
+is what TT$_{\text{back}}$ requires.
+
+\paragraph{Validity statistics.} Across the MMMLU 228-item sample, eight of nine models achieve
+parser validity $\geq 0.978$. The exception is gpt-5.4-mini ($0.825$), which sometimes returns
+multi-token reasoning before producing a letter; we report results for this model separately
+and exclude its $q_{\text{ZH}}$ items with parser failure from per-model accuracy estimates.
+
+\subsection{Back-Translation Pipeline}
+
+We use a commercial LLM (\texttt{deepseek-chat}) as the primary back-translation pipeline
+because (a) it produced higher BLEU scores than NLLB-200 distilled in preliminary tests,
+(b) the local NLLB-200 1.3B model exceeded our sandbox memory budget. Note that
+this conflicts with the methodological preference for an open reproducible pipeline; an
+NLLB-200 distilled-600M comparison is not part of this study.
+
+\paragraph{Quality control.} For each item, we compute BLEU between $q_{\text{EN}}$ (the
+original English item) and $q^{\text{back}}_L$ (the back-translated item). We attempted
+BERTScore F1 with \texttt{roberta-large}; the model download exceeded our sandbox disk
+budget during this analysis, so BLEU is the sole QC criterion. Items with BLEU $< 0.30$ are
+flagged \texttt{excluded\_qc} and strictly excluded from the TT$_{\text{back}}$ paired
+analysis.
+
+\paragraph{QC pass rates.} MMMLU sample: 213/228 items pass ($93.4\%$, mean BLEU $0.568$).
+Belebele sample: 87/100 items pass ($87.0\%$, mean BLEU $0.404$).
+
+\paragraph{Source alignment audit.} A separate concern is whether the $q_{\text{EN}}$,
+$q_{\text{ZH}}$, and $q^{\text{back}}$ records correspond to the same underlying source
+item. Misaligned English references would mechanically bias TT$_{\text{back}}$. We ran
+a triple-alignment audit against the MMMLU 228-item sample: all 228 IDs align across the
+three sources, and all 228 items have matching choice-counts (4 each). We then checked
+whether the gold-answer index is consistent between $q_{\text{EN}}$ and $q_{\text{ZH}}$
+as a content-level alignment proof, and found 2 mismatches (items \texttt{05954},
+\texttt{06001}, both in \texttt{high\_school\_world\_history}): the Chinese item and
+English item are entirely different questions, indicating a source-side alignment error
+in MMMLU \texttt{ZH\_CN} for those positions. Both flagged items are already excluded
+by the BLEU $< 0.30$ QC filter (BLEU $= 0.041$ and $0.025$), so the strict-QC subset
+below is unaffected. The audit script and detailed results are released as
+\texttt{run\_alignment\_audit.py} and \texttt{results/alignment\_audit.json}.
+
+\section{Results}
+\label{sec:results}
+
+We report \textbf{strict-QC} TT$_{\text{back}}$ estimates: paired comparisons restricted to
+items where (a) the back-translation passed BLEU QC, (b) the model produced parsable answers
+on both $q_{\text{EN}}$ and $q^{\text{back}}_L$. This corrects an issue in the initial
+earlier scoring run where some QC-failed items were included.
+
+\subsection{TT$_{\text{back}}$ Point Estimates and Confidence Intervals}
+
+Table~\ref{tab:tt_back_strict} reports the strict-QC TT$_{\text{back}}$ paired bootstrap
+estimates (10{,}000 resamples, seed 42) for the three Group-A models on the two
+benchmarks.
+
+\begin{table}[h]
+\centering
+\caption{Strict-QC TT$_{\text{back}}$ estimates (paired bootstrap, 10{,}000 resamples).
+Strict QC restricts to items with BLEU $\geq 0.30$ \emph{and} valid model predictions on both
+$q_{\text{EN}}$ and $q^{\text{back}}_L$. Discordant counts are paired items where one set is
+correct and the other incorrect; ties are paired items where both are correct or both are
+incorrect.}
+\label{tab:tt_back_strict}
+\small
+\begin{tabular}{llrrrrrrr}
+\toprule
+\textbf{Bench} & \textbf{Model} & \textbf{n} & $q_{\text{EN}}$ & $q^{\text{back}}$ &
+\textbf{TT$_{\text{back}}$} & \textbf{95\% CI} & \textbf{Pos/Neg} & \textbf{Sign p} \\
+\midrule
+\multirow{3}{*}{MMMLU}
+ & gpt-4o       & 209 & 0.818 & 0.789 & $+0.029$ & $[-0.005,+0.067]$ & 10/4 & 0.180 \\
+ & gpt-4o-mini  & 209 & 0.746 & 0.742 & $+0.005$ & $[-0.038,+0.048]$ & 11/10 & 1.000 \\
+ & gpt-5.4-mini & 169 & 0.876 & 0.828 & $+0.047$ & $[+0.006,+0.095]$ & 12/4 & 0.077 \\
+\midrule
+\multirow{3}{*}{Belebele}
+ & gpt-4o       & 87 & 0.977 & 0.954 & $+0.023$ & $[+0.000,+0.057]$ & 2/0 & 0.500 \\
+ & gpt-4o-mini  & 87 & 0.954 & 0.954 & $+0.000$ & $[-0.046,+0.046]$ & 2/2 & 1.000 \\
+ & gpt-5.4-mini & 82 & 0.976 & 0.963 & $+0.012$ & $[-0.024,+0.061]$ & 2/1 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{What we see.} Five of six cells produce positive point estimates and one is
+exactly zero; no cell is negative. One cell, MMMLU/gpt-5.4-mini, has a bootstrap CI that
+narrowly excludes zero ($[+0.006, +0.095]$), but this is also the model with the lowest
+parser validity (Section~\ref{sec:design}) and does not pass the exact sign-test criterion
+($12$/$4$ discordant, sign-test $p=0.077$). The cell is therefore a fragile positive
+rather than a robust significant result. The other five cells have bootstrap CIs that
+include zero, with the Belebele/gpt-4o lower bound touching zero.
+Figure~\ref{fig:forest_tt_back} visualizes the same numbers.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{figures/forest_tt_back.png}
+\caption{Strict-QC TT$_{\text{back}}$ across six (model x benchmark) cells.
+Point estimates with 95\% paired-bootstrap CIs. Five of six cells are positive and
+one is exactly zero; most individual CIs contain zero. Effect sizes are small in
+magnitude (range $0.000$--$0.047$).}
+\label{fig:forest_tt_back}
+\end{figure}
+
+\subsection{Cross-Cell Directional Consistency}
+
+Across the six cells, all non-zero point estimates have the same sign (five positive,
+one exactly zero). The cells share a single back-translation pipeline, scoring protocol,
+and item universe and are not independent, so the paper does not rest its claims on
+cross-cell inference; the pattern is reported as descriptive directional evidence
+rather than as a hypothesis test against a null.\footnote{If the five non-zero cells
+were treated as independent draws under a no-effect null, an exact sign-test
+probability would be $2^{-5} = 0.0313$ one-sided ($0.0625$ two-sided). We do not
+claim this number, because the independence assumption is not supported by the
+design: the pipeline-shared correlation could be either positive (a single bad item
+or scoring quirk inflates estimates across cells) or negative (a per-model parser
+failure pulls estimates back toward zero); either direction undermines the
+binomial-tail interpretation. The primary inferential summary is the
+item-clustered bootstrap of Section~\ref{sec:item_clustered}.}
+
+\paragraph{Interpretation.} The directional consistency is suggestive of a small
+positive structural effect. With only six correlated cells the evidence is exploratory
+and the paper does not rest its claims on cross-cell inference.
+
+\paragraph{Sensitivity analysis: excluding gpt-5.4-mini.} The largest single TT$_{\text{back}}$
+estimate ($+0.047$ on MMMLU) comes from gpt-5.4-mini, which also has the lowest parser
+validity in the sample ($0.825$ on $q_{\text{ZH}}$, $0.864$ on $q_{\text{EN}}$, $0.870$ on
+$q^{\text{back}}$). Excluding gpt-5.4-mini entirely, the remaining four cells are MMMLU
+gpt-4o $+0.029$, MMMLU gpt-4o-mini $+0.005$, Belebele gpt-4o $+0.023$, Belebele
+gpt-4o-mini $0.000$: three positive, one zero, zero negative. The sign of the effect is
+unchanged but the directional pattern is weaker. The main table retains gpt-5.4-mini
+because removal does not flip the qualitative finding; readers who weight only models
+with $\geq 0.95$ parser validity should rely on the gpt-4o and gpt-4o-mini cells.
+
+\subsection{Item-Clustered Bootstrap (Primary Inference)}
+\label{sec:item_clustered}
+
+Because the six cells share items, scoring, and pipeline, a cross-cell binomial test
+overstates evidence by treating correlated observations as independent. We therefore
+report an item-level cluster bootstrap as the primary inferential object: each cluster
+is one $(\text{benchmark}, \text{item})$ pair containing up to three Group-A model
+observations of $\text{acc}_{\text{EN}} - \text{acc}_{\text{back}}$. Resampling
+$n_{\text{clusters}}=296$ clusters with replacement ($B = 10{,}000$, seed $42$) gives
+\[
+\widehat{\text{TT}}_{\text{cluster}} = +0.022, \quad
+95\% \text{ CI} = [+0.001, +0.044].
+\]
+The CI excludes zero, providing the paper's strongest single piece of evidence for a
+small positive translation tax averaged across items and Group-A models, after item
+correlation is accounted for. Two sensitivity checks: excluding gpt-5.4-mini (the
+parser-fragile model) gives $+0.015 \, [-0.008, +0.039]$, with the CI now including zero;
+restricting to MMMLU items only gives $+0.026 \, [-0.002, +0.054]$, with the lower bound
+just below zero. The item-clustered estimate is consistent with the cell-level pattern
+but is more conservative than a cross-cell sign test because it does not assume
+independence across cells; we treat it, rather than the binomial, as the primary
+quantitative summary.
+
+\subsection{Per-Subject Heterogeneity and Cross-Benchmark Consistency}
+
+Per-subject sample sizes (3--4 items per MMMLU subject) are too small for individual-subject
+conclusions; across the 57 subjects, gpt-4o has 10 positive vs.\ 4 negative ($43$ ties),
+gpt-5.4-mini has 12 positive vs.\ 4 negative (sign $p=0.077$). Subjects positive across
+multiple Group-A models include world\_religions, college\_physics, conceptual\_physics,
+high\_school\_chemistry, security\_studies; this is exploratory pattern observation, not
+a claim about ``cue-vulnerable'' subjects. Cross-benchmark consistency for gpt-4o
+(MMMLU $+0.029$, Belebele $+0.023$, difference $0.006$) is well within bootstrap noise
+of either estimate, suggesting the small TT$_{\text{back}}$ signal is reproduced across
+two independently constructed benchmarks for the same model.
+
+\subsection{BLEU Quality vs.\ Item-Level TT Signal}
+
+If translation noise alone drove TT$_{\text{back}}$, we would expect items with lower BLEU
+to show larger gaps. Spearman correlations between item BLEU and item-level TT signal
+($q_{\text{EN}}$ accuracy minus $q^{\text{back}}$ accuracy) for each Group-A model on
+MMMLU yield $|\rho| < 0.06$ in all cases ($p > 0.43$). This reduces one simple
+translation-noise explanation: items where back-translation has lower lexical overlap with
+the original do not systematically produce larger TT$_{\text{back}}$. We do \emph{not} read
+this as positive evidence for cue identification: BLEU is a coarse measure of translation
+quality and cannot capture semantic distortion, naturalness, choice ordering, or domain
+mismatch, all of which could in principle drive TT$_{\text{back}}$ without correlating with
+BLEU. The result is a weak negative finding against one mechanism, not support for another.
+
+\subsection{Group-Level Accuracy on $q_{\text{ZH}}$ (MMMLU)}
+
+We tested whether English-centric models (Group A) outperform Chinese-optimized (Group B) or
+open-source multilingual (Group C) on translated Chinese MMMLU. Group means: $\mathrm{A_{en}} = 0.705$, $\mathrm{B_{zh}} = 0.694$, $\mathrm{C_{open}} = 0.750$. Group A and Group B are within $0.011$ of each other;
+Group C (with qwen2.5-72b at $0.807$) leads. \textbf{This does not support} the hypothesis
+that English-centric models systematically exploit cues to outperform Chinese-optimized
+models on the translated benchmark. The cue exploitation hypothesis, if it holds, must
+operate at item-level variation rather than aggregate accuracy.
+
+\subsection{INCLUDE Non-Translation Control (E3)}
+
+INCLUDE Chinese (545 four-choice items) was scored on six models: three Group-A and
+three Group-B. Aggregate accuracies (Wilson 95\% CI) and bootstrap gap MMMLU $-$ INCLUDE:
+\begin{itemize}
+\item \textbf{Group A (English-centric):}
+gpt-4o $0.784$ vs $0.782$, gap $+0.002$ $[-0.064, +0.065]$;
+gpt-4o-mini $0.674$ vs $0.645$, gap $+0.029$ $[-0.043, +0.101]$;
+gpt-5.4-mini $0.803$ vs $0.791$, gap $+0.012$ $[-0.057, +0.076]$.
+All three CIs include zero.
+\item \textbf{Group B (Chinese-optimized):}
+deepseek-chat $0.767$ vs $0.845$, gap $\mathbf{-0.078}$ $\mathbf{[-0.143, -0.015]}$;
+qwen-max $0.727$ vs $0.851$, gap $\mathbf{-0.125}$ $\mathbf{[-0.190, -0.059]}$;
+glm-4.5 $0.612$ vs $0.572$, gap $+0.040$ $[-0.037, +0.115]$.
+Two of three Group-B CIs exclude zero in the negative direction; glm-4.5's CI
+includes zero and is positive in sign.
+\end{itemize}
+
+\paragraph{Subgroup pattern.} Two of three Chinese-optimized models (deepseek-chat
+$-7.8$pp; qwen-max $-12.5$pp) score substantially lower on translated MMMLU Chinese
+than on natively-sourced INCLUDE Chinese, with CIs excluding zero. The third Group-B
+model, glm-4.5, runs the other way ($+4.0$pp, CI including zero) and has substantially
+lower overall accuracy, making the gap estimate noisier. The two-of-three pattern is
+compatible with a subgroup reading in which stronger native Chinese training advantages
+models on native Chinese text, but is not a universal Group-B effect. INCLUDE and MMMLU
+differ in domain, register, and construction, so a Group-B model's higher INCLUDE score
+could also reflect distributional differences rather than translation-cue asymmetry;
+full identification would require item-matched native-vs-translated pairs that INCLUDE
+does not provide.
+
+Group A models show small positive gaps consistent with zero; the Group A E3 estimates
+($+0.002$, $+0.029$, $+0.012$) are similar in scale to E1 TT$_{\text{back}}$ estimates
+($+0.029$, $+0.005$, $+0.047$).
+
+\paragraph{Three readings of the Group A near-zero pattern.} (a) Cue exploitation is
+small or absent for frontier English-centric models on this language pair; (b) MMMLU
+(academic) and INCLUDE (regional-exam) content distributions differ enough that
+aggregate comparison is uninformative; (c) the two benchmarks coincide in difficulty
+for these models. The Group-B pattern suggests a possible model-family interaction, but
+it does not rule out group-specific domain fit to INCLUDE-style regional exam items:
+Chinese-optimized models may be more familiar with Chinese regional-exam content and
+register, independent of any translation-cue effect on MMMLU. The six-model result is
+exploratory; three models (all Group C) remain unscored in this report.
+
+\subsection{Annotation Pilot (E2 Calibration)}
+\label{sec:annotation_pilot}
+
+A 30-item annotation calibration was run using a structured rubric covering three
+dimensions on a 5-point Likert scale: cue score (English-source identifiability),
+cultural residue, and syntactic residue. 26 items received complete annotations (4 items
+fell on QC-excluded back-translations and were not annotated). Annotation distribution:
+cue score mean $3.08$ (sd $0.55$, range 2--4); cultural residue mean $2.58$ (sd $1.18$,
+range 1--5, with high\_school\_us\_history correctly identified at $5$, abstract\_algebra
+at $1$); syntactic residue mean $2.58$ (sd $0.57$, range 1--3).
+
+\paragraph{Annotation correlation.} Spearman correlations
+between annotation cue score and item-level TT signal (model accuracy on
+$q_{\text{EN}}$ minus accuracy on $q^{\text{back}}_L$) are: gpt-4o cue\_score
+$\rho = -0.34$ ($p = 0.072$); gpt-4o-mini $\rho = 0.00$ (all 26 paired items tied);
+gpt-5.4-mini cue\_score $\rho = +0.05$ ($p = 0.82$). The gpt-4o coefficient is
+directionally opposite to what the cue exploitation hypothesis predicts (we expected
+positive correlation: higher cue score $\Rightarrow$ larger TT signal). The
+cultural\_residue and syntactic\_residue correlations are also small or negative.
+
+Two factors reduce the interpretability of this calibration. First, of 26 annotated items, 25
+produce TT signal $= 0$ (both $q_{\text{EN}}$ and $q^{\text{back}}_L$ correctly answered
+or both incorrectly answered); only 1 is discordant. The Spearman test on a sample with
+96\% ties is severely underpowered. Second, this calibration uses a single LLM-rubric annotator
+(gpt-4o applied to a structured rubric prompt), not two independent bilingual humans.
+This is not the protocol the paper ultimately requires.
+
+It is reported as a null/negative result: the annotation estimator E2 cannot
+support the cue exploitation hypothesis at this sample size and protocol. A full E2 study
+requires larger n, two independent bilingual human annotators, and a sample stratified
+to over-sample TT-discordant items rather than uniformly sampled items.
+
+\subsection{Parser Validity Audit}
+
+We report parser validity per model-set as a check on whether extraction failures bias
+accuracy estimates. 8 of 9 models on MMMLU achieve validity $\geq 0.978$; the exception
+is gpt-5.4-mini at $0.825$ on $q_{\text{ZH}}$, $0.864$ on $q_{\text{EN}}$, $0.870$ on
+$q^{\text{back}}$. Inspection of parser failures reveals empty raw responses, consistent
+with token-budget truncation on an extended-reasoning model. We report gpt-5.4-mini results
+on validity-restricted subsets; the strict-QC analysis in Section~\ref{sec:results}
+already excludes parser-failed items.
+
+\section{Discussion}
+
+\paragraph{What this does show.} Across six cells under strict QC, all non-zero point
+estimates have the same sign; one cell (MMMLU/gpt-5.4-mini) has a bootstrap CI that
+narrowly excludes zero $[+0.006, +0.095]$ but is parser-fragile and fails the exact
+sign-test criterion. The primary inferential summary is the item-clustered bootstrap
+of \S\ref{sec:item_clustered}: averaging across 296 item clusters and three Group-A
+models, $\widehat{\text{TT}}_{\text{cluster}} = +0.022$ with $95\%$ CI $[+0.001, +0.044]$
+--- a small but measurable positive effect after item correlation is respected.
+Cross-benchmark consistency for gpt-4o (MMMLU $+0.029$, Belebele $+0.023$) is one of
+the stronger patterns within the cell-level table.
+
+\paragraph{What it does not show.} The item-clustered bootstrap is sensitive to
+gpt-5.4-mini: removing that model returns the CI to $[-0.008, +0.039]$. The
+Group-level hypothesis that English-centric models outperform on translated Chinese is
+not supported. E2 is single-annotator and underpowered. The small effect sizes are
+also compatible with frontier models being less vulnerable to surface artifacts and
+with EN--CN cue preservation being weaker than other pairs; distinguishing these
+explanations requires E2 and E3 evidence at scale.
+
+\section{Translation Cue Identifiability Reporting Checklist}
+
+We propose that translated multilingual benchmark papers report at submission:
+(1) per-item back-translation similarity (BLEU, BERTScore F1) with QC pass rate, plus a
+quality-controlled subset analysis; (2) bilingual native annotation cue scores for at
+least one language pair where budget permits, with weighted Cohen's $\kappa$;
+(3) Spearman correlation between cue scores and item-level accuracy, by subgroup
+(English-centric vs.\ target-language optimized); (4) paired comparison against a
+same-region non-translation control where feasible. We propose this as encouraged
+reporting, not a mandatory requirement.
+
+\section{Reproducibility and Limitations}
+
+The accompanying package recomputes the reported estimates from cached item-level
+outputs. It contains the back-translation cache with QC flags, per-model scoring
+outputs, and five analysis scripts (strict-QC paired bootstrap, item-clustered
+bootstrap, INCLUDE control comparison, single-annotator E2 correlation, source-alignment
+audit) plus a \texttt{reproduce\_all.py} driver with cached-verification and
+\texttt{--full} re-derivation modes. The package is also mirrored at the
+anonymous repository
+\url{https://github.com/chi-mi-rvard/translation-tax-supplement}; the OpenReview
+supplement and the GitHub mirror contain identical content.
+
+\paragraph{Scale and coverage.} MMMLU $n=228$ (per-subject $n=3$--$4$ too small for
+subject-level conclusions); Belebele $n=100$. Single language pair (EN--CN). Group A
+is OpenAI-family only due to provider gateway constraints during this analysis window.
+
+\paragraph{Estimator status.} E1 plus its item-clustered aggregation is the strongest
+completed contrast; E2 is a single-annotator calibration directionally opposite the cue
+exploitation hypothesis on gpt-4o ($\rho = -0.34$, $p = 0.072$); E3 covers six of nine
+models. The study lacks human E2 at scale, full nine-model E3, lm-evaluation-harness
+replication, and BERTScore/NLLB-200 sensitivity checks. Belebele has a ceiling effect;
+INCLUDE differs from MMMLU in genre and is an external-validity comparison.
+
+\bibliographystyle{plainnat}
+\begin{thebibliography}{99}
+
+\bibitem[Artetxe et al.(2020)]{artetxe2020translation}
+Mikel Artetxe, Gorka Labaka, and Eneko Agirre.
+\newblock Translation artifacts in cross-lingual transfer learning.
+\newblock In \emph{EMNLP}, 2020.
+
+\bibitem[Bandarkar et al.(2024)]{bandarkar2024belebele}
+Lucas Bandarkar, Davis Liang, Benjamin Muller, Mikel Artetxe, Satya Narayan
+  Shukla, Donald Husa, Naman Goyal, Abhinandan Krishnan, Luke Zettlemoyer, and
+  Madian Khabsa.
+\newblock The {B}elebele benchmark: a parallel reading comprehension dataset in
+  122 language variants.
+\newblock In \emph{ACL}, 2024.
+
+\bibitem[Clark et al.(2020)]{clark2020tydiqa}
+Jonathan~H. Clark, Eunsol Choi, Michael Collins, Dan Garrette, Tom Kwiatkowski,
+  Vitaly Nikolaev, and Jennimaria Palomaki.
+\newblock {T}y{D}i {QA}: A benchmark for information-seeking question answering
+  in typologically diverse languages.
+\newblock \emph{TACL}, 8:454--470, 2020.
+
+\bibitem[Conneau et al.(2018)]{conneau2018xnli}
+Alexis Conneau, Ruty Rinott, Guillaume Lample, Adina Williams, Samuel Bowman,
+  Holger Schwenk, and Veselin Stoyanov.
+\newblock {XNLI}: Evaluating cross-lingual sentence representations.
+\newblock In \emph{EMNLP}, 2018.
+
+\bibitem[Hendrycks et al.(2021)]{hendrycks2021mmlu}
+Dan Hendrycks, Collin Burns, Steven Basart, Andy Zou, Mantas Mazeika, Dawn
+  Song, and Jacob Steinhardt.
+\newblock Measuring massive multitask language understanding.
+\newblock In \emph{ICLR}, 2021.
+
+\bibitem[Mizrahi et al.(2024)]{mizrahi2024multiprompt}
+Moran Mizrahi, Guy Kaplan, Dan Malkin, Rotem Dror, Dafna Shahaf, and Gabriel
+  Stanovsky.
+\newblock State of what art? a call for multi-prompt {LLM} evaluation.
+\newblock \emph{TACL}, 12:933--949, 2024.
+
+\bibitem[Ponti et al.(2020)]{ponti2020xcopa}
+Edoardo~Maria Ponti, Goran Glava\v{s}, Olga Majewska, Qianchu Liu, Ivan
+  Vuli\'{c}, and Anna Korhonen.
+\newblock {XCOPA}: A multilingual dataset for causal commonsense reasoning.
+\newblock In \emph{EMNLP}, 2020.
+
+\bibitem[Romanou et al.(2025)]{romanou2025include}
+Angelika Romanou, Negar Foroutan, Anna Sotnikova, Sree~Harsha Tanneru, Zeming
+  Chen, Antoine Bosselut, and Syrielle Montariol.
+\newblock {INCLUDE}: Evaluating multilingual language understanding with
+  regional knowledge.
+\newblock In \emph{ICLR}, 2025.
+
+\bibitem[Sitaram(2025)]{sitaram2025}
+Sunayana Sitaram.
+\newblock Coverage, representativeness, trust and scientific rigor in
+  multilingual benchmark evaluation.
+\newblock Invited talk, NeurIPS 2025 Workshop on Centering Low Resource
+  Languages and Cultures.
+
+\bibitem[Wu et al.(2025)]{wu2025}
+Minghao Wu, Weixuan Wang, Sinuo Liu, Huifeng Yin, Xintong Wang, Yu Zhao, Chenyang Lyu, Longyue Wang, Weihua Luo, and Kaifu Zhang.
+\newblock The bitter lesson learned from 2{,}000+ multilingual benchmarks.
+\newblock arXiv:2504.15521, 2025.
+
+\bibitem[Zhuo et al.(2024)]{zhuo2024prosa}
+Jingming Zhuo, Songyang Zhang, Xinyu Fang, Haodong Duan, Dahua Lin, and Kai
+  Chen.
+\newblock {ProSA}: Assessing and understanding the prompt sensitivity of
+  {LLM}s.
+\newblock In \emph{EMNLP Findings}, 2024.
+
+\end{thebibliography}
+
+\input{checklist_frame1.tex}
+
+\end{document}

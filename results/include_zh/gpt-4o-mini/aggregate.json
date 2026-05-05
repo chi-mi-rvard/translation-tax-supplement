@@ -1,0 +1,10 @@
+{
+  "model": "gpt-4o-mini",
+  "set": "qZH_native_control",
+  "n": 545,
+  "n_correct": 351,
+  "n_valid": 544,
+  "accuracy": 0.6440366972477064,
+  "valid_rate": 0.998165137614679,
+  "complete": true
+}

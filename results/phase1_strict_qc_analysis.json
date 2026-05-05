@@ -1,0 +1,97 @@
+{
+  "mmmlu": [
+    {
+      "model": "gpt-4o",
+      "n_strict": 209,
+      "qEN_acc": 0.8181818181818182,
+      "qback_acc": 0.7894736842105263,
+      "TT_back": 0.028708133971291867,
+      "ci95_low": -0.004784688995215311,
+      "ci95_high": 0.06698564593301436,
+      "bootstrap_zero_crossing_rate": 0.131,
+      "discordant_pos": 10,
+      "discordant_neg": 4,
+      "ties": 195,
+      "p_sign_exact": 0.1795654296875
+    },
+    {
+      "model": "gpt-4o-mini",
+      "n_strict": 209,
+      "qEN_acc": 0.7464114832535885,
+      "qback_acc": 0.7416267942583732,
+      "TT_back": 0.004784688995215311,
+      "ci95_low": -0.03827751196172249,
+      "ci95_high": 0.04784688995215311,
+      "bootstrap_zero_crossing_rate": 0.9102,
+      "discordant_pos": 11,
+      "discordant_neg": 10,
+      "ties": 188,
+      "p_sign_exact": 1.0
+    },
+    {
+      "model": "gpt-5.4-mini",
+      "n_strict": 169,
+      "qEN_acc": 0.8757396449704142,
+      "qback_acc": 0.8284023668639053,
+      "TT_back": 0.047337278106508875,
+      "ci95_low": 0.005917159763313609,
+      "ci95_high": 0.09467455621301775,
+      "bootstrap_zero_crossing_rate": 0.047,
+      "discordant_pos": 12,
+      "discordant_neg": 4,
+      "ties": 153,
+      "p_sign_exact": 0.076812744140625
+    }
+  ],
+  "belebele": [
+    {
+      "model": "gpt-4o",
+      "n_strict": 87,
+      "qEN_acc": 0.9770114942528736,
+      "qback_acc": 0.9540229885057471,
+      "TT_back": 0.022988505747126436,
+      "ci95_low": 0.0,
+      "ci95_high": 0.05747126436781609,
+      "bootstrap_zero_crossing_rate": 0.2732,
+      "discordant_pos": 2,
+      "discordant_neg": 0,
+      "ties": 85,
+      "p_sign_exact": 0.5
+    },
+    {
+      "model": "gpt-4o-mini",
+      "n_strict": 87,
+      "qEN_acc": 0.9540229885057471,
+      "qback_acc": 0.9540229885057471,
+      "TT_back": 0.0,
+      "ci95_low": -0.04597701149425287,
+      "ci95_high": 0.04597701149425287,
+      "bootstrap_zero_crossing_rate": 1.0,
+      "discordant_pos": 2,
+      "discordant_neg": 2,
+      "ties": 83,
+      "p_sign_exact": 1.0
+    },
+    {
+      "model": "gpt-5.4-mini",
+      "n_strict": 82,
+      "qEN_acc": 0.975609756097561,
+      "qback_acc": 0.9634146341463414,
+      "TT_back": 0.012195121951219513,
+      "ci95_low": -0.024390243902439025,
+      "ci95_high": 0.06097560975609756,
+      "bootstrap_zero_crossing_rate": 0.7916,
+      "discordant_pos": 2,
+      "discordant_neg": 1,
+      "ties": 79,
+      "p_sign_exact": 1.0
+    }
+  ],
+  "directional_summary": {
+    "n_cells": 6,
+    "n_positive": 5,
+    "n_zero": 1,
+    "n_negative": 0,
+    "sign_test_p": 0.0625
+  }
+}

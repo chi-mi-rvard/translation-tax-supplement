@@ -1,0 +1,9 @@
+{
+  "model": "gpt-4o",
+  "group": "A_en",
+  "n_items": 100,
+  "n_correct": 94,
+  "n_valid_response": 100,
+  "accuracy": 0.94,
+  "valid_response_rate": 1.0
+}

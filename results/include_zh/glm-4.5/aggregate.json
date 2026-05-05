@@ -1,0 +1,10 @@
+{
+  "model": "glm-4.5",
+  "set": "qZH_native_control",
+  "n": 545,
+  "n_correct": 312,
+  "n_valid": 545,
+  "accuracy": 0.5724770642201835,
+  "valid_rate": 1.0,
+  "complete": true
+}

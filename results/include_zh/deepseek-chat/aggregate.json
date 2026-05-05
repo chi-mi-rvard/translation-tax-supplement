@@ -1,0 +1,10 @@
+{
+  "model": "deepseek-chat",
+  "set": "qZH_native_control",
+  "n": 545,
+  "n_correct": 441,
+  "n_valid": 522,
+  "accuracy": 0.8091743119266055,
+  "valid_rate": 0.9577981651376147,
+  "complete": true
+}

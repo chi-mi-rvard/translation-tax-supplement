@@ -1,0 +1,11 @@
+{
+  "model": "gpt-5.4-mini",
+  "set": "qEN",
+  "n": 228,
+  "n_correct": 169,
+  "n_valid": 197,
+  "accuracy": 0.7412280701754386,
+  "valid_rate": 0.8640350877192983,
+  "errors": 0,
+  "complete": true
+}

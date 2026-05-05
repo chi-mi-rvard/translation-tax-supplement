@@ -1,0 +1,131 @@
+{
+  "n_qzh": 228,
+  "n_qen": 228,
+  "n_qback": 228,
+  "n_triple_aligned": 228,
+  "gold_answer_mismatches": {
+    "count": 2,
+    "items": [
+      {
+        "id": "05954",
+        "subject": "high_school_world_history",
+        "qzh_gold": 3,
+        "qen_gold": 0
+      },
+      {
+        "id": "06001",
+        "subject": "high_school_world_history",
+        "qzh_gold": 2,
+        "qen_gold": 0
+      }
+    ]
+  },
+  "choice_count_mismatches": {
+    "count": 0,
+    "items": []
+  },
+  "qc_flag_distribution": {
+    "ok": 213,
+    "excluded_qc": 14,
+    "excluded_qc_empty_translation": 1
+  },
+  "bleu_distribution": {
+    "n": 228,
+    "mean": 0.567846274264159,
+    "min": 0.0,
+    "max": 1.0000000000000004,
+    "n_below_0.30": 15
+  },
+  "low_bleu_items": [
+    {
+      "id": "00162",
+      "bleu": 0.26643497749087447,
+      "qc_flag": "excluded_qc",
+      "subject": "anatomy"
+    },
+    {
+      "id": "00996",
+      "bleu": 0.25262510734948945,
+      "qc_flag": "excluded_qc",
+      "subject": "college_computer_science"
+    },
+    {
+      "id": "03516",
+      "bleu": 0.2431103233286729,
+      "qc_flag": "excluded_qc",
+      "subject": "high_school_geography"
+    },
+    {
+      "id": "03866",
+      "bleu": 0.12238526325578518,
+      "qc_flag": "excluded_qc",
+      "subject": "high_school_macroeconomics"
+    },
+    {
+      "id": "04004",
+      "bleu": 0.2333104578212638,
+      "qc_flag": "excluded_qc",
+      "subject": "high_school_macroeconomics"
+    },
+    {
+      "id": "05033",
+      "bleu": 0.23087935995796494,
+      "qc_flag": "excluded_qc",
+      "subject": "high_school_psychology"
+    },
+    {
+      "id": "05158",
+      "bleu": 0.2651151350658208,
+      "qc_flag": "excluded_qc",
+      "subject": "high_school_psychology"
+    },
+    {
+      "id": "05944",
+      "bleu": 0.007577516519144849,
+      "qc_flag": "excluded_qc",
+      "subject": "high_school_world_history"
+    },
+    {
+      "id": "05954",
+      "bleu": 0.024687927181373248,
+      "qc_flag": "excluded_qc",
+      "subject": "high_school_world_history"
+    },
+    {
+      "id": "06001",
+      "bleu": 0.04126044255545242,
+      "qc_flag": "excluded_qc",
+      "subject": "high_school_world_history"
+    },
+    {
+      "id": "06791",
+      "bleu": 0.132081617915701,
+      "qc_flag": "excluded_qc",
+      "subject": "logical_fallacies"
+    },
+    {
+      "id": "08423",
+      "bleu": 0.0,
+      "qc_flag": "excluded_qc_empty_translation",
+      "subject": "moral_disputes"
+    },
+    {
+      "id": "09985",
+      "bleu": 0.29438608186423143,
+      "qc_flag": "excluded_qc",
+      "subject": "philosophy"
+    },
+    {
+      "id": "13820",
+      "bleu": 0.2284500651785523,
+      "qc_flag": "excluded_qc",
+      "subject": "virology"
+    },
+    {
+      "id": "13901",
+      "bleu": 0.2933845108119222,
+      "qc_flag": "excluded_qc",
+      "subject": "world_religions"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "model": "llama-3.3-70b-instruct",
+  "group": "C_open",
+  "n_items": 100,
+  "n_correct": 97,
+  "n_valid_response": 100,
+  "accuracy": 0.97,
+  "valid_response_rate": 1.0
+}

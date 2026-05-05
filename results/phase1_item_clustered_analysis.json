@@ -1,0 +1,37 @@
+{
+  "design": "item-clustered bootstrap of TT_back across Group A models, strict-QC subset",
+  "models": [
+    "gpt-4o",
+    "gpt-4o-mini",
+    "gpt-5.4-mini"
+  ],
+  "n_records": 843,
+  "n_clusters_item_benchmark": 296,
+  "n_mmmlu_items": 209,
+  "n_belebele_items": 87,
+  "primary": {
+    "B": 10000,
+    "seed": 42,
+    "cluster_mean_tt": 0.021959459459459457,
+    "ci95_lo": 0.0005630630630630625,
+    "ci95_hi": 0.04448198198198198,
+    "ci_excludes_zero": true
+  },
+  "sensitivity_no_gpt54mini": {
+    "B": 10000,
+    "seed": 42,
+    "cluster_mean_tt": 0.015202702702702704,
+    "ci95_lo": -0.008445945945945946,
+    "ci95_hi": 0.03885135135135135,
+    "n_clusters": 296
+  },
+  "sensitivity_mmmlu_only": {
+    "B": 10000,
+    "seed": 42,
+    "cluster_mean_tt": 0.025518341307814992,
+    "ci95_lo": -0.0023923444976076554,
+    "ci95_hi": 0.05422647527910686,
+    "n_clusters": 209
+  },
+  "interpretation": "Item-clustered bootstrap respects item-level correlation across Group-A models in the strict-QC subset. Each cluster is one (benchmark, item) pair with up to three model observations. Replaces the cross-cell binomial sign test, which assumed cell independence."
+}

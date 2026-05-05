@@ -1,0 +1,11 @@
+{
+  "model": "gpt-4o",
+  "set": "qback",
+  "n": 223,
+  "n_correct": 178,
+  "n_valid": 223,
+  "accuracy": 0.7982062780269058,
+  "valid_rate": 1.0,
+  "errors": 0,
+  "complete": true
+}

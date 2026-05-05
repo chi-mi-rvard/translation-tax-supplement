@@ -1,0 +1,9 @@
+{
+  "model": "gpt-4o-mini",
+  "group": "A_en",
+  "n_items": 100,
+  "n_correct": 93,
+  "n_valid_response": 100,
+  "accuracy": 0.93,
+  "valid_response_rate": 1.0
+}

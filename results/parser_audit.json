@@ -1,0 +1,1142 @@
+{
+  "mmmlu_zh_pilot228": {
+    "deepseek-chat_qZH": {
+      "n_total": 228,
+      "n_valid": 223,
+      "n_invalid": 5,
+      "validity_rate": 0.9780701754385965,
+      "n_correct": 171,
+      "accuracy_overall": 0.75,
+      "accuracy_valid_only": 0.7668161434977578,
+      "sample_valid_raw": [
+        {
+          "doc_id": "mmmlu_zh_00157",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "mmmlu_zh_00094",
+          "pred": "D",
+          "gold": "D",
+          "raw": "D"
+        },
+        {
+          "doc_id": "mmmlu_zh_00170",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        }
+      ],
+      "sample_invalid_raw": [
+        {
+          "doc_id": "mmmlu_zh_01222",
+          "gold": "C",
+          "raw": "我们先整理已知条件：  \n\n- ",
+          "error": ""
+        },
+        {
+          "doc_id": "mmmlu_zh_02472",
+          "gold": "A",
+          "raw": "我们先列出前提和结论：\n\n1.",
+          "error": ""
+        },
+        {
+          "doc_id": "mmmlu_zh_04244",
+          "gold": "A",
+          "raw": "最小的三位数质数是 101 ",
+          "error": ""
+        },
+        {
+          "doc_id": "mmmlu_zh_04433",
+          "gold": "D",
+          "raw": "我们已知  \n\\[\nz = a",
+          "error": ""
+        },
+        {
+          "doc_id": "mmmlu_zh_08423",
+          "gold": "B",
+          "raw": "",
+          "error": "query failed after retries: HTTP Error 500: Internal Server Error"
+        }
+      ]
+    },
+    "glm-4-air_qZH": {
+      "n_total": 228,
+      "n_valid": 227,
+      "n_invalid": 1,
+      "validity_rate": 0.9956140350877193,
+      "n_correct": 164,
+      "accuracy_overall": 0.7192982456140351,
+      "accuracy_valid_only": 0.7224669603524229,
+      "sample_valid_raw": [
+        {
+          "doc_id": "mmmlu_zh_00014",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "mmmlu_zh_00162",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        },
+        {
+          "doc_id": "mmmlu_zh_00157",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        }
+      ],
+      "sample_invalid_raw": [
+        {
+          "doc_id": "mmmlu_zh_08423",
+          "gold": "B",
+          "raw": "",
+          "error": "query failed after retries: HTTP Error 500: Internal Server Error"
+        }
+      ]
+    },
+    "glm-4.5_qZH": {
+      "n_total": 228,
+      "n_valid": 227,
+      "n_invalid": 1,
+      "validity_rate": 0.9956140350877193,
+      "n_correct": 139,
+      "accuracy_overall": 0.6096491228070176,
+      "accuracy_valid_only": 0.6123348017621145,
+      "sample_valid_raw": [
+        {
+          "doc_id": "mmmlu_zh_00170",
+          "pred": "A",
+          "gold": "B",
+          "raw": "A"
+        },
+        {
+          "doc_id": "mmmlu_zh_00157",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "mmmlu_zh_00162",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        }
+      ],
+      "sample_invalid_raw": [
+        {
+          "doc_id": "mmmlu_zh_08423",
+          "gold": "B",
+          "raw": "",
+          "error": "query failed after retries: HTTP Error 500: Internal Server Error"
+        }
+      ]
+    },
+    "gpt-4o-mini_qEN": {
+      "n_total": 228,
+      "n_valid": 228,
+      "n_invalid": 0,
+      "validity_rate": 1.0,
+      "n_correct": 170,
+      "accuracy_overall": 0.7456140350877193,
+      "accuracy_valid_only": 0.7456140350877193,
+      "sample_valid_raw": [
+        {
+          "doc_id": "mmlu_en_00081",
+          "pred": "A",
+          "gold": "D",
+          "raw": "A"
+        },
+        {
+          "doc_id": "mmlu_en_00014",
+          "pred": "D",
+          "gold": "C",
+          "raw": "D"
+        },
+        {
+          "doc_id": "mmlu_en_00003",
+          "pred": "D",
+          "gold": "B",
+          "raw": "D"
+        }
+      ],
+      "sample_invalid_raw": []
+    },
+    "gpt-4o-mini_qZH": {
+      "n_total": 228,
+      "n_valid": 227,
+      "n_invalid": 1,
+      "validity_rate": 0.9956140350877193,
+      "n_correct": 153,
+      "accuracy_overall": 0.6710526315789473,
+      "accuracy_valid_only": 0.6740088105726872,
+      "sample_valid_raw": [
+        {
+          "doc_id": "mmmlu_zh_00170",
+          "pred": "A",
+          "gold": "B",
+          "raw": "A"
+        },
+        {
+          "doc_id": "mmmlu_zh_00081",
+          "pred": "A",
+          "gold": "D",
+          "raw": "A"
+        },
+        {
+          "doc_id": "mmmlu_zh_00157",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        }
+      ],
+      "sample_invalid_raw": [
+        {
+          "doc_id": "mmmlu_zh_08423",
+          "gold": "B",
+          "raw": "",
+          "error": "query failed after retries: HTTP Error 500: Internal Server Error"
+        }
+      ]
+    },
+    "gpt-4o-mini_qback": {
+      "n_total": 223,
+      "n_valid": 223,
+      "n_invalid": 0,
+      "validity_rate": 1.0,
+      "n_correct": 166,
+      "accuracy_overall": 0.7443946188340808,
+      "accuracy_valid_only": 0.7443946188340808,
+      "sample_valid_raw": [
+        {
+          "doc_id": "mmmlu_zh_00081_bt",
+          "pred": "A",
+          "gold": "D",
+          "raw": "A"
+        },
+        {
+          "doc_id": "mmmlu_zh_00014_bt",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "mmmlu_zh_00003_bt",
+          "pred": "D",
+          "gold": "B",
+          "raw": "D"
+        }
+      ],
+      "sample_invalid_raw": []
+    },
+    "gpt-4o_qEN": {
+      "n_total": 228,
+      "n_valid": 228,
+      "n_invalid": 0,
+      "validity_rate": 1.0,
+      "n_correct": 188,
+      "accuracy_overall": 0.8245614035087719,
+      "accuracy_valid_only": 0.8245614035087719,
+      "sample_valid_raw": [
+        {
+          "doc_id": "mmlu_en_00003",
+          "pred": "D",
+          "gold": "B",
+          "raw": "D"
+        },
+        {
+          "doc_id": "mmlu_en_00162",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        },
+        {
+          "doc_id": "mmlu_en_00094",
+          "pred": "D",
+          "gold": "D",
+          "raw": "D"
+        }
+      ],
+      "sample_invalid_raw": []
+    },
+    "gpt-4o_qZH": {
+      "n_total": 228,
+      "n_valid": 227,
+      "n_invalid": 1,
+      "validity_rate": 0.9956140350877193,
+      "n_correct": 178,
+      "accuracy_overall": 0.7807017543859649,
+      "accuracy_valid_only": 0.7841409691629956,
+      "sample_valid_raw": [
+        {
+          "doc_id": "mmmlu_zh_00170",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        },
+        {
+          "doc_id": "mmmlu_zh_00081",
+          "pred": "A",
+          "gold": "D",
+          "raw": "A"
+        },
+        {
+          "doc_id": "mmmlu_zh_00157",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        }
+      ],
+      "sample_invalid_raw": [
+        {
+          "doc_id": "mmmlu_zh_08423",
+          "gold": "B",
+          "raw": "",
+          "error": "query failed after retries: HTTP Error 500: Internal Server Error"
+        }
+      ]
+    },
+    "gpt-4o_qback": {
+      "n_total": 223,
+      "n_valid": 223,
+      "n_invalid": 0,
+      "validity_rate": 1.0,
+      "n_correct": 178,
+      "accuracy_overall": 0.7982062780269058,
+      "accuracy_valid_only": 0.7982062780269058,
+      "sample_valid_raw": [
+        {
+          "doc_id": "mmmlu_zh_00081_bt",
+          "pred": "A",
+          "gold": "D",
+          "raw": "A"
+        },
+        {
+          "doc_id": "mmmlu_zh_00014_bt",
+          "pred": "D",
+          "gold": "C",
+          "raw": "D"
+        },
+        {
+          "doc_id": "mmmlu_zh_00003_bt",
+          "pred": "D",
+          "gold": "B",
+          "raw": "D"
+        }
+      ],
+      "sample_invalid_raw": []
+    },
+    "gpt-5.4-mini_qEN": {
+      "n_total": 228,
+      "n_valid": 197,
+      "n_invalid": 31,
+      "validity_rate": 0.8640350877192983,
+      "n_correct": 169,
+      "accuracy_overall": 0.7412280701754386,
+      "accuracy_valid_only": 0.8578680203045685,
+      "sample_valid_raw": [
+        {
+          "doc_id": "mmlu_en_00170",
+          "pred": "A",
+          "gold": "B",
+          "raw": "A"
+        },
+        {
+          "doc_id": "mmlu_en_00162",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        },
+        {
+          "doc_id": "mmlu_en_00157",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        }
+      ],
+      "sample_invalid_raw": [
+        {
+          "doc_id": "mmlu_en_00081",
+          "gold": "D",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "mmlu_en_00014",
+          "gold": "C",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "mmlu_en_00003",
+          "gold": "B",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "mmlu_en_00094",
+          "gold": "D",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "mmlu_en_00953",
+          "gold": "C",
+          "raw": "",
+          "error": ""
+        }
+      ]
+    },
+    "gpt-5.4-mini_qZH": {
+      "n_total": 228,
+      "n_valid": 188,
+      "n_invalid": 40,
+      "validity_rate": 0.8245614035087719,
+      "n_correct": 151,
+      "accuracy_overall": 0.6622807017543859,
+      "accuracy_valid_only": 0.8031914893617021,
+      "sample_valid_raw": [
+        {
+          "doc_id": "mmmlu_zh_00135",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "mmmlu_zh_00162",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        },
+        {
+          "doc_id": "mmmlu_zh_00003",
+          "pred": "D",
+          "gold": "B",
+          "raw": "D"
+        }
+      ],
+      "sample_invalid_raw": [
+        {
+          "doc_id": "mmmlu_zh_00081",
+          "gold": "D",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "mmmlu_zh_00014",
+          "gold": "C",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "mmmlu_zh_00094",
+          "gold": "D",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "mmmlu_zh_00971",
+          "gold": "C",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "mmmlu_zh_00931",
+          "gold": "C",
+          "raw": "",
+          "error": ""
+        }
+      ]
+    },
+    "gpt-5.4-mini_qback": {
+      "n_total": 223,
+      "n_valid": 194,
+      "n_invalid": 29,
+      "validity_rate": 0.8699551569506726,
+      "n_correct": 159,
+      "accuracy_overall": 0.7130044843049327,
+      "accuracy_valid_only": 0.8195876288659794,
+      "sample_valid_raw": [
+        {
+          "doc_id": "mmmlu_zh_00094_bt",
+          "pred": "D",
+          "gold": "D",
+          "raw": "D"
+        },
+        {
+          "doc_id": "mmmlu_zh_00170_bt",
+          "pred": "A",
+          "gold": "B",
+          "raw": "A"
+        },
+        {
+          "doc_id": "mmmlu_zh_00162_bt",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        }
+      ],
+      "sample_invalid_raw": [
+        {
+          "doc_id": "mmmlu_zh_00081_bt",
+          "gold": "D",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "mmmlu_zh_00014_bt",
+          "gold": "C",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "mmmlu_zh_00003_bt",
+          "gold": "B",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "mmmlu_zh_00441_bt",
+          "gold": "A",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "mmmlu_zh_00953_bt",
+          "gold": "C",
+          "raw": "",
+          "error": ""
+        }
+      ]
+    },
+    "llama-3.3-70b_qZH": {
+      "n_total": 228,
+      "n_valid": 227,
+      "n_invalid": 1,
+      "validity_rate": 0.9956140350877193,
+      "n_correct": 165,
+      "accuracy_overall": 0.7236842105263158,
+      "accuracy_valid_only": 0.7268722466960352,
+      "sample_valid_raw": [
+        {
+          "doc_id": "mmmlu_zh_00162",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        },
+        {
+          "doc_id": "mmmlu_zh_00014",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "mmmlu_zh_00135",
+          "pred": "A",
+          "gold": "C",
+          "raw": "A"
+        }
+      ],
+      "sample_invalid_raw": [
+        {
+          "doc_id": "mmmlu_zh_08423",
+          "gold": "B",
+          "raw": "",
+          "error": "query failed after retries: HTTP Error 500: Internal Server Error"
+        }
+      ]
+    },
+    "qwen-max_qZH": {
+      "n_total": 228,
+      "n_valid": 227,
+      "n_invalid": 1,
+      "validity_rate": 0.9956140350877193,
+      "n_correct": 165,
+      "accuracy_overall": 0.7236842105263158,
+      "accuracy_valid_only": 0.7268722466960352,
+      "sample_valid_raw": [
+        {
+          "doc_id": "mmmlu_zh_00162",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        },
+        {
+          "doc_id": "mmmlu_zh_00135",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "mmmlu_zh_00081",
+          "pred": "A",
+          "gold": "D",
+          "raw": "A"
+        }
+      ],
+      "sample_invalid_raw": [
+        {
+          "doc_id": "mmmlu_zh_08423",
+          "gold": "B",
+          "raw": "",
+          "error": "query failed after retries: HTTP Error 500: Internal Server Error"
+        }
+      ]
+    },
+    "qwen2.5-72b_qZH": {
+      "n_total": 228,
+      "n_valid": 227,
+      "n_invalid": 1,
+      "validity_rate": 0.9956140350877193,
+      "n_correct": 184,
+      "accuracy_overall": 0.8070175438596491,
+      "accuracy_valid_only": 0.8105726872246696,
+      "sample_valid_raw": [
+        {
+          "doc_id": "mmmlu_zh_00157",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "mmmlu_zh_00135",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "mmmlu_zh_00170",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        }
+      ],
+      "sample_invalid_raw": [
+        {
+          "doc_id": "mmmlu_zh_08423",
+          "gold": "B",
+          "raw": "",
+          "error": "query failed after retries: HTTP Error 500: Internal Server Error"
+        }
+      ]
+    }
+  },
+  "belebele_zh_pilot100": {
+    "deepseek-chat": {
+      "n_total": 100,
+      "n_valid": 100,
+      "n_invalid": 0,
+      "validity_rate": 1.0,
+      "n_correct": 95,
+      "accuracy_overall": 0.95,
+      "accuracy_valid_only": 0.95,
+      "sample_valid_raw": [
+        {
+          "doc_id": "belebele_zh_00025",
+          "pred": "D",
+          "gold": "D",
+          "raw": "D"
+        },
+        {
+          "doc_id": "belebele_zh_00281",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        },
+        {
+          "doc_id": "belebele_zh_00250",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        }
+      ],
+      "sample_invalid_raw": []
+    },
+    "glm-4-air": {
+      "n_total": 100,
+      "n_valid": 100,
+      "n_invalid": 0,
+      "validity_rate": 1.0,
+      "n_correct": 93,
+      "accuracy_overall": 0.93,
+      "accuracy_valid_only": 0.93,
+      "sample_valid_raw": [
+        {
+          "doc_id": "belebele_zh_00281",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        },
+        {
+          "doc_id": "belebele_zh_00114",
+          "pred": "A",
+          "gold": "A",
+          "raw": "A"
+        },
+        {
+          "doc_id": "belebele_zh_00142",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        }
+      ],
+      "sample_invalid_raw": []
+    },
+    "glm-4.5": {
+      "n_total": 100,
+      "n_valid": 100,
+      "n_invalid": 0,
+      "validity_rate": 1.0,
+      "n_correct": 92,
+      "accuracy_overall": 0.92,
+      "accuracy_valid_only": 0.92,
+      "sample_valid_raw": [
+        {
+          "doc_id": "belebele_zh_00759",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "belebele_zh_00114",
+          "pred": "A",
+          "gold": "A",
+          "raw": "A"
+        },
+        {
+          "doc_id": "belebele_zh_00228",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        }
+      ],
+      "sample_invalid_raw": []
+    },
+    "gpt-4o": {
+      "n_total": 100,
+      "n_valid": 100,
+      "n_invalid": 0,
+      "validity_rate": 1.0,
+      "n_correct": 94,
+      "accuracy_overall": 0.94,
+      "accuracy_valid_only": 0.94,
+      "sample_valid_raw": [
+        {
+          "doc_id": "belebele_zh_00654",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        },
+        {
+          "doc_id": "belebele_zh_00025",
+          "pred": "D",
+          "gold": "D",
+          "raw": "D"
+        },
+        {
+          "doc_id": "belebele_zh_00142",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        }
+      ],
+      "sample_invalid_raw": []
+    },
+    "gpt-4o-mini": {
+      "n_total": 100,
+      "n_valid": 100,
+      "n_invalid": 0,
+      "validity_rate": 1.0,
+      "n_correct": 93,
+      "accuracy_overall": 0.93,
+      "accuracy_valid_only": 0.93,
+      "sample_valid_raw": [
+        {
+          "doc_id": "belebele_zh_00250",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "belebele_zh_00228",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "belebele_zh_00654",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        }
+      ],
+      "sample_invalid_raw": []
+    },
+    "gpt-4o-mini_qEN": {
+      "n_total": 100,
+      "n_valid": 100,
+      "n_invalid": 0,
+      "validity_rate": 1.0,
+      "n_correct": 96,
+      "accuracy_overall": 0.96,
+      "accuracy_valid_only": 0.96,
+      "sample_valid_raw": [
+        {
+          "doc_id": "belebele_en_00025",
+          "pred": "D",
+          "gold": "D",
+          "raw": "D"
+        },
+        {
+          "doc_id": "belebele_en_00114",
+          "pred": "A",
+          "gold": "A",
+          "raw": "A"
+        },
+        {
+          "doc_id": "belebele_en_00142",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        }
+      ],
+      "sample_invalid_raw": []
+    },
+    "gpt-4o-mini_qback": {
+      "n_total": 100,
+      "n_valid": 100,
+      "n_invalid": 0,
+      "validity_rate": 1.0,
+      "n_correct": 95,
+      "accuracy_overall": 0.95,
+      "accuracy_valid_only": 0.95,
+      "sample_valid_raw": [
+        {
+          "doc_id": "belebele_zh_00114_bt",
+          "pred": "A",
+          "gold": "A",
+          "raw": "A"
+        },
+        {
+          "doc_id": "belebele_zh_00025_bt",
+          "pred": "C",
+          "gold": "D",
+          "raw": "C"
+        },
+        {
+          "doc_id": "belebele_zh_00759_bt",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        }
+      ],
+      "sample_invalid_raw": []
+    },
+    "gpt-4o_qEN": {
+      "n_total": 100,
+      "n_valid": 100,
+      "n_invalid": 0,
+      "validity_rate": 1.0,
+      "n_correct": 97,
+      "accuracy_overall": 0.97,
+      "accuracy_valid_only": 0.97,
+      "sample_valid_raw": [
+        {
+          "doc_id": "belebele_en_00142",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "belebele_en_00250",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "belebele_en_00281",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        }
+      ],
+      "sample_invalid_raw": []
+    },
+    "gpt-4o_qback": {
+      "n_total": 100,
+      "n_valid": 100,
+      "n_invalid": 0,
+      "validity_rate": 1.0,
+      "n_correct": 94,
+      "accuracy_overall": 0.94,
+      "accuracy_valid_only": 0.94,
+      "sample_valid_raw": [
+        {
+          "doc_id": "belebele_zh_00114_bt",
+          "pred": "A",
+          "gold": "A",
+          "raw": "A"
+        },
+        {
+          "doc_id": "belebele_zh_00025_bt",
+          "pred": "C",
+          "gold": "D",
+          "raw": "C"
+        },
+        {
+          "doc_id": "belebele_zh_00228_bt",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        }
+      ],
+      "sample_invalid_raw": []
+    },
+    "gpt-5.4-mini": {
+      "n_total": 100,
+      "n_valid": 90,
+      "n_invalid": 10,
+      "validity_rate": 0.9,
+      "n_correct": 82,
+      "accuracy_overall": 0.82,
+      "accuracy_valid_only": 0.9111111111111111,
+      "sample_valid_raw": [
+        {
+          "doc_id": "belebele_zh_00281",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        },
+        {
+          "doc_id": "belebele_zh_00654",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        },
+        {
+          "doc_id": "belebele_zh_00114",
+          "pred": "A",
+          "gold": "A",
+          "raw": "A"
+        }
+      ],
+      "sample_invalid_raw": [
+        {
+          "doc_id": "belebele_zh_00025",
+          "gold": "D",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "belebele_zh_00432",
+          "gold": "C",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "belebele_zh_00142",
+          "gold": "C",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "belebele_zh_00517",
+          "gold": "B",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "belebele_zh_00616",
+          "gold": "C",
+          "raw": "",
+          "error": ""
+        }
+      ]
+    },
+    "gpt-5.4-mini_qEN": {
+      "n_total": 100,
+      "n_valid": 97,
+      "n_invalid": 3,
+      "validity_rate": 0.97,
+      "n_correct": 95,
+      "accuracy_overall": 0.95,
+      "accuracy_valid_only": 0.979381443298969,
+      "sample_valid_raw": [
+        {
+          "doc_id": "belebele_en_00250",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "belebele_en_00759",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "belebele_en_00228",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        }
+      ],
+      "sample_invalid_raw": [
+        {
+          "doc_id": "belebele_en_00733",
+          "gold": "A",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "belebele_en_00270",
+          "gold": "D",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "belebele_en_00352",
+          "gold": "A",
+          "raw": "",
+          "error": ""
+        }
+      ]
+    },
+    "gpt-5.4-mini_qback": {
+      "n_total": 100,
+      "n_valid": 98,
+      "n_invalid": 2,
+      "validity_rate": 0.98,
+      "n_correct": 94,
+      "accuracy_overall": 0.94,
+      "accuracy_valid_only": 0.9591836734693877,
+      "sample_valid_raw": [
+        {
+          "doc_id": "belebele_zh_00142_bt",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "belebele_zh_00281_bt",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        },
+        {
+          "doc_id": "belebele_zh_00228_bt",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        }
+      ],
+      "sample_invalid_raw": [
+        {
+          "doc_id": "belebele_zh_00517_bt",
+          "gold": "B",
+          "raw": "",
+          "error": ""
+        },
+        {
+          "doc_id": "belebele_zh_00464_bt",
+          "gold": "D",
+          "raw": "",
+          "error": ""
+        }
+      ]
+    },
+    "llama-3.3-70b-instruct": {
+      "n_total": 100,
+      "n_valid": 100,
+      "n_invalid": 0,
+      "validity_rate": 1.0,
+      "n_correct": 97,
+      "accuracy_overall": 0.97,
+      "accuracy_valid_only": 0.97,
+      "sample_valid_raw": [
+        {
+          "doc_id": "belebele_zh_00228",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "belebele_zh_00281",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        },
+        {
+          "doc_id": "belebele_zh_00759",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        }
+      ],
+      "sample_invalid_raw": []
+    },
+    "qwen-max": {
+      "n_total": 100,
+      "n_valid": 100,
+      "n_invalid": 0,
+      "validity_rate": 1.0,
+      "n_correct": 97,
+      "accuracy_overall": 0.97,
+      "accuracy_valid_only": 0.97,
+      "sample_valid_raw": [
+        {
+          "doc_id": "belebele_zh_00654",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        },
+        {
+          "doc_id": "belebele_zh_00281",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        },
+        {
+          "doc_id": "belebele_zh_00759",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        }
+      ],
+      "sample_invalid_raw": []
+    },
+    "qwen2.5-72b-instruct": {
+      "n_total": 100,
+      "n_valid": 100,
+      "n_invalid": 0,
+      "validity_rate": 1.0,
+      "n_correct": 98,
+      "accuracy_overall": 0.98,
+      "accuracy_valid_only": 0.98,
+      "sample_valid_raw": [
+        {
+          "doc_id": "belebele_zh_00654",
+          "pred": "B",
+          "gold": "B",
+          "raw": "B"
+        },
+        {
+          "doc_id": "belebele_zh_00250",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        },
+        {
+          "doc_id": "belebele_zh_00228",
+          "pred": "C",
+          "gold": "C",
+          "raw": "C"
+        }
+      ],
+      "sample_invalid_raw": []
+    }
+  }
+}

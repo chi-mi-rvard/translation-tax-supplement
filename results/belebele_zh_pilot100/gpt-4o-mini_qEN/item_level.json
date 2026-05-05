@@ -1,0 +1,802 @@
+[
+  {
+    "doc_id": "belebele_en_00025",
+    "acc": 1,
+    "prompt": "The traditional medieval castle has long inspired the imagination, conjuring up images of jousts, banquets and Arthurian chivalry. Even standing amidst thousand year-old ruins it is easy to bring to mind the sounds and smells of battles long gone, to almost hear the clatter of hooves on the cobbles and to smell the fear rising from the dungeon pits. But is our imagination based on reality? Why were castles built in the first place? How were they designed and built?\n\nWhat is not mentioned in the passage as something one might associate with medieval castles?\n\nA. Dungeon pits\nB. Jousts\nC. Chivalry\nD. Knights\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00114",
+    "acc": 1,
+    "prompt": "Virtual teams are held to the same standards of excellence as conventional teams, but there are subtle differences. Virtual team members often function as the point of contact for their immediate physical group. They often have more autonomy than conventional team members as their teams may meet according to varying time zones which may not be understood by their local management. The presence of a true “invisible team” (Larson and LaFasto, 1989, p109) is also a unique component of a virtual team. The “invisible team” is the management team to which each of the members report. The invisible team sets the standards for each member.\n\nAccording to the passage, how are conventional teams and virtual teams alike?\n\nA. Both teams are expected to perform at the same level\nB. Both teams have varying levels of autonomy in their day-to-day routines\nC. Both teams report to an invisible management team\nD. Both teams function in the same time zone\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00142",
+    "acc": 1,
+    "prompt": "While project based learning should make learning easier and more interesting, scaffolding goes a step beyond. Scaffolding is not a method of learning but rather an aid that provides support to individuals whom are undergoing a new learning experience such as using a new computer program or beginning a new project. Scaffolds can be both virtual and real, in other words, a teacher is a form of scaffold but so is the little paperclip man in Microsoft Office. Virtual Scaffolds are internalized in the software and are meant to question, prompt, and explain procedures that may have been to challenging for the student to handle alone.\n\nBased on the information in the passage, which of these is not an example of scaffolding?\n\nA. A tutorial at the beginning of a computer game\nB. An SAT tutor\nC. An independent study program\nD. A little league coach\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00250",
+    "acc": 1,
+    "prompt": "Stars give off light and heat because of the energy made when hydrogen atoms are merged (or fused) together to form heavier elements. Scientists are working to create a reactor that can make energy in the same way. This, however, is a very hard problem to solve and will take many years before we see useful fusion reactors built.\n\nAccording to the passage, what does fusion allow stars to do?\n\nA. Form heavier elements\nB. Build fusion reactors\nC. Give off light and heat\nD. Create hydrogen atoms\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00654",
+    "acc": 1,
+    "prompt": "The city of Beijing in China will be the host city of the Olympic Winter Games in 2022, which will make it the first city to have hosted both the summer and winter Olympics. Beijing will host the opening and closing ceremonies and the indoor ice events. Other skiing events will be at the Taizicheng ski area in Zhangjiakou, about 220 km (140 miles) from Beijing.\n\nAccording to the passage, which of the following will  not be held in Beijing in 2022?\n\nA. Opening ceremonies\nB. Taizicheng ski area events\nC. Closing ceremonies\nD. Indoor ice events\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00228",
+    "acc": 1,
+    "prompt": "Traditionally, the heir to the throne would go straight into the military after finishing school. However, Charles went to university at Trinity College, Cambridge where he studied Anthropology and Archaeology, and later History, earning a 2:2 (a lower second class degree). Charles was the first member of the British Royal Family to be awarded a degree.\n\nBased on the information given in the passage, Charles was the first to do what?\n\nA. Join the military before finishing school\nB. Study Archaeology\nC. Earn a degree\nD. Attend Trinity College\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00759",
+    "acc": 1,
+    "prompt": "With 17,000 islands to choose from, Indonesian food is an umbrella term covering a vast variety of regional cuisines found across the nation. But, if used without further qualifiers, the term tends to mean the food originally from the central and eastern parts of the main island Java. Now widely available throughout the archipelago, Javanese cuisine features an array of simply seasoned dishes, the predominant flavorings the Javanese favor being peanuts, chillies, sugar (especially Javanese coconut sugar) and various aromatic spices.\n\nWhich of the following is predominantly used in Javanese cuisine?\n\nA. White sugar\nB. Powdered sugar\nC. Coconut sugar\nD. Brown sugar\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00281",
+    "acc": 1,
+    "prompt": "\"Passengers were given water as they waited in 90(F)-degree heat. Fire captain Scott Kouns said, \"\"It was a hot day in the Santa Clara with temperatures in the 90s. Any length of time trapped on a roller coaster would be uncomfortable, to say the least, and it took at least an hour to get the first person off the ride.\"\"\"\n\nAccording to the passage, who made a comment regarding the uncomfortable heat level?\n\nA. The ride operator \nB. The fire captain\nC. The passengers\nD. The police chief\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00754",
+    "acc": 1,
+    "prompt": "A hospitality exchange network is the organization that connects travelers with locals in the cities they are going to visit. Joining such a network usually just requires filling out an online form; although some networks offer or require additional verification. A listing of available hosts is then provided either in print and/or online, sometimes with references and reviews by other travelers. Couchsurfing was founded in January 2004 after computer programmer Casey Fenton found a cheap flight to Iceland but did not have a place to stay. He emailed students at the local university and received an overwhelming number of offers for free accommodation.\n\nWhat is offered to travelers through hospitality exchange networks?\n\nA. Accommodations with local hosts\nB. Cheap flights\nC. Tours given by local guides\nD. Connections with other travelers visiting the same destination\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00089",
+    "acc": 1,
+    "prompt": "\"The \"\"up bow\"\" mark looks like a V and the \"\"down bow mark\"\" like a staple or a square missing its bottom side. Up means you should start at the tip and push the bow, and down means you should start at the frog (which is where your hand is holding the bow) and pull the bow. An up-bow usually generates a softer sound, while a down-bow is stronger and more assertive. Feel free to pencil in your own marks, but remember the printed bowing marks are there for a musical reason, so they should usually be respected.\"\n\nAccording to the passage, which of the following is not associated with pulling the bow?\n\nA. A softer sound\nB. A mark that looks like a staple\nC. A stronger sound\nD. Starting at the frog\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00692",
+    "acc": 1,
+    "prompt": "Re-entry shock comes on sooner than culture shock (there's less of a honeymoon phase), lasts longer, and can be more severe. Travellers who had an easy time adjusting to the new culture sometimes have a particularly hard time readjusting to their native culture. When returning home after living abroad, you've adapted to the new culture and lost some of your habits from your home culture. When you went abroad at first, people were probably patient and understanding, knowing that travellers in a new country need to adapt. People may not anticipate that patience and understanding are also necessary for travellers returning home.\n\nAccording to the passage, re-entry shock might be especially difficult for what kind of traveler?\n\nA. Travelers who experienced particularly bad culture shock\nB. Travelers who adjusted quickly while living abroad\nC. Travelers that are still in the honeymoon phase\nD. Travelers with less patience\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00758",
+    "acc": 1,
+    "prompt": "Boomerang throwing is a popular skill that many tourists want to acquire. If you want to learn throwing a boomerang that comes back to your hand, make sure you have a suitable boomerang for returning. Most boomerangs available in Australia are in fact non-returning. It is best for beginners to not try throwing in windy\n\nAccording to the passage, which of the following statements accurately describes boomerang throwing?\n\nA. It will always come back to your hand if thrown correctly\nB. It’s more popular amongst locals than tourists\nC. There are not many boomerangs available in Australia\nD. Only some boomerangs are able to return\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00104",
+    "acc": 1,
+    "prompt": "Perhaps the most common type of tourism is what most people associate with traveling: Recreation tourism. This is when people go to a place that is very different from their regular day-to-day life to relax and have fun. Beaches, theme parks and camp grounds are often the most common places frequented by recreational tourists. If the objective of one’s visit to a particular place is to get to know its history and culture then this type of tourism is known as cultural tourism. Tourists may visit different landmarks of a particular country or they may simply opt to focus on just one area.\n\nVisiting a museum would fall under which category of tourism?\n\nA. Business tourism\nB. Recreational tourism\nC. Cultural tourism\nD. Outdoor tourism\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00604",
+    "acc": 1,
+    "prompt": "Martelly swore in a new Provisional Electoral Council (CEP) of nine members yesterday. It is Martelly's fifth CEP in four years. Last month a presidential commission recommended the prior CEP's resignation as part of a package of measures to move the country towards new elections. The commission was Martelly's response to widespread anti-regime protests that started in October. The sometimes-violent protests were triggered by failure to hold elections, some due since 2011.\n\nWho suggested that the last CEP resign?\n\nA. Martelly\nB. Protesters \nC. The presidential commission\nD. The members of the CEP suggested it themselves\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00032",
+    "acc": 1,
+    "prompt": "Proper nutritional practices alone cannot generate elite performances, but they can significantly affect young athletes' overall wellness. Maintaining a healthy energy balance, practicing effective hydration habits, and understanding the various aspects of supplementation practices can help athletes improve their performance and increase their enjoyment of the sport.\n\nBased on the passage, which of the following is not suggested as a way for young athletes to find more enjoyment in their sport?\n\nA. Practicing proper nutrition\nB. Consistently performing at an elite level\nC. Hydrating effectively\nD. Maintaining a healthy energy balance\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00558",
+    "acc": 1,
+    "prompt": "South Africa have defeated the All Blacks (New Zealand) in a rugby union Tri Nations match at the Royal Bafokeng Stadium in Rustenburg, South Africa. The final score was a one-point victory, 21 to 20, ending the All Blacks' 15 game winning streak. For the Springboks, it ended a five-match losing streak. It was the final match for the All Blacks, who had already won the trophy two weeks ago. The final match of the series will take place at Ellis Park in Johannesburg next week, when the Springboks play Australia.\n\nWhich teams will play in the match at Ellis Park?\n\nA. All Blacks and Australia\nB. New Zealand and South Africa\nC. South Africa and Australia\nD. Springboks and All Blacks\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00432",
+    "acc": 1,
+    "prompt": "The first cases of the disease this season were reported in late July. The disease is carried by pigs, which then migrates to humans through mosquitos. The outbreak has prompted the Indian government to undertake such measures as deployment of pig catchers in seriously affected areas, distributing thousands of mosquito curtains and spraying pesticides. Several million vials of encephalitis vaccine have also been promised by the government, which will help prepare health agencies for next year. Plans for vaccines to be delivered to the historically most affected areas this year were delayed due to lack of funds and low prioritisation relative to other diseases.\n\nBased on the passage, which measure of protection against the disease will be implemented last?\n\nA. Pesticides\nB. Pig catchers\nC. Encephalitis vaccines\nD. Mosquito curtains\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00030",
+    "acc": 1,
+    "prompt": "With the change from the quarter to the half mile run, speed becomes of much less importance and endurance becomes an absolute necessity. Of course a first-class half-miler, a man who can beat two minutes, must be possessed of a fair amount of speed, but endurance must be cultivated at all hazards. Some cross country running during the winter, combined with gymnasium work for the upper part of the body, is the best preparation for the running season.\n\nAccording to the passage, which of the following is of utmost importance for a first-class half-mile runner?\n\nA. Practicing cross country running during the winter months\nB. Cultivating endurance over speed\nC. Clocking in under two minutes\nD. Cultivating speed over endurance\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00517",
+    "acc": 1,
+    "prompt": "\"The photographer was transported to Ronald Reagan UCLA Medical Center, where he subsequently died. He was reportedly aged in his 20s. In a statement, Bieber said \"\"[w]hile I was not present nor directly involved with this tragic accident, my thoughts and prayers are with the family of the victim.\"\" Entertainment news website TMZ understands the photographer stopped his vehicle on the other side of Sepulveda Boulevard and attempted to take pictures of the police stop before crossing the road and continuing, prompting the California Highway Patrol police officer conducting the traffic stop to order him back across, twice. According to police, the driver of the vehicle that hit the photographer is unlikely to face criminal charges.\"\n\nWhat was a the photographer attempting to do before he was struck by a vehicle?\n\nA. Park on Sepulveda Boulevard\nB. Take photos of a police stop\nC. Cross a busy highway\nD. Convince a police officer to let him continue shooting \n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00095",
+    "acc": 1,
+    "prompt": "\"Out on the savanna, it is hard for a primate with a digestive system like that of humans to satisfy its amino-acid requirements from available plant resources. Moreover, failure to do so has serious consequences: growth depression, malnutrition, and ultimately death. The most readily accessible plant resources would have been the proteins accessible in leaves and legumes, but these are hard for primates like us to digest unless they are cooked. In contrast, animal foods (ants, termites, eggs) not only are easily digestible, but they provide high-quantity proteins that contain all the essential amino acids. All things considered, we should not be surprised if our own ancestors solved their \"\"protein problem\"\" in somewhat the same way that chimps on the savanna do today.\"\n\nBased on the information in the passage, which of these should a primate eat to solve a “protein problem”?\n\nA. Dead leaves\nB. Raw legumes\nC. Grasshoppers\nD. Flower stems\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00223",
+    "acc": 1,
+    "prompt": "When you call someone who is thousands of miles away, you are using a satellite. The satellite in space gets the call and then reflects it back down, almost instantly. The satellite was sent into space by a rocket. Scientists use telescopes in space because the Earth’s atmosphere distorts some of our light and view. It takes a giant rocket over a 100 feet high to put a satellite or telescope in space.\n\nWhich of the following reflects long distance calls back down to Earth\n\nA. Telescopes\nB. Satellites \nC. Lights\nD. Rockets\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00616",
+    "acc": 1,
+    "prompt": "\"The United States embassy located in Nairobi, Kenya has issued a warning that \"\"extremists from Somalia\"\" are planning to launch suicide bomb attacks in Kenya and Ethiopia. The U.S. says it has received information from an undisclosed source that specifically mentions the use of suicide bombers to will blow up \"\"prominent landmarks\"\" in Ethiopia and Kenya.\"\n\nWhich of the following statements accurately describes the extremists’ alleged attack plan?\n\nA. Detonate bombs at landmarks in one country\nB. Detonate bombs in two countries\nC. Detonate bombs at landmarks in two countries\nD. Detonate bombs in one country\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00238",
+    "acc": 1,
+    "prompt": "How would Io's gravity pull on me? If you stood on the surface of Io, you would weigh less than you do on Earth. A person who weighs 200 pounds (90kg) on Earth would weigh about 36 pounds (16kg) on Io. So the gravity, of course, pulls less on you.\n\nAccording to the passage, which of the following is an accurate statement regarding the gravity on Io?\n\nA. Earth’s gravity would pull less on you than Io’s gravity\nB. Io’s gravity pulls more, which is why you would way less\nC. Io’s gravity pulls more, which is why you would weigh more\nD. Earth’s gravity would pull more on you than Io’s gravity\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00027",
+    "acc": 1,
+    "prompt": "Typical for the period, Kirby Muxloe Castle is more of a fortified house than a true castle. Its large glazed windows and thin walls would not have been able to resist a determined attack for long. In the 1480s, when its construction was begun by Lord Hastings, the country was relatively peaceful and defense was only required against small bands of roving marauders.\n\nWhich of the following is an accurate description of Kirby Muxloe Castle?\n\nA. The castle’s thick walls were requested by Lord Hastings \nB. It required minimal fortification due to the country’s peaceful nature at the time of construction \nC. The castle’s construction wasn’t typical for the time period\nD. It was built to sustain long and determined attacks\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00733",
+    "acc": 1,
+    "prompt": "Goma is a tourist city of the Democratic Republic of Congo in the extreme east near Rwanda. In 2002 Goma was destroyed by lava from the Nyiragongo volcano which buried most of the town’s streets, particularly the town centre. While Goma is reasonably safe, any visits outside of Goma should be researched to understand the state of the fighting that persists in the North Kivu province. The city is also the base to climb the Nyiragongo volcano along with some of the cheapest Mountain Gorilla tracking in Africa. You can use boda-boda (motorcycle taxi) to get around Goma. The normal (local) price is ~500 Congolese Francs for the short ride.\n\nWhich of the following would not be a good tip for a tourist in Goma?\n\nA. The fights in North Kivu are entertaining\nB. It’s a good place for affordable Mountain Gorilla Tracking\nC. Motorcycle taxis are a good way to get around\nD. The base of the Nyiragongo volcano is located in the city\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00574",
+    "acc": 1,
+    "prompt": "Leslie Aun, a spokesperson for the Komen Foundation, said the organization adopted a new rule that does not allow grants or funding to be awarded to organizations that are under legal investigation. Komen's policy disqualified Planned Parenthood due to a pending investigation on how Planned Parenthood spends and reports its money that is being conducted by Representative Cliff Stearns. Stearns is investigating whether taxes are used to fund abortions through Planned Parenthood in his role as chairman of the Oversight and Investigations Subcommittee, which is under the umbrella of the House Energy and Commerce Committee.\n\nWhich organisation is under legal investigation?\n\nA. The House Energy and Commerce Committee\nB. The Komen Foundation\nC. Planned Parenthood\nD. The Oversight and Investigations Subcommittee\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00665",
+    "acc": 1,
+    "prompt": "If you want to see the world on the cheap, for necessity, lifestyle or challenge, there are some ways to do that. Basically, they fall into two categories: Either work while you travel or try and limit your expenses. This article is focused on the latter. For those willing to sacrifice comfort, time and predictability to push expenses down close to zero, see minimum budget travel. The advice assumes that travellers do not steal, trespass, participate in the illegal market, beg, or otherwise exploit other people for their own gain.\n\nAccording to the passage, who might have a difficult time traveling on a very minimal budget?\n\nA. Someone who welcomes a challenge\nB. Someone without strict time constraints\nC. Someone planning to work remotely while traveling\nD. Someone who enjoys following an itinerary \n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00203",
+    "acc": 1,
+    "prompt": "A triceratops' teeth would have been able to crush not only leaves but even very tough branches and roots. Some scientists think Triceratops ate cycads, which are a type of plant that was common in the Cretaceous. These plants look like a small palm tree with a crown of sharp, spiky leaves. A Triceratops could have used its strong beak to strip off the leaves before eating the trunk. Other scientists argue that these plants are very poisonous so it is unlikely that any dinosaur ate them, even though today the sloth and other animals like the parrot (a descendant of the dinosaurs) can eat poisonous leaves or fruit.\n\nAccording to the passage, which part of a cycad plant might a Triceratops be likely to eat?\n\nA. The spiky leaves\nB. The trunk\nC. The root\nD. The fruit\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00718",
+    "acc": 0,
+    "prompt": "The varieties of French which are spoken in Belgium and Switzerland differ slightly from the French spoken in France, though they are similar enough to be mutually intelligible. In particular, the numbering system in French-speaking Belgium and Switzerland has some slight peculiarities that are different from the French spoken in France, and the pronunciation of some words is slightly different. Nevertheless, all French-speaking Belgians and Swiss would have learned standard French in school, so they would be able to understand you even if you used the standard French numbering system.\n\nWhich of the following is not the same in France as it is in Belgium or Switzerland?\n\nA. The pronunciation of all words\nB. The numbering system\nC. The standard French taught in schools\nD. The spelling of some French words\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00429",
+    "acc": 1,
+    "prompt": "The United States Geological Survey international earthquake map showed no earthquakes in Iceland in the week prior. The Icelandic Meteorological Office also reported no earthquake activity in the Hekla area in the past 48 hours. The significant earthquake activity resulting in the phase change had took place on March 10 on the northeast side of the volcano's summit caldera. Dark clouds unrelated to any volcanic activity were reported at the base of the mountain. The clouds presented the potential for confusion as to whether an actual eruption had taken place.\n\nAccording to the passage, when did a phase change occur?\n\nA. Before March 10th\nB. In the past 48 hours\nC. On March 10th\nD. In the week prior\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00284",
+    "acc": 1,
+    "prompt": "Jonny Reid, co-driver for the A1GP New Zealand team, today made history by driving the fastest over the 48-year-old Auckland Harbour Bridge, New Zealand, legally. Mr Reid managed to drive the New Zealand's A1GP car, Black Beauty at speeds over 160km/h seven times over the bridge. The New Zealand police had trouble using their speed radar guns to see how fast Mr Reid was going because of how low Black Beauty is, and the only time the police managed to clock Mr Reid was when he slowed down to 160km/h.\n\nWhen were the police able to use their radar guns to clock Jonny Reid’s driving speed?\n\nA. While he was driving at 160km/h\nB. On his seventh time over the bridge\nC. While he was driving over 160km/h\nD. On his first time over the bridge\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00225",
+    "acc": 1,
+    "prompt": "Time is something that is all around us, and affects everything we do, yet is difficult to understand. Time has been studied by religious, philosophical, and scientific scholars for thousands of years. We experience time as a series of events passing from the future through the present to the past. Time is also how we compare the duration (length) of events. You can mark the passing of time yourself by observing the repetition of a cyclical event. A cyclical event is something that happens again and again regularly.\n\nWhich should be noted about a cyclical event in order to track the passing of time?\n\nA. Duration\nB. Repetition \nC. Affect\nD. Difficulty\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00828",
+    "acc": 1,
+    "prompt": "\"A curry is a dish based on herbs and spices, together with either meat or vegetables. A curry can be either \"\"dry\"\" or \"\"wet\"\" depending on the amount of liquid. In inland regions of Northern India and Pakistan, yogurt is commonly used in curries; in Southern India and some other coastal regions of the subcontinent, coconut milk is commonly used.\"\n\nIn certain regions, coconut milk is sometimes used in place of which ingredient in a curry?\n\nA. Meat\nB. Vegetables\nC. Yogurt\nD. Spices\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00603",
+    "acc": 1,
+    "prompt": "Martelly swore in a new Provisional Electoral Council (CEP) of nine members yesterday. It is Martelly's fifth CEP in four years. Last month a presidential commission recommended the prior CEP's resignation as part of a package of measures to move the country towards new elections. The commission was Martelly's response to widespread anti-regime protests that started in October. The sometimes-violent protests were triggered by failure to hold elections, some due since 2011.\n\nWhich statement regarding the protests is not true?\n\nA. The presidential commission was a response to the protests\nB. Overdue elections triggered the protests\nC. Protests demanded the resignation of the prior CEP\nD. The protests were sometimes violent\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00459",
+    "acc": 1,
+    "prompt": "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on the borders before the 1967 Mideast War. Other topics covered reportedly include the future state of Jerusalem which is sacred to both nations and the Jordan Valley issue. Israel demands an ongoing military presence in the valley for ten years once an agreement is signed while the PA agrees to leave such presence only for five years.\n\nAccording to the passage, which of the following issues is not included in the document?\n\nA. The future of Jerusalem\nB. The cause of the 1967 war\nC. Military presence in the valley\nD. The dispute over borders\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00163",
+    "acc": 1,
+    "prompt": "We know many Greek politicians, scientists, and artists. Possibly the most known person of this culture is Homer, the legendary blind poet, who composed two masterpieces of Greek literature: the poems Iliad and Odyssey. Sophocles and Aristophanes are still popular playwrights and their plays are considered to be among the greatest works of world literature. Another famous Greek is a mathematician Pythagoras, mostly known for his famous theorem about relations of the sides of right triangles.\n\nWhat was the Greek poet Homer unable to do?\n\nA. Hear\nB. See\nC. Walk\nD. Talk\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00777",
+    "acc": 1,
+    "prompt": "Majorcan cuisine, like that of similar zones in the Mediterranean, is based on bread, vegetables and meat (specially pork), and uses olive oil throughout. A simple popular dinner, especially during the summer, is the Pa amb Oli: Bread with olive oil, tomato, and any available condiments such as cheese, tunafish, etc.\n\nAccording to the passage, which of these is not a main staple of Majorcan cuisine?\n\nA. Meat\nB. Bread\nC. Grain\nD. Vegetables\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00006",
+    "acc": 1,
+    "prompt": "\"After its adoption by Congress on July 4, a handwritten draft signed by the President of Congress John Hancock and the Secretary Charles Thomson was then sent a few blocks away to the printing shop of John Dunlap. Through the night between 150 and 200 copies were made, now known as \"\"Dunlap broadsides\"\". The first public reading of the document was by John Nixon in the yard of Independence Hall on July 8. One was sent to George Washington on July 6, who had it read to his troops in New York on July 9. A copy reached London on August 10. The 25 Dunlap broadsides still known to exist are the oldest surviving copies of the document. The original handwritten copy has not survived.\"\n\nOut of the following locations, where did a Dunlap broadside arrive last?\n\nA. New York\nB. Dunlap’s printing shop\nC. London\nD. Independence Hall\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00714",
+    "acc": 0,
+    "prompt": "Airlines such as Emirates, Etihad Airways, Qatar Airways & Turkish Airlines have greatly expanded their services to Africa, and offer connections to many major African cities at competitive rates than other European airlines. Turkish Airlines flies to 39 destinations in 30 African countries as of 2014. If you have additional travel time, check to see how your total fare quote to Africa compares with a round-the-world fare. Don't forget to add in the extra costs of additional visas, departure taxes, ground transportation, etc. for all those places outside of Africa.\n\nWhat does not need to be added in while comparing a total fare quote to Africa with a round-the-world fare?\n\nA. Cost of additional visas for places outside of Africa\nB. Cost of the departure taxes in Africa\nC. Cost of an African visa\nD. Cost of ground transportation for locations outside of Africa\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00825",
+    "acc": 1,
+    "prompt": "Avalanches are not an abnormality; steep slopes can hold only so much slow, and the excess volumes will come down as avalanches. The problem is that snow is sticky, so it needs some triggering to come down, and some snow coming down can be the triggering event for the rest. Sometimes the original trigging event is the sun warming the snow, sometimes some more snowfall, sometimes other natural events, often a human.\n\nWhich of the following is not a trigger for avalanches?\n\nA. Sticky snow\nB. Humans\nC. Sunshine\nD. Additional snowfall\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00884",
+    "acc": 0,
+    "prompt": "Anyone planning a visit to a country that could be considered a war zone should get professional training. A search of the Internet for 'Hostile environment course' will probably provide the address of a local company. A course will normally cover all the issues discussed here in far greater detail, usually with practical experience. A course will normally be from 2-5 days and will involve role play, a lot of first aid and sometimes weapons training. Books and magazines dealing with wilderness survival are common, but publications dealing with war zones are few.\n\nAccording to the passage, which of the following subjects is most likely to be covered in a professional training class?\n\nA. First aid\nB. War zones\nC. Wilderness survival\nD. Hostile environments \n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00159",
+    "acc": 1,
+    "prompt": "The Babylonians built each of their gods a primary temple that was considered the home of the god. People would bring sacrifices to the gods and the priests would try to attend to the needs of the gods through ceremonies and festivals. Each temple had an open temple courtyard and then an inner sanctuary that only the priests could enter. Sometimes special pyramid shaped towers, called ziggurats, were built to be a part of the temples. The top of the tower was special sanctuary for the god.\n\nAccording to the passage, where would you not find an average Babylonian citizen?\n\nA. Bringing sacrifices to a temple courtyard\nB. Attending a ceremony at a primary temple\nC. At a festival in a temple courtyard\nD. Bringing sacrifices to an inner sanctuary\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00220",
+    "acc": 1,
+    "prompt": "After hundreds of hours of operation the filament in the bulb eventually burns out and the light bulb no longer works. The light bulb then needs replacing. It is necessary to be careful in replacing the light bulb. First, the switch for the light fixture needs to be turned off or the cable disconnected. This is because electricity flowing into the socket where the metallic part of bulb sits can give you a severe electric shock if you touch the inside of the socket or the metal base of the bulb while it is still partly in the socket.\n\nAccording to the passage, what will eventually cause a light bulb to stop working?\n\nA. The light fixture not being turned off correctly\nB. Having the bulb’s metal base only partially in the socket\nC. The filament inside the bulb burning out\nD. The flow of electricity into the socket slowing down\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00781",
+    "acc": 1,
+    "prompt": "While visiting the monasteries, women are required to wear skirts covering the knees and have their shoulders covered, too. Most of the monasteries do provide wraps for women who come unprepared, but if you bring your own, especially one with bright colors, you'll get a smile from the monk or nun at the entrance. Along the same line, men are required to wear trousers covering the knees. This too can be borrowed from the stock at the entrance but that clothing isn't washed after every user so you may not feel comfortable wearing these skirts. One size fits all for men!\n\nWhich of the following clothing items is not likely to be available to borrow from a monastery? \n\nA. Skirts \nB. Shorts\nC. Trousers\nD. Wraps\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00348",
+    "acc": 1,
+    "prompt": "\"\"\"We will endeavour to cut carbon dioxide emissions per unit of GDP by a notable margin by 2020 from the 2005 level,\"\" Hu said. He did not set a figure for the cuts, saying they will be made based on China's economic output. Hu encouraged developing countries \"\"to avoid the old path of polluting first and cleaning up later.\"\" He added that \"\"they should not, however, be asked to take on obligations that go beyond their development stage, responsibility and capabilities.\"\"\"\n\nWhat was not mentioned by Hu?\n\nA. The basis for the cuts\nB. Advice to developing countries regarding pollution\nC. A date when carbon emissions will hopefully be cut by\nD. A figure for the carbon emission cuts\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00344",
+    "acc": 1,
+    "prompt": "The games kicked off at 10:00am with great weather and apart from mid morning drizzle which quickly cleared up, it was a perfect day for 7's rugby. Tournament top seeds South Africa started on the right note when they had a comfortable 26 - 00 win against 5th seeded Zambia. Looking decidedly rusty in the game against their southern sisters, South Africa however steadily improved as the tournament progressed. Their disciplined defence, ball handling skills and excellent team work made them stand out and it was clear that this was the team to beat.\n\nAccording to the passage, when did South Africa’s game begin to improve?\n\nA. Around 10:00 am\nB. After tightening the defense\nC. After losing to Zambia\nD. As the tournament went on\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00865",
+    "acc": 1,
+    "prompt": "The easiest way to get started in the business of travel writing is to hone your skills on an established travel blog website. After you become comfortable with formatting and editing on the web, then later, you might create your own website.\n\nAccording to the passage, which of these would be the last step in starting a travel writing business?\n\nA. Practice web formatting\nB. Write several articles for a reputable travel blog\nC. Build your own website\nD. Hone your editing skills\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00890",
+    "acc": 1,
+    "prompt": "In the north the region is bounded by the Sahel, and in the south and west by the Atlantic Ocean. Women: It is recommended that any women travellers say that they are married, regardless of actual marital status. It is helpful to also wear a ring (just not one that looks too expensive. Women should realize that cultural differences may result in what they would consider harassment and it is not uncommon to be followed, grabbed by the arm, etc. Be firm in turning down men, and don't be afraid to stand your ground (cultural differences or not, it doesn't make it ok!).\n\nBased on the area described in the passage, what would be a helpful tip for women travelers?\n\nA. Recognize that it is uncommon to be followed\nB. Wear a large ring to signify martial status\nC. Understand that cultural differences suggest that you avoid standing your ground\nD. In the case of unwanted advances, be firm with turning down men\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00094",
+    "acc": 1,
+    "prompt": "Twentieth century research has shown that there are two pools of genetic variation: hidden and expressed. Mutation adds new genetic variation, and selection removes it from the pool of expressed variation. Segregation and recombination shuffle variation back and forth between the two pools with each generation.\n\nWhich process is responsible for adding genetic variation?\n\nA. Segregation\nB. Recombination\nC. Mutation\nD. Expressed\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00367",
+    "acc": 1,
+    "prompt": "It is the biggest acquisition in eBay's history. The company hopes to diversify its profit sources and gain popularity in areas where Skype holds a strong position, such as China, Eastern Europe, and Brazil.\n\nWhat is eBay seeking to achieve with the acquisition?\n\nA. Consolidate its revenue\nB. Expand into new territories\nC. Raise its profile\nD. Satisfy its shareholders\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00618",
+    "acc": 1,
+    "prompt": "\"The famous Greek lawyers, Sakis Kechagioglou and George Nikolakopoulos have been imprisoned in the Athens' jail of Korydallus, as they were found guilty of graft and corruption. As a result of this, a big scandal within the Greek legal community has been raised through the exposure of illegal actions that judges, lawyers, solicitors and attorneys have done during the previous years. A few weeks ago, after the information published by the journalist Makis Triantafylopoulos in his popular Television show \"\"Zoungla\"\" in Alpha TV, the member of Parliament and lawyer, Petros Mantouvalos was abdicated as members of his office had been involved in illegal graft and corruption. Moreover, top judge Evangelos Kalousis is imprisoned as he found guilty of corruption and degenerate behaviour.\"\n\nWhich group of people is not mentioned as being part of the scandal within the Greek legal community?\n\nA. Solicitors\nB. Judges\nC. Journalists\nD. Attorneys\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00389",
+    "acc": 1,
+    "prompt": "Born in the Croatian capital, Zagreb, Bobek gained fame while playing for Partizan Belgrade. He joined them in 1945 and stayed until 1958. During his time with the team, he scored 403 goals in 468 appearances. No one else has ever made more appearances or scored more goals for the club than Bobek. In 1995 he was voted the best player in Partizan's history.\n\nWhich statement about Bobek’s history with Partizan Belgrade is true?\n\nA. He began playing for Partizan in 1945\nB. He played for Zagreb prior to Partizan Belgrade\nC. He played for Partizan until 1995\nD. He gained fame after being voted Partizan’s best player\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00352",
+    "acc": 1,
+    "prompt": "\"The story presented in the French opera, by Camille Saint-Saens, is of an artist \"\"whose life is dictated by a love for drugs and Japan.\"\" As a result, the performers smoke cannabis joints on stage, and the theatre itself is encouraging the audience to join in.\"\n\nWhat do performers encourage the audience to do during Camille Saint-Saens’ opera?\n\nA. Partake in the use of cannabis\nB. Take a trip to Japan\nC. Join them onstage for the performance\nD. Allow their lives to be dictated by what they love\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00270",
+    "acc": 1,
+    "prompt": "By September 17, 1939, the Polish defense was already broken, and the only hope was to retreat and reorganise along the Romanian bridgehead. However, these plans were rendered obsolete nearly overnight, when over 800,000 soldiers from the Soviet's Union Red Army entered and created the Belarussian and Ukrainian fronts after invading the eastern regions of Poland in violation of the Riga Peace Treaty, the Soviet-Polish Non-Aggression Pact, and other international treaties, both bilateral and multilateral.\n\nAccording to the passage, who violated an agreement? \n\nA. The Polish\nB. The Romanians \nC. The Ukrainians \nD. The Soviets\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00099",
+    "acc": 1,
+    "prompt": "Children develop an awareness of race and racial stereotypes quite young and these racial stereotypes affect behavior. For instance, children who identify with a racial minority that is stereotyped as not doing well in school tend to not do well in school once they learn about the stereotype associated with their race.\n\nAccording to the passage, a child’s knowledge of racial stereotypes could have an impact on which of the following?\n\nA. The racial minority they choose to identify with\nB. Their behavior\nC. Their relationships with other children\nD. Their definition of race\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00826",
+    "acc": 1,
+    "prompt": "Avalanches are not an abnormality; steep slopes can hold only so much slow, and the excess volumes will come down as avalanches. The problem is that snow is sticky, so it needs some triggering to come down, and some snow coming down can be the triggering event for the rest. Sometimes the original trigging event is the sun warming the snow, sometimes some more snowfall, sometimes other natural events, often a human.\n\nAccording to the passage, which of the following comes down as avalanches?\n\nA. Sticky snow that isn’t triggered\nB. Steep slopes without snow\nC. Excess snow volume on steep slopes\nD. Snow left untouched by humans\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00549",
+    "acc": 1,
+    "prompt": "In addition to the crushing ice, extreme weather conditions have been hampering rescue efforts. Pittman suggested that conditions wouldn't improve until sometime next week. The amount and thickness of the pack ice, according to Pittman, is the worst it has been for sealers in the past 15 years.\n\nIn addition to the ice, what else is affecting rescue efforts?\n\nA. Lack of supplies\nB. Weather conditions\nC. Lack of help\nD. The sealers\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00044",
+    "acc": 1,
+    "prompt": "The use of video recording has led to important discoveries in the interpretation of micro-expressions, facial movements which last a few milliseconds. In particular, it is claimed that one can detect whether a person is lying by interpreting micro-expressions correctly. Oliver Sacks, in his paper The President's Speech, indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately. He even suggests that such abilities in interpreting human behavior may be shared by animals such as domestic dogs.\n\nWhich of the following statements about micro-expression interpretation is not true?\n\nA. Video recordings have led to significant advancements\nB. Correct interpretation may detect lying\nC. Speech as well as facial expressions are interpreted\nD. It can help assess sincerity\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00470",
+    "acc": 1,
+    "prompt": "Until now, AOL has been able to move and develop the IM market at its own pace, due to its widespread use within the United States. With this arrangement in place, this freedom might end. The number of users of the Yahoo! and Microsoft services combined will rival the number of AOL's customers.\n\nAccording to the passage, how will the arrangement affect AOL?\n\nA. AOL’s number of users will likely increase \nB. AOL will be the sole company developed the IM market\nC. AOL’s number of users will be rivaled by Yahoo and Microsoft’s users \nD. AOL will no longer be used in the United States\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00127",
+    "acc": 1,
+    "prompt": "The Indus Valley Civilization was a Bronze Age civilisation in the northwest Indian subcontinent encompassing most of modern-day Pakistan and some regions in northwest India and northeast Afghanistan. The civilisation flourished in the basins of the Indus River wherefore it derives its name. Although some scholars speculate that since the civilisation also existed in the basins of the now dried up Sarasvati River, it should be aptly called the Indus-Sarasvati Civilization, while some call it the Harappan Civilization after Harappa, the first of its sites to be excavated in the 1920s.\n\nAccording to the passage, which location is not associated with the Indus Valley Civilization?\n\nA. Harappa\nB. The Sarasvati River\nC. All regions in northeast Afghanistan\nD. Most of modern-day Pakistan\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00387",
+    "acc": 1,
+    "prompt": "Throughout 1960s, Brzezinski worked for John F. Kennedy as his advisor and then the Lyndon B. Johnson administration. During the 1976 selections he advised Carter on foreign policy, then served as National Security Advisor (NSA) from 1977 to 1981, succeeding Henry Kissinger. As NSA, he assisted Carter in diplomatically handling world affairs, such as the Camp David Accords, 1978; normalizing US–China relations thought the late 1970s; the Iranian Revolution, which led to the Iran hostage crisis, 1979; and the Soviet invasion in Afghanistan, 1979.\n\nWho held the position of National Security Advisor until 1977?\n\nA. Brzezinski\nB. Kissinger\nC. Carter\nD. Johnson\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00080",
+    "acc": 1,
+    "prompt": "Tornadoes strike a small area compared to other violent storms, but they can destroy everything in their path. Tornadoes uproot trees, rip boards from buildings, and fling cars up into the sky. The most violent two percent of tornadoes last more than three hours. These monster storms have winds up to 480 km/h (133 m/s; 300 mph).\n\nAccording to the passage, which statement about tornadoes is not true?\n\nA. Tornadoes are capable of destroying everything in their vicinity\nB. Tornadoes strike smaller areas than other storms\nC. The majority of tornadoes last more than three hours\nD. Some tornadoes can have winds up to 300 miles per hour\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00565",
+    "acc": 1,
+    "prompt": "28-year-old Vidal had joined Barça three seasons ago, from Sevilla. Since moving to the Catalan-capital, Vidal had played 49 games for the club.\n\nHow many games has Vidal played for Barça?\n\nA. 49\nB. 39\nC. 3\nD. 29\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00300",
+    "acc": 1,
+    "prompt": "News spread in the Red Lake community today as funerals for Jeff Weise and three of the nine victims were held that another student was arrested in connection with the school shootings of March 21. Authorities said little officially beyond confirming today's arrest. However, a source with knowledge of the investigation told the Minneapolis Star-Tribune that it was Louis Jourdain, 16-year old son of Red Lake Tribal Chairman Floyd Jourdain. It is not known at this time what charges will be laid or what led authorities to the boy but juvenile proceedings have begun in federal court.\n\nAccording to the passage, what is the occupation of the person who was arrested?\n\nA. Student\nB. A journalist with the Minneapolis Star-Tribune\nC. Tribal Chairman\nD. An authority in Red Lake\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00643",
+    "acc": 1,
+    "prompt": "There are many beaches, due to Auckland's straddling of two harbours. The most popular ones are in three areas. North Shore beaches (in North Harbour district) are on the Pacific Ocean and stretch from Long Bay in the north to Devonport in the south. They are almost all sandy beaches with safe swimming, and most have shade provided by pohutukawa trees. Tamaki Drive beaches are on the Waitemata Harbour, in the upmarket suburbs of Mission Bay and St Heliers in Central Auckland. These are sometimes-crowded family beaches with a good range of shops lining the shore. Swimming is safe.\n\nAccording to the passage, which area would be best for a quiet beach day?\n\nA. St Heliers\nB. Mission Bay\nC. The North Harbor District\nD. Waitemata Harbor\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00370",
+    "acc": 1,
+    "prompt": "\"The comments, live on television, were the first time that senior Iranian sources have admitted that the sanctions are having any effect. They include financial restrictions and a ban by the European Union on the export of crude oil, from which the Iranian economy receives 80% of its foreign income. In its most recent monthly report, OPEC said exports of crude had fallen to their lowest level for two decades at 2.8 million barrels per day. The country's supreme leader, Ayatollah Ali Khamenei, has described the dependency on oil as \"\"a trap\"\" dating from before Iran's Islamic revolution in 1979 and from which the country should free itself.\"\n\nIn Ayatollah Ali Khamenei’s opinion, what should the country of Iran free itself from?\n\nA. Financial restrictions\nB. The Islamic revolution\nC. Foreign income\nD. A dependency on oil\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00633",
+    "acc": 1,
+    "prompt": "Drink alcoholic drinks with moderation. Alcohol affects everyone differently, and knowing your limit is very important. Possible long term health events from excessive drinking can include liver damage and even blindness and death. The potential danger is increased when consuming illegally produced alcohol. Illegal spirits can contain various dangerous impurities including methanol, which can cause blindness or death even in small doses.\n\nAccording to the passage, which of the following senses can be impaired by excessive alcohol consumption?\n\nA. Hearing\nB. Sight\nC. Taste\nD. Smell\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00196",
+    "acc": 1,
+    "prompt": "When a small group of living things (a small population) gets separated from the main population that they came from (like if they move over a mountain range or a river, or if they move to a new island so that they can't easily move back) they will often find themselves in a different environment than they were in before. This new environment has different resources and different competitors, so the new population will need different features or adaptations to be a strong competitor than what they had needed before. The original population hasn't changed at all, they still need the same adaptations as before. Over time, as the new population begins to adapt to their new environment, they start to look less and less like the other population. Eventually, after thousands or even millions of years, the two populations will look so different that they can't be called the same species. We call this process speciation, which just means the formation of new species. Speciation is an unavoidable consequence and a very important part of evolution.\n\nWhich of the following statements does not accurately describe the process of speciation? \n\nA. It occurs when a new population is unable to adapt\nB. It’s a crucial aspect of the evolution process\nC. It refers to the formation of a new species\nD. It’s occurrence is inevitable\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00721",
+    "acc": 1,
+    "prompt": "Using GPS navigation apps on your smartphone can be the easiest and most convenient way to navigate when out of your home country. It can save money over buying new maps for a GPS, or a standalone GPS device or renting one from a car rental company. If you don't have a data connection for your phone, or when it is out of range, their performance can be limited or unavailable.\n\nWhen would using a standalone GPS device be more convenient than a GPS navigation app?\n\nA. When you’re trying to save money\nB. When you’re sure you’ll have a data connection\nC. When you’re going out of range\nD. When you don’t want to rent a device\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00046",
+    "acc": 1,
+    "prompt": "As the ability to obtain knowledge and to learn changed in such a way as mentioned above the base rate at which knowledge was obtained changed. The approach to obtaining information was different. No longer did pressure reside within individual recall, but the ability to recall text became more of a focus. In essence, the Renaissance made a significant change in the approach to learning and the dissemination of knowledge.\n\nAs a result of the Renaissance, less emphasis was put on which of the following?\n\nA. Individual recall\nB. Obtaining knowledge\nC. Text recall\nD. Distribution of information\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00677",
+    "acc": 1,
+    "prompt": "One of strong points of Charlotte, North Carolina, is that it has an abundance of high-quality options for families. Residents from other areas often cite family-friendliness as a primary reason for moving there, and visitors often find the city easy to enjoy with children around. In the past 20 years, the amount of child-friendly options in Uptown Charlotte has grown exponentially. Taxis are not generally used by families in Charlotte, though they can be of some use in certain circumstances. There is a surcharge for having more than 2 passengers, so this option might be more expensive than necessary.\n\nWhile taking a taxi in Charlotte, what could lead to an additional charge?\n\nA. Residing in another area\nB. Having three passengers\nC. Going Uptown\nD. Being family-friendly\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00591",
+    "acc": 1,
+    "prompt": "The Twin Otter had been trying to land at Kokoda yesterday as Airlines PNG Flight CG4684, but had aborted once already. About ten minutes before it was due to land from its second approach it disapeared. The crash site was located today and is so inaccessable that two policemen were dropped into the jungle in order to hike to the scene and seek survivors. The search had been hampered by the same bad weather that had caused the aborted landing.\n\nWhich of the following statements does not accurately describe the crash of Flight CG4684?\n\nA. The plane was originally unable to land due to the weather\nB. The plane crashed in a very remote location\nC. The plane tried to land three times before crashing\nD. The search for the plane’s crash site was affected by the weather\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00071",
+    "acc": 1,
+    "prompt": "Traffic Flow is the study of the movement of individual drivers and vehicles between two points and the interactions they make with one another. Unfortunately, studying traffic flow is difficult because driver behavior cannot be predicted with one-hundred percent certainty. Fortunately, drivers tend to behave within a reasonably consistent range; thus, traffic streams tend to have some reasonable consistency and can be roughly represented mathematically. To better represent traffic flow, relationships have been established between the three main characteristics: (1) flow, (2) density, and (3) velocity. These relationships help in planning, design, and operations of roadway facilities.\n\nWhich of the following is utilized when representing a traffic stream mathematically?\n\nA. Roadway operations\nB. Driver behavior\nC. Roadway design\nD. Traffic density\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00233",
+    "acc": 1,
+    "prompt": "There are varying estimates for how many people speak Hindi. It is estimated to be between the second and fourth most commonly spoken language in the world. The number of native speakers varies depending on whether or not very closely related dialects are counted. Estimates range from 340 million to 500 million speakers, and as many as 800 million people can understand the language. Hindi and Urdu are similar in vocabulary but different in script; in everyday conversations, speakers of both languages can usually understand each other.\n\nWhich of the following is a true statement about the Hindi and Urdu languages?\n\nA. There is usually a disconnect between speakers of both languages\nB. They differ in script\nC. They are similar in both vocabulary and script\nD. They differ in vocabulary\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00747",
+    "acc": 1,
+    "prompt": "The tourist season for the hill stations generally peaks during the Indian summer. However, they have a different kind of beauty and charm during winter, with many hill stations receiving healthy amounts of snow and offering activities such as skiing and snowboarding.\n\nAccording to the passage, when is there usually the most tourists at the hill stations?\n\nA. During bouts of heavy snow\nB. Throughout snowboarding season\nC. During Indian summer\nD. Throughout the winter months\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00791",
+    "acc": 1,
+    "prompt": "For some festivals, the vast majority of the attendants to music festivals decide to camp on site, and most attendants consider it a vital part of the experience. If you want to be close to the action you're going to have to get in early to get a camping site close to the music. Remember that even though music on the main stages may have finished, there may be sections of the festival that will keep playing music until late into the night. Some festivals have special camping areas for families with young children.\n\nAccording to the passage, what should a festival attendant prioritize if they want to camp close to the music?\n\nA. Going late at night\nB. Staying in an area for families\nC. Camping off-site\nD. Getting in early\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00103",
+    "acc": 1,
+    "prompt": "Subsistence agriculture is agriculture carried out for the production of enough food to meet just the needs of the agriculturalist and his/her family. Subsistence agriculture is a simple, often organic, system using saved seed native to the ecoregion combined with crop rotation or other relatively simple techniques to maximize yield. Historically most farmers were engaged in subsistence agriculture and this is still the case in many developing nations.\n\nWhich of the following accurately describes the practice of subsistence agriculture?\n\nA. It's an entirely organic system\nB. It uses unique techniques to maximize crops\nC. It allows agriculturalists to share their crops throughout their region\nD. It’s still utilized by farmers in some nations\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00081",
+    "acc": 1,
+    "prompt": "Tornadoes strike a small area compared to other violent storms, but they can destroy everything in their path. Tornadoes uproot trees, rip boards from buildings, and fling cars up into the sky. The most violent two percent of tornadoes last more than three hours. These monster storms have winds up to 480 km/h (133 m/s; 300 mph).\n\nBased on the passage, which of the following statements accurately describes the majority of tornadoes?\n\nA. They usually last over three hours\nB. They create winds around 480 miles per hour\nC. They affect larger areas than other storms\nD. They are capable of ripping trees from the ground\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00296",
+    "acc": 1,
+    "prompt": "\"The PBS show has more than two-dozen Emmy awards, and its run is shorter only than Sesame Street and Mister Rogers' Neighborhood. Each episode of the show would focus on a theme in a specific book and then explore that theme through multiple stories. Each show would also provide recommendations for books that children should look for when they went to their library. John Grant, from WNED Buffalo (Reading Rainbow's home station) said \"\"Reading Rainbow taught kids why to read,... the love of reading — [the show] encouraged kids to pick up a book and to read.\"\" It is believed by some, including John Grant, that both the funding crunch and a shift in the philosophy of educational television programming contributed to ending the series.\"\n\nWhat may have contributed to the cancellation of the Reading Rainbow series?\n\nA. Insufficient funding\nB. Lack of Emmy awards\nC. John Grant’s opinion\nD. The success of Mister Rogers’ Neighborhood\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00856",
+    "acc": 1,
+    "prompt": "Travel agencies have been around since the 19th century. A travel agent is usually a good option for a journey which extends beyond a traveller's previous experience of nature, culture, language or low-income countries. Although most agencies are willing to take on most regular bookings, many agents specialise in particular types of travel, budget ranges or destinations. It can be better to use an agent who frequently books similar trips to yours. Take a look at what trips the agent is promoting, whether on a website or in a shop window.\n\nAccording to the passage, in which scenario would a traveler most benefit from the help of a travel agent?\n\nA. When the traveler is booking roundtrip flights to visit their hometown\nB. When the traveler is interested in booking a speciality excursion for the first time\nC. When the traveler is fluent in the native language of the vacation destination\nD. When the traveler is visiting a location where the cultural differences are familiar to them\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00879",
+    "acc": 1,
+    "prompt": "Volunteering while travelling is a great way to make a difference but it's not just about giving. Living and volunteering in a foreign country is a great way to get to know a different culture, meet new people, learn about yourself, get a sense of perspective and even gain new skills. It can also be a good way to stretch a budget to allow a longer stay somewhere since many volunteer jobs provide room and board and a few pay a small salary.\n\nWho would not benefit from volunteering while traveling?\n\nA. Someone hoping to make new friends will abroad\nB. Someone looking for a substantial salary\nC. Someone hoping to acquire a new skill\nD. Someone that might be interested in room and board\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00849",
+    "acc": 0,
+    "prompt": "\"Combined with its relative inaccessibility, \"\"Timbuktu\"\" has come to be used as a metaphor for exotic, distant lands. Today, Timbuktu is an impoverished town, although its reputation makes it a tourist attraction, and it has an airport. In 1990, it was added to the list of world heritage sites in danger, due to the threat of desert sands. It was one of the major stops during Henry Louis Gates' PBS special Wonders of the African World. The city is in stark contrast to the rest of the country's cities, because it has more of an Arabic flair than of an African.\"\n\nWhich of the following facts about Timbuktu is true?\n\nA. The city is accessible by plane\nB. It’s more exotic than impoverished\nC. It has less of an African flair than surrounding cities\nD. The city no longer attracts tourists\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00650",
+    "acc": 1,
+    "prompt": "Barcelona's official languages are Catalan and Spanish. About a half prefer to speak Catalan, a vast majority understands it, and virtually everyone knows Spanish. However, most signs are indicated only in Catalan because it is established by law as the first official language. Yet, Spanish is also widely used in public transport and other facilities. Regular announcements in the Metro are made only in Catalan, but unplanned disruptions are announced by an automated system in a wide variety of languages including Spanish, English, French, Arabic and Japanese.\n\nWhy is Catalan frequently used for signs and announcements in Barcelona?\n\nA. It is more widely understood than Spanish\nB. It was the city’s first official language\nC. It’s the preferred language in Barcelona\nD. The Metro and other public facilities are mostly frequented by citizens who speak Catalan\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00464",
+    "acc": 1,
+    "prompt": "Following the race, Keselowski remains the Drivers' Championship leader with 2,250 points. Seven points behind, Johnson is second with 2,243. In third, Hamlin is twenty points behind, but five ahead of Bowyer. Kahne and Truex, Jr. are fifth and sixth respectively with 2,220 and 2,207 points. Stewart, Gordon, Kenseth, and Harvick round out the top-ten positions for the Drivers' Championship with four races remaining in the season.\n\nWith four races remaining in the season, who is in fourth place of the Drivers’ Championship?\n\nA. Hamlin\nB. Kahne\nC. Stewart\nD. Bowyer\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00373",
+    "acc": 1,
+    "prompt": "In France, voting has traditionally been a low-tech experience: voters isolate themselves in a booth, put a pre-printed sheet of paper indicating their candidate of choice into an envelope. After officials verify the voter's identity, the voter drops the envelope into the ballot box and signs the voting roll. French electoral law rather strictly codifies the proceedings. Since 1988, ballot boxes must be transparent so that voters and observers can witness that no envelopes are present at the start of the vote and that no envelopes are added except those of the duly counted and authorized voters. Candidates can send representatives to witness every part of the process. In the evening, votes are counted by volunteers under heavy supervision, following specific procedures.\n\nWhere do voters indicate their chosen candidate?\n\nA. On a voting roll\nB. On a pre-printed sheet of paper\nC. On an envelope\nD. On a machine inside a booth\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00166",
+    "acc": 1,
+    "prompt": "In the warm climate of the Middle East, the house was not so important. Most of the life of the Hebrew family happened in the open air. Women did the cooking in the yard; stores were just open counters looking into the street. Stone was used for building houses. There were no large forests in the land of Canaan, so wood was extremely expensive.\n\nWhat was not very important for the Hebrew family?\n\nA. Their climate\nB. Their stores\nC. Their home\nD. Their cooking\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00214",
+    "acc": 1,
+    "prompt": "The cities of Harappa and Mohenjo-daro had a flush toilet in almost every house, attached to a sophisticated sewage system. Remains of sewage systems have been found in the houses of the Minoan cities of Crete and Santorini in Greece. There were also toilets in ancient Egypt, Persia and China. In Roman civilization, toilets were sometimes part of public bath houses where men and women were together in mixed company.\n\nAccording to the passage, the majority of homes in which location featured toilets that flush?\n\nA. Mohenjo-daro\nB. Persia\nC. Santorini\nD. China\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00379",
+    "acc": 1,
+    "prompt": "\"Dr. Tony Moll discovered the Extremely Drug Resistant Tuberculosis (XDR-TB) in the South African region KwaZulu-Natal. In an interview, he said the new variant was \"\"very highly troubling and alarming because of the very high fatality rate.\"\" Some patients might have contracted the bug in the hospital, Dr. Moll thinks, and at least two were hospital health workers. In one year's time, an infected person may infect 10 to 15 close contacts. However, the percentage of XDR-TB in the entire group of people with tuberculosis still seems to be low; 6,000 of the total 330,000 people infected at any particular moment in South Africa.\"\n\nHow many patients that contracted the new variant were confirmed to be healthcare workers?\n\nA. 10\nB. 2\nC. 15\nD. 1\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00686",
+    "acc": 1,
+    "prompt": "\"The Cook Islands are an island country in free association with New Zealand, located in Polynesia, in the middle of the South Pacific Ocean. It is an archipelago with 15 islands spread out over 2.2 million km2 of ocean. With the same time zone as Hawaii, the islands are sometimes thought of as \"\"Hawaii down under\"\". Though smaller, it reminds some elderly visitors of Hawaii before statehood without all the large tourist hotels and other development. The Cook Islands do not have any cities but are composed of 15 different islands. The main ones are Rarotonga and Aitutaki.\"\n\nWhich of the following does not accurately describe the Cook Islands?\n\nA. It’s smaller than Hawaii\nB. It’s an archipelago \nC. The main cities are Rarotonga and Aitutaki\nD. The island country shares the same time zone as Hawaii\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00363",
+    "acc": 1,
+    "prompt": "When the capsule gets to Earth and enters the atmosphere, at about 5am (eastern time), it is expected to put on quite a light show for folks in Northern California, Oregon, Nevada, and Utah. The capsule will look much like a shooting star going across the sky. The capsule will be traveling at about 12.8 km or 8 miles per second, fast enough to go from San Francisco to Los Angeles in one minute. Stardust will set a new all-time record for being the fastest spacecraft to return to Earth, breaking the previous record set in May of 1969 during the return of the Apollo X command module. “It will move over the west coast of northern California and will light the sky from California through central Oregon and on through Nevada and Idaho and into Utah,” Tom Duxbury, Stardust's project manager said.\n\nAccording to the passage, the spacecraft will set a record for which of the following?\n\nA. Lighting the widest range of sky\nB. Being visible in the most cities\nC. Returning to Earth the fastest\nD. Traveling from San Francisco to Los Angeles the fastest\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00273",
+    "acc": 1,
+    "prompt": "Things did not go well for the Italians in North Africa almost from the start. Within a week of Italy's declaration of war on June 10, 1940, the British 11th Hussars had seized Fort Capuzzo in Libya. In an ambush east of Bardia, the British captured the Italian Tenth Army's Engineer-in-Chief, General Lastucci. On June 28, Marshal Italo Balbo, the Governor-General of Libya and apparent heir to Mussolini, was killed by friendly fire while landing in Tobruk.\n\nWhere was Italo Balbo killed?\n\nA. Bardia\nB. Britain\nC. Italy\nD. Tobruk\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00699",
+    "acc": 1,
+    "prompt": "\"Downhill snowsports, which include skiing and snowboarding, are popular sports involving sliding down snow-covered terrain with skis or a snowboard attached to your feet. Skiing is a major travelling activity with many enthusiasts, occasionally known as \"\"ski bums,\"\" planning entire vacations around skiing at a particular location. The idea of skiing is very old — cave paintings depicting skiers date back as far as 5000 BC! Downhill skiing as a sport goes back to at least the 17th century, and in 1861 the first recreational ski club was opened by Norwegians in Australia.\"\n\nWho could be credited with popularizing skiing as a recreational activity?\n\nA. Ski bums\nB. The Norwegians\nC. Cave dwellers\nD. The Australians\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "belebele_en_00871",
+    "acc": 1,
+    "prompt": "Bowen Island is a popular day trip or weekend excursion offering kayaking, hiking, shops, restaurants, and more. This authentic community is located in Howe Sound just off Vancouver, and is easily accessed via scheduled water taxis departing Granville Island in downtown Vancouver. For those who enjoy outdoor activities, a trek up the Sea to Sky corridor is essential. Whistler (1.5 hour drive from Vancouver) is expensive but well-known because of the 2010 Winter Olympics. In the winter, enjoy some of the best skiing in North America, and in the summer try some authentic mountain biking.\n\nAccording to the passage, which Vancouver destination would be the least appealing to price-conscious travelers? \n\nA. Granville Island\nB. The Sea to Sky corridor\nC. Bowen Island\nD. Whistler\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00815",
+    "acc": 1,
+    "prompt": "\"Safaris are perhaps the greatest tourism draw in Africa and the highlight for many visitors. The term safari in popular use refers to overland travel to view the stunning African wildlife, particularly on savanna. Some animals, such as elephants and giraffes, tend to approach closely to cars and standard equipment will allow good viewing. Lions, cheetahs and leopards are sometimes shy and you will see them better with binoculars. A walking safari (also called a \"\"bush walk\"\", \"\"hiking safari\"\", or going \"\"footing\"\") consists of hiking, either for a few hours or several days.\"\n\nWhat should a tourist do if they are hoping for the clearest possible sighting of a cheetah?\n\nA. Go on a hiking safari\nB. Go on a bush walk\nC. Use binoculars\nD. Take a car and use standard equipment\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00546",
+    "acc": 1,
+    "prompt": "Scientists have discovered landforms littered across the moon's surface called lobate scarps that have apparently resulted from the moon's shrinking very slowly. These scarps were found all over the moon and appear to be minimally weathered, indicating that the geologic events that created them were fairly recent. This theory contradicts the claim that the moon is completely devoid of geologic activity.\n\nAccording to the passage, which theory regarding the landforms indicates that there is geologic activity occurring on the moon?\n\nA. The moon is slowly shrinking\nB. The landforms were created a long time ago\nC. There are only a minimal amount of the landforms on the moon’s surface\nD. The landforms were created fairly recently\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00073",
+    "acc": 1,
+    "prompt": "Mutations can have a variety of different effects depending on the type of mutation, the significance of the piece of genetic material affected and whether the cells affected are germ-line cells. Only mutations in germ-line cells can be passed on to children, while mutations elsewhere can cause cell-death or cancer.\n\nThe ability for a mutation to be passed on to offspring is dependent upon what?\n\nA. If the cells are germ-line\nB. The significance of genetic material\nC. The mutation type\nD. If the mutation can cause cell-death\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00175",
+    "acc": 1,
+    "prompt": "During the 18th century Cambodia found itself squeezed between two powerful neighbors, Thailand and Vietnam. The Thais invaded Cambodia several times in the 18th century and in 1772 they destroyed Phnom Phen. In the last years of the 18th century the Vietnamese also invaded Cambodia.\n\nWhich of the following statements about Cambodia is true?\n\nA. The Vietnamese destroyed Phnom Phen\nB. Cambodia invaded Thailand in 1772\nC. Cambodia was invaded by the Vietnamese in the beginning of the 18th century\nD. The Thais destroyed Phnom Phen\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "belebele_en_00623",
+    "acc": 1,
+    "prompt": "\"Not all were supportive of the inclusion of the women’s ranks. 2004 Olympic silver medallist Amir Khan said, \"\"Deep down I think women shouldn’t fight. That’s my opinion.\"\" Despite his comments he said he will be supporting the British competitors at the 2012 Olympics being held in London.\"\n\nAccording to the passage, which of the following does Amir Khan not support?\n\nA. Including women fighters in the Olympics\nB. British competitors\nC. The opinions of women\nD. London hosting the Olympics\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "belebele_en_00663",
+    "acc": 1,
+    "prompt": "German pastries are quite good, and in Bavaria, are quite rich and varied, similar to those of their southern neighbor, Austria. Fruit pastries are common, with apples cooked into pastries year round, and cherries and plums making their appearances during the summer. Many German baked goods also feature almonds, hazelnuts, and other tree nuts. Popular cakes often pair particularly well with a cup of strong coffee. If you want some small though rich pastries, try what depending on region are called Berliner, Pfannkuchen or Krapfen.\n\nWhich ingredient is considered a seasonal element of German pastries?\n\nA. Apples\nB. Hazelnuts \nC. Plums\nD. Almonds\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "belebele_en_00887",
+    "acc": 1,
+    "prompt": "Rip currents are the returning flow from waves breaking off the beach, often at a reef or similar. Due to the underwater topology the return flow is concentrated at a few deeper sections, and a fast current to deep water may form there. Most deaths happen as result of fatigue trying to swim back against the current, which may be impossible. As soon as you get out of the current, swimming back is no more difficult than normally. Try aiming somewhere where you are not caught again or, depending on your skills and on whether you have been noticed, you might want to wait for rescue.\n\nWhat should you do if you get caught in a current?\n\nA. Try to get out of the current by aiming in another direction, then swim back to shore normally\nB. Swim faster against the current\nC. Swim in the opposite direction\nD. Swim beneath the surface\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  }
+]

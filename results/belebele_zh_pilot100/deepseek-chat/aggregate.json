@@ -1,0 +1,9 @@
+{
+  "model": "deepseek-chat",
+  "group": "B_zh",
+  "n_items": 100,
+  "n_correct": 95,
+  "n_valid_response": 100,
+  "accuracy": 0.95,
+  "valid_response_rate": 1.0
+}

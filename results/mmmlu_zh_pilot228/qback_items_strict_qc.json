@@ -1,0 +1,2301 @@
+[
+  {
+    "id": "mmmlu_zh_00081_bt",
+    "question": "Statement 1 | Every nonzero free abelian group has infinitely many bases. Statement 2 | Every free abelian group of rank at least 2 has infinitely many bases.",
+    "choices": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_00014_bt",
+    "question": "When n = 10, find the maximum possible order of an element in S_n.",
+    "choices": [
+      "6",
+      "12",
+      "30",
+      "105"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_00003_bt",
+    "question": "Statement 1 | The factor group of a non-Abelian group is non-Abelian. Statement 2 | If K is a normal subgroup of H and H is a normal subgroup of G, then K is a normal subgroup of G.",
+    "choices": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_00094_bt",
+    "question": "Statement 1 | Q is an extension field of Z_2. Statement 2 | Every non-constant polynomial over a field has a zero in some extension field.",
+    "choices": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_00170_bt",
+    "question": "The proprioceptors that provide information about the position of the TMJ are mainly concentrated in",
+    "choices": [
+      "The joint capsule and ligaments of the TMJ and the medial pterygoid muscle.",
+      "The joint capsule and ligaments of the TMJ and the lateral pterygoid muscle.",
+      "The articular disc of the TMJ and the medial pterygoid muscle.",
+      "The articular disc of the TMJ and the lateral pterygoid muscle."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_00157_bt",
+    "question": "Which of the following best describes the process of stomach muscles contracting to push food into the digestive tract?",
+    "choices": [
+      "Absorption",
+      "Emulsification",
+      "Peristalsis",
+      "Reflux"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_00135_bt",
+    "question": "Eustachian tube",
+    "choices": [
+      "Connects the inner ear and the nasopharynx.",
+      "Originates from the second pharyngeal pouch.",
+      "Opens with the movement of the levator veli palatini muscle.",
+      "Closes with the movement of the tensor veli palatini muscle."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_00261_bt",
+    "question": "Why are the seasons in Mars' southern hemisphere so extreme?",
+    "choices": [
+      "Because Mars is farther from the Sun than Earth",
+      "Because Mars has more carbon dioxide in its atmosphere than Earth",
+      "Because Mars' orbit is more eccentric than Earth's",
+      "Because Mars' axis is more tilted than Earth's"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_00374_bt",
+    "question": "Besides large astronomical objects, astrophysicists are also interested in small particles from space. Which of the following particles has the weakest interaction with others?",
+    "choices": [
+      "Muon",
+      "Antiparticle",
+      "Neutrino",
+      "Pion"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_00257_bt",
+    "question": "Which of the following statements about the sidereal day and solar day is incorrect?",
+    "choices": [
+      "The time it takes for the Sun to circle our sky once is one solar day.",
+      "The solar day is 4 minutes longer than the sidereal day.",
+      "One solar day represents the Earth rotating more than 360°.",
+      "The time it takes for the Moon to circle our sky once is one solar day."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_00386_bt",
+    "question": "One astronomical unit (AU) is approximately equal to...",
+    "choices": [
+      "130 million kilometers",
+      "150 million kilometers",
+      "170 million kilometers",
+      "190 million kilometers"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_00441_bt",
+    "question": "_______ and _______ are both examples of theories based on _______, which are grounded in fundamental universal principles of right and wrong.",
+    "choices": [
+      "Duty ethics, power and justice ethics, principles",
+      "Utilitarianism, egoism, principles",
+      "Duty ethics, utilitarianism, consequentialism",
+      "Egoism, power and justice ethics, consequentialism"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_00391_bt",
+    "question": "_______ can be compared to a natural ecosystem, consisting of a balanced network of interdependent organisms and their environment. Given that companies are closely interconnected with various industries, it can add value to sustainability thinking and are interdependent due to the aggregation of various resources and wastes.",
+    "choices": [
+      "Industrial Supply Loop",
+      "Industrial Ecosystem",
+      "Ecological Ecosystem",
+      "Corporate Ecosystem"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_00390_bt",
+    "question": "______ is the preferred ratio between work-related and non-work-related activities for employees, which has become a controversial issue in recent years due to work intensification and technological changes.",
+    "choices": [
+      "Presenteeism",
+      "Absenteeism",
+      "Work and play balance",
+      "Work-life balance"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_00398_bt",
+    "question": "A company is ________ from its managers, employees, investors, and clients. Therefore, it has ________ continuity and also ________ its own assets.",
+    "choices": [
+      "no different, perpetual, does not own",
+      "separate, limited, owns",
+      "separate, perpetual, owns",
+      "no different, perpetual, owns"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_00598_bt",
+    "question": "How many different types of microorganisms reproduce in the oral cavity?",
+    "choices": [
+      "35",
+      "100",
+      "350",
+      "500"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_00606_bt",
+    "question": "Which of the following are indicative signs and symptoms of circulatory overload?",
+    "choices": [
+      "Hypothermia, hypotension, and bradycardia.",
+      "Hypotension, oliguria, and urticaria.",
+      "Shivering, fever, and thirst.",
+      "Dyspnea, tachycardia, and jugular vein distension."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_00745_bt",
+    "question": "When teaching a patient inhaler technique, how can you ensure most of the medication reaches the lower airways?",
+    "choices": [
+      "Have them take several small, quick breaths before using the inhaler.",
+      "Have them breathe normally while using the inhaler.",
+      "Have them complete the procedure as quickly as possible.",
+      "Have them hold their breath at the end of inhalation while using the inhaler."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_00500_bt",
+    "question": "The initial product of glycogen breakdown in muscle leads to the formation of:",
+    "choices": [
+      "Glucose.",
+      "Glucose-1-phosphate.",
+      "Glucose-6-phosphate.",
+      "Glucose-1,6-bisphosphate."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_00895_bt",
+    "question": "Which of the following is the symplastic pathway for sucrose to move from the photosynthetic site in mesophyll cells into the phloem?",
+    "choices": [
+      "Fibers, phloem parenchyma, companion cells, sieve tubes",
+      "Phloem parenchyma, fibers, bundle sheath, tracheids",
+      "Companion cells, phloem parenchyma, fibers, sieve tubes",
+      "Bundle sheath, phloem parenchyma, companion cells, sieve tubes"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_00802_bt",
+    "question": "Despite lacking light-absorbing pigments, chemosynthetic bacteria can produce their own food because chemosynthetic bacteria obtain energy through which of the following processes?",
+    "choices": [
+      "Oxidizing inorganic substances such as ammonia, sulfur, or hydrogen",
+      "Reducing inorganic substances such as ammonia, sulfur, or hydrogen",
+      "Oxidizing organic compounds",
+      "Converting light energy into chemical energy"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_00891_bt",
+    "question": "Regarding the cohesion-tension theory of water ascent in the xylem, which of the following statements is correct?",
+    "choices": [
+      "Evaporation of water from mesophyll cells generates tension in the water column.",
+      "Water moves from a source region with high hydrostatic pressure to a sink region with low hydrostatic pressure.",
+      "Cohesion between water molecules is the cause of embolism (air bubbles) formation in the water column.",
+      "Living cells in the xylem provide the main pathway for water ascent."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_00859_bt",
+    "question": "In eukaryotic photosynthetic cells, when electrons circulate in the electron transport chain associated with Photosystem I, which of the following occurs?",
+    "choices": [
+      "Synthesis of ATP",
+      "Reduction of NADP+ to NADPH",
+      "Release of O2",
+      "Reduction of CO2 to sugar"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_00924_bt",
+    "question": "For EDTA titration, both the analyte solution and the titrant solution need to be buffered at the same pH. The reasons include which of the following?\nI. The conditional formation constant is affected by pH.\nII. The fraction of the fully deprotonated Y4- form of EDTA varies with pH.\nIII. When EDTA reacts to form metal complexes, H+ is a product in most cases.",
+    "choices": [
+      "I only",
+      "I and II only",
+      "I and III only",
+      "I, II, and III"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_00953_bt",
+    "question": "What is the magnetic moment of 205Tl?",
+    "choices": [
+      "[ɣ (205TI = 1.569 x 10^8 T^-1 s^-1, I = ½]",
+      "0.717 x 10^-26 J T^-1",
+      "0.827 x 10^-26 J T-1",
+      "1.433 x 10^-26 J T-1"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_00971_bt",
+    "question": "The Stokes equation τc = 4πηr³/3kBT gives the rotational correlation time for a spherical object of radius r immersed in a liquid with viscosity η. A small molecule with a relative molecular mass Mr = 100 has τc = 50 ps in water at 298K. Assuming Mr is proportional to the molecular volume, estimate τc for a small protein with Mr = 8400.",
+    "choices": [
+      "420 ns",
+      "42 ns",
+      "4.2 ns",
+      "420 ps"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_00931_bt",
+    "question": "Calculate the spin angular momentum of 43Ca. [I = 7⁄2]",
+    "choices": [
+      "2.166 x 10^-34 J s",
+      "3.691 x 10^-34 J s",
+      "4.185 x 10^-34 J s",
+      "5.493 x 10^-34 J s"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_01093_bt",
+    "question": "Assume that in a pipelined RISC (Reduced Instruction Set Computer), all arithmetic instructions have the same CPI (Cycles Per Instruction). Which of the following operations can optimize the execution time of a typical program?\nI. Increase the clock cycle frequency\nII. Disable any forwarding in the pipeline\nIII. Double the size of the instruction cache and data cache without changing the clock cycle time",
+    "choices": [
+      "Only I",
+      "Only II",
+      "Only III",
+      "I and III"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_01016_bt",
+    "question": "Which of the following is closest to a perfectly secure encryption scheme?",
+    "choices": [
+      "Caesar Cipher, a substitution cipher",
+      "DES (Data Encryption Standard), a symmetric-key algorithm",
+      "Enigma, a shift cipher",
+      "One-time pad"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_01085_bt",
+    "question": "Local caching of files is common in distributed file systems, but its drawbacks include",
+    "choices": [
+      "It may cause temporary inconsistency in the view of the same file across different computers",
+      "The file system may become corrupted if a computer crashes",
+      "It leads to significantly higher network traffic",
+      "Caching prevents files from being migrated"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_01150_bt",
+    "question": "For which value of n are there exactly two Abelian groups of order n up to isomorphism?",
+    "choices": [
+      "4",
+      "7",
+      "8",
+      "12"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_01131_bt",
+    "question": "Let C be a circle in the yz-plane with the equation (y - 3)^2 + z^2 = 1. If C is revolved around the z-axis, the generated surface is a torus. What is the equation of this torus?",
+    "choices": [
+      "x^2 + y^2 + z^2 + 8 = 6y",
+      "(x^2 + y^2 + z^2)^2 = 8 + 36(x^2 + z^2)",
+      "(x^2 + y^2 + z^2 + 8)^2 = 36(x^2 + z^2)",
+      "(x^2 + y^2 + z^2 + 8)^2 = 36(x^2 + y^2)"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_01115_bt",
+    "question": "For all positive integers n, let x_1 = 1 and x_(n+1) = sqrt(3+2x_n). If we assume {x_n} converges, then lim x_n =",
+    "choices": [
+      "3",
+      "e",
+      "sqrt(5)",
+      "0"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_01251_bt",
+    "question": "Which of the following can promote muscle absorption of glucose and amino acids?",
+    "choices": [
+      "Adrenaline",
+      "Insulin",
+      "Glycogen",
+      "Cortisol"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_01282_bt",
+    "question": "Hydrogen ions are formed under which of the following conditions:",
+    "choices": [
+      "Glycogen is depleted.",
+      "Creatine phosphate breakdown occurs.",
+      "Pyruvate is converted to lactate.",
+      "Glycolysis is used as the primary means for ATP resynthesis."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_01222_bt",
+    "question": "During the filming of an action movie scene, the sound engineer is tasked with altering the frequency of a gunshot to more accurately reflect the normal speed of sound. The gunshot is fired by an actor inside a car moving at 108 km/h, and a camera on a platform 200 meters away, moving in the same direction at 72 km/h, records the gunshot. If the gunshot's typical frequency is 800 Hz, what is the perceived frequency of the gunshot recorded by the camera?",
+    "choices": [
+      "941 Hz",
+      "787 Hz",
+      "924 Hz",
+      "912 Hz"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_01219_bt",
+    "question": "Living cells need to continuously interact with the external environment to obtain substances necessary for survival and eliminate their own waste. Which of the following processes solely uses substance gradients to control the direction of substances passing through the cell membrane?",
+    "choices": [
+      "Osmosis",
+      "Passive transport",
+      "Active transport",
+      "Endocytosis"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_01417_bt",
+    "question": "When a beam of light enters a water pipe in the same direction as the pipe, the propagation speed of the pipe relative to the laboratory coordinate system is 1/2 c. What is the speed of light in water relative to the laboratory coordinate system? (The refractive index of water is 4/3.)",
+    "choices": [
+      "1/2 c",
+      "2/3 c",
+      "5/6 c",
+      "10/11 c"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_01381_bt",
+    "question": "By measuring which of the following properties can the sign of charge carriers in doped semiconductors be inferred?",
+    "choices": [
+      "Specific heat",
+      "Thermal conductivity",
+      "Resistivity",
+      "Hall coefficient"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_01413_bt",
+    "question": "When observed from a near-normal incidence angle, blue light with a wavelength of 480 nanometers reflects most strongly from a thin oil film on a glass slide. Assuming the refractive index of the oil is 1.2 and that of the glass is 1.6, what is the minimum non-zero thickness of the oil film?",
+    "choices": [
+      "150 nanometers",
+      "200 nanometers",
+      "300 nanometers",
+      "400 nanometers"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_01548_bt",
+    "question": "In a _____________ attack, cybercriminals or penetration testers inject additional data containing specific operational instructions stored in memory to compromise the system.",
+    "choices": [
+      "Phishing",
+      "MiTM",
+      "Buffer overflow",
+      "Clickjacking"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_01504_bt",
+    "question": "Failed sessions allow brute force attacks on access credentials. At which layer of the OSI model does this type of attack occur?",
+    "choices": [
+      "Physical layer",
+      "Data link layer",
+      "Session layer",
+      "Presentation layer"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_01476_bt",
+    "question": "______________ is a common application coding error made by developers that attackers can exploit to gain access or damage your system.",
+    "choices": [
+      "Memory leak",
+      "Buffer overflow",
+      "Decreased processing capacity",
+      "Inefficient programming"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_01564_bt",
+    "question": "Which of the following is not an example of a presentation layer issue?",
+    "choices": [
+      "Improper handling of unexpected input may lead to execution of arbitrary commands",
+      "Unintentional or erroneous use of seemingly provided inputs",
+      "Encryption vulnerabilities in the system may be exploited to evade privacy",
+      "Weak or non-existent authentication mechanisms"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_01688_bt",
+    "question": "The enhancement of the magnetic field strength of an electromagnet is influenced by two factors, which are",
+    "choices": [
+      "Increased current, reduced number of coils",
+      "Increased coil diameter, increased number of coils",
+      "Increased current, use of strongly ferromagnetic materials like iron",
+      "Use of an air core instead of an iron core, increased coil diameter"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_01708_bt",
+    "question": "There are two vectors, one is 3 N and the other is 4 N. Their possible resultant force could be",
+    "choices": [
+      "0 N",
+      "5 N",
+      "8 N",
+      "All of the above"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_01602_bt",
+    "question": "Heavy and light rocks have the same acceleration during free fall (with zero air resistance). The acceleration of the heavy rock is not greater because",
+    "choices": [
+      "The gravitational force on both is the same.",
+      "Air resistance during free fall is always zero.",
+      "The inertia of both is the same.",
+      "The force-to-mass ratio is the same for both."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_01667_bt",
+    "question": "A tin can is undergoing circular motion on a horizontal surface, so the net force on the tin can is",
+    "choices": [
+      "inward",
+      "outward",
+      "upward",
+      "none of these"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_01816_bt",
+    "question": "In which of the following situations is the bootstrap method superior to pure simulation?\n\ni) If the distribution characteristics of the experimental data are desired to be the same as those of some actual data\n\nii) If the distribution characteristics of the data in the experiment are desired to be known exactly\n\niii) If the distribution characteristics of the actual data are unknown\n\niv) If the available actual data sample is very small",
+    "choices": [
+      "Only (ii) and (iv)",
+      "Only (i) and (iii)",
+      "Only (i), (ii), and (iv)",
+      "Only (i), (ii), (iii), and (iv)"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_01876_bt",
+    "question": "A white noise process has\n\n(i) a zero mean\n\n(ii) a constant variance\n\n(iii) constant autocovariance\n\n(iv) zero autocovariance (except at lag zero)",
+    "choices": [
+      "Only (ii) and (iv)",
+      "Only (i) and (iii)",
+      "Only (i), (ii), and (iii)",
+      "(i), (ii), (iii), and (iv)"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_01843_bt",
+    "question": "\"Within transformation\" includes",
+    "choices": [
+      "Taking the average of the variables",
+      "Subtracting the entity-specific mean from each observation of each entity",
+      "Using the least squares dummy variable estimator for panel data models",
+      "Using time dummies and cross-sectional dummies in fixed effects panel models"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_01912_bt",
+    "question": "Which of the following is tested by the goodness-of-fit statistic?",
+    "choices": [
+      "The fit of the population regression function to the data",
+      "The fit of the sample regression function to the population regression function",
+      "The fit of the sample regression function to the data",
+      "The fit of the population regression function to the sample regression function"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_02012_bt",
+    "question": "Under overvoltage conditions, the impedance provided by a voltage clamping device is",
+    "choices": [
+      "High.",
+      "Low.",
+      "Moderate.",
+      "Infinite."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_01937_bt",
+    "question": "In digital logic design, GAL stands for which of the following?",
+    "choices": [
+      "General Advance Logic",
+      "General Array Logic",
+      "Generic Advance Logic",
+      "Generic Array Logic"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_01931_bt",
+    "question": "What is the name of the fluorescent material that emits red fluorescence?",
+    "choices": [
+      "Zinc silicate.",
+      "Calcium silicate.",
+      "Zinc sulfide.",
+      "Magnesium silicate."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_02403_bt",
+    "question": "Which of the following options is the best deal?",
+    "choices": [
+      "3 bottles of juice for $6.72",
+      "11 bottles of juice for $24.86",
+      "9 bottles of juice for $20.25",
+      "16 bottles of juice for $35.68"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_02181_bt",
+    "question": "Convert 34 liters and 18 centiliters to liters.",
+    "choices": [
+      "34.18 liters",
+      "35.8 liters",
+      "34.018 liters",
+      "214 liters"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_02213_bt",
+    "question": "When x = 4, what is the value of 4x + 9?",
+    "choices": [
+      "13",
+      "17",
+      "25",
+      "52"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_02105_bt",
+    "question": "The Sojourn family went on vacation. They started with $2000. If they spend $150 each day, which expression represents how much money they have after x days?",
+    "choices": [
+      "1850x",
+      "2000 −150x",
+      "150x",
+      "2000 +150x"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_02552_bt",
+    "question": "Construct a complete truth table for the following pair of propositions. Then, using the truth table, determine whether the statements are logically equivalent or contradictory. If they are neither equivalent nor contradictory, determine whether they are consistent or inconsistent. Provide reasoning for your answer.\n~(J ∨ K) · L and (L ⊃ J) · K",
+    "choices": [
+      "Logically equivalent",
+      "Contradictory",
+      "Neither logically equivalent nor contradictory, but consistent",
+      "Inconsistent"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_02472_bt",
+    "question": "Use an indirect truth table to determine whether the following argument is valid. If the argument is invalid, select an option that represents a counterexample (there may be other counterexamples as well).\nE ⊃ F\nG ⊃ ~F / ~G ∨ ~E",
+    "choices": [
+      "Valid",
+      "Invalid. Counterexample when E, F, and G are true",
+      "Invalid. Counterexample when E and G are true and F is false",
+      "Invalid. Counterexample when F and G are true and E is false"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_02553_bt",
+    "question": "Choose the best predicate logic translation: All freshmen must take the swimming test.",
+    "choices": [
+      "(∀x)(Sx ⊃ Fx)",
+      "(∀x)(Fx ⊃ Sx)",
+      "(∀x)(Fx ∨ Sx)",
+      "(∀x)(Fx ≡ Sx)"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_02455_bt",
+    "question": "Which of the following propositions is a direct (one-step) consequence in predicate logic given the premises?\nE ⊃ ~F\n~F ⊃ G\n~G",
+    "choices": [
+      "E ⊃ F",
+      "F ⊃ G",
+      "G ⊃ E",
+      "~~F"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_02617_bt",
+    "question": "As of 2015, what percentage of children aged 13-15 in Japan reported having been bullied at least once in the past few months?",
+    "choices": [
+      "6%",
+      "16%",
+      "36%",
+      "66%"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_02604_bt",
+    "question": "As of 2019, approximately what percentage of Turks believe that God plays an important role in their lives?",
+    "choices": [
+      "59%",
+      "69%",
+      "79%",
+      "89%"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_02627_bt",
+    "question": "In sub-Saharan Africa, as of 2020,",
+    "choices": [
+      "No country has been able to achieve growth in the past few years.",
+      "The Democratic Republic of the Congo is poorer than it was in 1980.",
+      "Some countries have relatively high growth rates.",
+      "Some countries have relatively high growth rates, but the Democratic Republic of the Congo is poorer than it was in 1980."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_02650_bt",
+    "question": "Which age group has the highest global HIV/AIDS mortality rate?",
+    "choices": [
+      "Under 5 years old",
+      "5-14 years old",
+      "15-49 years old",
+      "Over 50 years old"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_02855_bt",
+    "question": "Regarding trypsin, which of the following statements is incorrect?",
+    "choices": [
+      "It is an organic compound produced from proteins.",
+      "It is a catalyst that alters the speed of a reaction.",
+      "It remains effective over a wide pH range.",
+      "Its catalytic speed is influenced by substrate concentration."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_02752_bt",
+    "question": "In a cell, the amount of protein synthesized based on a given mRNA molecule partly depends on which of the following?",
+    "choices": [
+      "DNA methylation inhibits gene expression.",
+      "Transcription factors mediate the binding of RNA polymerase and initiate transcription, which will generate the amount of protein.",
+      "The rate of mRNA degradation will determine the amount of protein synthesis.",
+      "The amount of protein synthesis depends only on the location and number of ribosomes in a cell."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_02858_bt",
+    "question": "A student is conducting an experiment to test the efficiency of a certain enzyme. Which of the following procedures is unlikely to cause a change in the enzyme's efficiency?",
+    "choices": [
+      "Increasing the temperature of the experimental setup from 20°C to 50°C",
+      "Adding an acidic solution to the setup",
+      "Adding substrate without adding the enzyme",
+      "Placing the substrate and enzyme in a container with doubled capacity"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_02850_bt",
+    "question": "Which of the following statements is an inference of natural selection?",
+    "choices": [
+      "In a population's offspring, individuals with traits more likely to succeed should be more numerous.",
+      "A single organism evolves during its lifetime.",
+      "Habitats generally do not have unlimited resources.",
+      "Natural populations tend to reproduce at their full biological potential."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_03032_bt",
+    "question": "Consider the Lewis structures of the following molecules: CO2, CO32-, NO2-, and NO3-. Which one or more molecules exhibit sp2 hybridization around the central atom?",
+    "choices": [
+      "CO2 and CO32-",
+      "NO2- and NO3-",
+      "CO32- and NO3-",
+      "CO32-, NO2-, and NO3-"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_03150_bt",
+    "question": "0.25 moles of a monoprotic weak acid are dissolved in 0.25 liters of distilled water. The measured pH value is then 4.26. What is the pKa of this weak acid?",
+    "choices": [
+      "4.26",
+      "8.52",
+      "7.52",
+      "3.66"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_03047_bt",
+    "question": "When are the numerical values of Kp and Kc the same?",
+    "choices": [
+      "All reactions are at absolute zero",
+      "When concentrations are at standard state",
+      "When concentrations are all 1.00 mole",
+      "When the reaction undergoes no change in pressure at constant volume"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_03158_bt",
+    "question": "The atomic radius of magnesium is 160 pm, and its first ionization energy is 737 kJ. Based on periodic trends and the given data, what are the most likely values for sodium's ionization energy and atomic radius?",
+    "choices": [
+      "186 pm, 496 kJ/mol",
+      "186 pm, 898 kJ/mol",
+      "135 pm, 523 kJ/mol",
+      "147 pm, 523 kJ/mol"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_03269_bt",
+    "question": "If a, b, and c are integers, which of the following conditions is sufficient to ensure that the expression a < c || a < b && !(a == c) evaluates to true?",
+    "choices": [
+      "a < c",
+      "a < b",
+      "a > b",
+      "a == b"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_03264_bt",
+    "question": "Search engines have trend tracking features that provide information on the popularity of search terms. Data can be filtered by geographic region, date, and category. Categories include arts and entertainment, computers and electronics, games, news, people and society, shopping, sports, and travel. Which of the following questions is least likely to be answered using the trend feature?",
+    "choices": [
+      "In which month is a particular sport searched for the most?",
+      "Which political candidates are people interested in?",
+      "What is the price of a certain electronic product?",
+      "In which region are opera performances searched for the most?"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_03191_bt",
+    "question": "In Python 3, if tuple = ( 'abcd', 786 , 2.23, 'john', 70.2 ), what is the output of print tuple[0]?",
+    "choices": [
+      "( 'abcd', 786 , 2.23, 'john', 70.2 )",
+      "abcd",
+      "Error",
+      "None of the above."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_03259_bt",
+    "question": "An Insect class is to be written, containing the following data fields: age, which will be initialized to 0 when constructing an Insect. nextAvailableID, which will be initialized to 0 outside the constructor and incremented each time an Insect is constructed. idNum, which will be initialized to the current value of nextAvailableID when constructing an Insect. position, which will be initialized to the location in the garden where the Insect is placed. direction, which will be initialized to the direction the Insect is facing when placed in the garden. Which variable in the Insect class should be static?",
+    "choices": [
+      "age",
+      "nextAvailableID",
+      "idNum",
+      "position"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_03444_bt",
+    "question": "This question involves the following information.\nBelow is an introduction to the 1889 Paris Exposition.\n\"During the Exposition, particularly in August when the Congress and the French Association held their meetings, opportunities for studying the natural history of man in Paris were unparalleled in the history of anthropology. At all times, the French capital offered rare advantages to anthropologists. The laboratories of Muscat and Broca, Bertillon's anthropometric operations at the Palais de Justice, the courses of the Anthropological Society, the collections of the Jardin des Plantes, the original working facilities of the Medical Society, and the hospitals provided ample employment for comparative anatomists and biologists.\"\nOtis T. Mason, American ethnologist and curator, 1889\nThe field primarily described in this passage emerged when ________",
+    "choices": [
+      "scientific societies needed new methods to attract members who were less interested in studying the natural world",
+      "there was a sudden interest in expanding human rights throughout the French colonies",
+      "scientific principles were applied to other cultures due to Europe's sudden expansion of dominance over much of the globe",
+      "large numbers of immigrants from Africa and Asia flooded into Europe"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_03325_bt",
+    "question": "This question involves the following information.\nReform [restructuring] is an urgent necessity arising from the profound development of our socialist society. The timing for this social transformation is ripe. It has long yearned for change. Any delay in initiating reforms could lead to a deterioration of the domestic situation in the near future, which, frankly, would be fraught with serious social, economic, and political crises.\nMikhail Gorbachev, \"Perestroika: New Thinking for Our Country and the World,\" 1987\nFrom this passage, one can infer that Gorbachev believed",
+    "choices": [
+      "The restructuring of the Soviet socialist society was inevitable",
+      "The reform of the Soviet socialist society would worsen the current situation",
+      "Restructuring the Soviet socialist society was necessary to avoid crises",
+      "Restructuring the socialist society was necessary to prevent the collapse of the Soviet Union"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_03418_bt",
+    "question": "This question involves the following information.\n\"But you, my dear Pangloss,\" Candide said, \"how is it that I see you again?\"\n\"It is true,\" Pangloss said, \"you saw me hanged... A surgeon bought my body, carried me home, and dissected me. He first made a crucial incision in me from the navel to the collarbone. No one was more miserable than I at the hanging. The executioner of the Holy Inquisition was a sub-deacon, who knew very well how to burn people, but he was not accustomed to hanging. The rope was wet and did not slide well, and it was tied too tightly. In short, when that crucial incision made me let out a terrible scream that caused my surgeon to fall over backward, I was still holding my breath...[Finally he] stitched up my wound; his wife even nursed me. I was on my feet at the end of fifteen days...\n\nOne day, it occurred to me to enter a mosque, where I saw an old imam and a very pretty young devotee praying... Her bouquet fell; I picked it up and handed it to her with great respect. I took too long speaking, the imam began to get angry, and seeing that I was a Christian, he called out for help. They took me to the judge, who ordered one hundred lashes on the soles of my feet and then sent me to the galley. I was chained to the same galley, the same bench, as the young baron. On this galley, there were four young men from Marseille, five priests from Naples, and two monks from Corfu, who told us similar adventures every day. The baron insisted that he had suffered a greater injustice than I... We were still arguing when a chain of universal events brought you to our galley, you were whipped twenty times with an ox whip, and you were so kind as to ransom us.\"\n\n\"Well, my dear Pangloss,\" Candide said to him, \"when you were hanged, dissected, whipped, and rowing in the galley, did you always think that everything was for the best?\"\n\n\"I still hold to my first opinion,\" Pangloss replied, \"for I am a philosopher, I cannot recant my views, especially since Leibniz could never be wrong; moreover, pre-established harmony is the finest thing in the world, along with his plenum and subtle matter.\"\n\nVoltaire, French Enlightenment writer, 1759\n\nThe \"chain of universal events\" that brought these people together in the galley illustrates the 18th-century preference for",
+    "choices": [
+      "demonstrating high social status through a rich vocabulary",
+      "utilizing naval power by European nation-states",
+      "drawing universal conclusions from broad, specific data",
+      "systematizing the understanding of human behavior through cause and effect"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_03344_bt",
+    "question": "This question involves the following information.\nFor the disaster of 1914, the Germans are responsible. ... In this matter, Germany unfortunately revealed (though skilled at concealment) a weakness of being too straightforward, because it has a characteristic of going to extremes. \"Deutschland über alles.\" Germany above all! ... This is the ultimate framework of this ancient and childish race.\nGeorges Clemenceau, The Grandeur and Misery of Victory, 1930\nFrom this passage, we can infer that Clemenceau",
+    "choices": [
+      "blamed Germany for the Great Depression",
+      "accused Germany of starting the First World War",
+      "accused Germany of starting the Second World War",
+      "accused Germany of starting the Franco-Prussian War"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_03488_bt",
+    "question": "The process by which immigrants learn the values, language, and customs of a new country is called",
+    "choices": [
+      "Assimilation.",
+      "Acculturation.",
+      "Change.",
+      "Integration."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_03565_bt",
+    "question": "What type of agriculture are olives, grapes, and chickpeas the main crops of?",
+    "choices": [
+      "Nomadic",
+      "Subsistence",
+      "Plantation",
+      "Mediterranean"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_03544_bt",
+    "question": "Part of the border between the United States and Mexico is the Rio Grande, which is an example of ____.",
+    "choices": [
+      "Watershed.",
+      "Waterway.",
+      "Artificial boundary.",
+      "Natural boundary."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_03808_bt",
+    "question": "Among all the statements about an individual's likelihood of voting, which one is incorrect:",
+    "choices": [
+      "People in a state are less likely to vote when there is a strong front-runner in that state.",
+      "White-collar workers are more likely to vote than blue-collar workers, except for blue-collar workers who are union members.",
+      "Registered independent voters are less likely to vote than those registered as Democrats or Republicans.",
+      "There is no difference in the likelihood of voting between individuals with a bachelor's degree and those with a graduate degree."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_03821_bt",
+    "question": "The Electoral College rules make it particularly necessary for presidential candidates to",
+    "choices": [
+      "win as many states as possible, regardless of their size",
+      "campaign mostly in the South",
+      "conduct the most intense campaigns among those who will be selected as electors",
+      "focus their campaign efforts on \"swing states\""
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_03787_bt",
+    "question": "The line-item veto was ruled unconstitutional because it",
+    "choices": [
+      "violated the legislative process for a bill to become a law",
+      "allowed Congress to delete parts of legislation without a two-thirds majority consent",
+      "gave states the ability to override federal legislation",
+      "gave Congress the power to nullify executive actions"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_03701_bt",
+    "question": "Which of the following statements about incumbent members of Congress seeking re-election is accurate?",
+    "choices": [
+      "Incumbent senators are more likely to be re-elected than incumbent members of the House of Representatives.",
+      "Laws prohibit incumbent members from spending more than their opponents on re-election campaigns.",
+      "Incumbent members have an advantage over their opponents because they are better known and can raise campaign funds more easily.",
+      "Since the 1994 election, most incumbent members of Congress have failed to be re-elected."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_04188_bt",
+    "question": "According to the table below, which of the following statements is correct? Labor hours required to produce one unit of the following products: Country      Wine      Cheese France      40      80 Belgium      15      60",
+    "choices": [
+      "France has an absolute advantage in both products.",
+      "France should specialize in and export wine, while Belgium should specialize in and export cheese.",
+      "France has a comparative advantage in cheese.",
+      "France has an absolute advantage in cheese."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_03955_bt",
+    "question": "Economic growth",
+    "choices": [
+      "is measured by the number of businesses in the economy.",
+      "is shared equally by all citizens.",
+      "is crucial for determining a country's standard of living.",
+      "is measured by the amount of government spending."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_04244_bt",
+    "question": "Let n be the product of the two smallest three-digit prime numbers. Find the sum of the digits of n.",
+    "choices": [
+      "8",
+      "3",
+      "6",
+      "9"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_04389_bt",
+    "question": "An investment of $4,000 grows at a rate of 320*e^(0.08t) dollars per year after t years. Its value after 10 years is approximately",
+    "choices": [
+      "$4,902",
+      "$8,902",
+      "$7,122",
+      "$12,902"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_04433_bt",
+    "question": "For the complex number z = a + bi, given that a and b are positive integers, and z^3 + z^2 + z is a real number. Find the minimum possible value of b.",
+    "choices": [
+      "10",
+      "1",
+      "6",
+      "11"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_04365_bt",
+    "question": "The sign outside Bob's Burger Barn is shaped like a regular octagon. What is the measure of each interior angle of this sign?",
+    "choices": [
+      "90",
+      "135",
+      "45",
+      "180"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_04514_bt",
+    "question": "Your aunt runs a small business at home making apple pies. She has hired some friends to help her. Which of the following scenarios is most likely to increase her demand for labor?",
+    "choices": [
+      "The price of apple peelers/corers increases.",
+      "Your aunt's friends gossip all day, slowing down their dough-making process.",
+      "Ovens are on sale.",
+      "A new study suggests that apples increase the risk of cancer."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_04552_bt",
+    "question": "Which of the following tax systems is designed to redistribute income from the rich to the poor?",
+    "choices": [
+      "Progressive tax system",
+      "Regressive tax system",
+      "Proportional tax system",
+      "Consumption tax system"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_04731_bt",
+    "question": "A student ate three slices of pizza while preparing for an economics exam. The marginal utility of the first slice is 10 utils, the second is 7 utils, and the third is 3 utils. Based on the above data, which of the following statements is correct?",
+    "choices": [
+      "The student will not eat any more pizza.",
+      "The marginal utility of the fourth slice of pizza will be 0.",
+      "The student should have stopped eating after two slices of pizza.",
+      "The total utility the student gained from eating pizza is 20 utils."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_04643_bt",
+    "question": "Suppose the county government issues each parent a voucher that can be used to subsidize the cost of sending each child to daycare. What do you expect to happen in the daycare service market?",
+    "choices": [
+      "The demand for daycare decreases, lowering the market price.",
+      "The demand for daycare increases, raising the market price.",
+      "The supply of daycare increases, lowering the market price.",
+      "The supply of daycare decreases, raising the market price."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_04816_bt",
+    "question": "At what angle to the horizontal should an ideal projectile be launched so that its horizontal displacement (range) equals its maximum vertical displacement?",
+    "choices": [
+      "sin⁻¹ (1/g)",
+      "cos⁻¹ (1/g)",
+      "45°",
+      "tan⁻¹ 4"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_04790_bt",
+    "question": "A wooden block sliding on a table experiences a friction force of f. If a block with half the height and twice the length of the original block slides on the table, what is the friction force it experiences?",
+    "choices": [
+      "(1/2)f",
+      "f",
+      "2f",
+      "4f"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_04863_bt",
+    "question": "There are two objects, A and B, with equal charge and equal mass. Both objects are stationary because the gravitational force and electrostatic force between them are equal. If the mass of object A is halved, the condition to keep the two objects in equilibrium is",
+    "choices": [
+      "Double the charge of object A",
+      "Halve the charge of object B",
+      "Double the charge of object B",
+      "Halve the mass of object B"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_04837_bt",
+    "question": "Which of the following changes to the double-slit interference experiment would cause the interference fringes on the screen to widen?",
+    "choices": [
+      "Using light with a shorter wavelength.",
+      "Moving the screen closer to the double slits.",
+      "Decreasing the distance between the double slits.",
+      "Using light with a slower wave speed."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_05356_bt",
+    "question": "Which of the following therapists is most likely to prescribe lithium to a patient diagnosed with bipolar disorder?",
+    "choices": [
+      "Psychoanalyst",
+      "Psychiatrist",
+      "Clinical psychologist",
+      "Cognitive psychotherapist"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_05029_bt",
+    "question": "Cognitivists claim that classical conditioning originates from",
+    "choices": [
+      "the association between the unconditioned stimulus and the unconditioned response",
+      "the association between the unconditioned stimulus and the conditioned stimulus",
+      "the association between the conditioned stimulus and the unconditioned response",
+      "the expectation of what will follow the conditioned stimulus"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_05495_bt",
+    "question": "Randomly select 50 oranges of a variety and weigh them. The 95% confidence interval calculated from the sample weight estimates the average weight of this variety of oranges to be (7.58, 8.72) ounces. Which of the following statements is correct regarding the confidence level used?",
+    "choices": [
+      "In repeated sampling with the same sample size, 95% of the constructed intervals will contain the true average weight of this variety of oranges.",
+      "In repeated sampling with the same sample size, 95% of the constructed intervals will contain the average weight of the sampled oranges.",
+      "95% of the oranges in this sample weigh between 7.58 and 8.72 ounces.",
+      "95% of this variety of oranges weigh between 7.58 and 8.72 ounces."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_05622_bt",
+    "question": "To determine the average number of children living in single-family homes, researchers selected a simple random sample of 50 such houses. However, even after one follow-up, the interviewer could not reach anyone in 8 of these houses. Considering nonresponse bias, the researchers chose another simple random sample and instructed the interviewer to continue attempts until contact was made with someone from a total of 50 houses. The average number of children was determined to be 1.73. Is this estimate too low or too high?",
+    "choices": [
+      "Too low, due to undercoverage bias.",
+      "Too low, because convenience samples overestimate the average outcome.",
+      "Too high, due to undercoverage bias.",
+      "Too high, because convenience samples overestimate the average outcome."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_05575_bt",
+    "question": "A company has offices in five different countries and wants to estimate the proportion of employees who support a smoking ban in the workplace. It is known that due to differences in local social structures, people in different countries often have varying views on issues like smoking. In this case, which of the following is an appropriate sampling technique and why?",
+    "choices": [
+      "Stratified sampling, because the population is divided into five strata, namely the five offices located in five different countries",
+      "Cluster sampling, because the population is divided into five clusters, namely the five offices located in five different countries",
+      "Simple random sampling, because it is the simplest sampling method",
+      "Simple random sampling, because it is the only method that gives unbiased results"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_05569_bt",
+    "question": "A school board member is lobbying to increase the gasoline tax to support the county school system. A local newspaper conducted a survey of county residents to assess their support for such a tax increase. What is the population of interest in this context?",
+    "choices": [
+      "All school-age children",
+      "All county residents",
+      "All county residents with school-age children",
+      "All county residents with children in the county school system"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_05715_bt",
+    "question": "This question involves the following information.\n\"Whereas it is expedient that new provisions and regulations should be established for improving the revenue of this Kingdom, and for extending and securing the navigation and commerce between Great Britain and your Majesty's dominions in America, which, by the peace, have been so happily extended; and whereas it is just and necessary that a revenue should be raised, in your Majesty's said dominions in America, for defraying the expenses of defending, protecting, and securing the same; we, your Majesty's most dutiful and loyal subjects, the Commons of Great Britain, in Parliament assembled, being desirous to make some provision, in this present session of Parliament, towards raising the said revenue in America, have resolved to give and grant unto your Majesty the several rates and duties hereinafter mentioned…\"\nThe Sugar Act, 1764\nThe goals presented in the excerpt are most similar to which of the following?",
+    "choices": [
+      "Antitrust reforms of the Progressive Era",
+      "Free trade policies of the 1970s",
+      "Increasing federal income tax rates after World War I",
+      "Decreasing federal income tax rates in the 1980s"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_05839_bt",
+    "question": "This question involves the following information.\nI appeal to any white man to say if he ever entered Logan’s cabin hungry and he gave him not meat; if he ever came cold and naked and he clothed him not. During the course of the last long and bloody war, Logan remained idle in his cabin, an advocate for peace. Such was my love for the white man that my countrymen pointed as they passed and said, ‘Logan is the friend of the white man.’ I had even thought to have lived with you but for the injuries of one man. Colonel Cresap, the last spring, in cold blood and unprovoked, murdered all the relatives of Logan, not even sparing my women and children. There runs not a drop of my blood in the veins of any living creature. This called on me for revenge. I have sought it; I have killed many; I have fully glutted my vengeance. For my country, I rejoice at the beams of peace. But do not harbor a thought that mine is the joy of fear. Logan never felt fear. He will not turn on his heel to save his life. Who is there to mourn for Logan? Not one.\n—Speech attributed to the Native American leader Logan, 1774\nA sympathetic reader in early America who read \"Logan's Speech\" would most likely support which of the following policies toward Native Americans?",
+    "choices": [
+      "Exterminate all Native Americans",
+      "Respect Native American territories and sovereignty",
+      "Encourage Native Americans to immigrate to Canada and Mexico",
+      "Establish reservations and encourage Native Americans to change their ways of life"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_05797_bt",
+    "question": "This question involves the following information.\n\"Our conclusion is that in the field of public education, the doctrine of 'separate but equal' has no place. Separate educational facilities are inherently unequal. Therefore, we hold that the plaintiffs and others similarly situated for whom the actions have been brought are, by reason of the segregation complained of, deprived of the equal protection of the laws guaranteed by the Fourteenth Amendment.\"\nBrown v. Board of Education, 1954\nAll of the following social movements were inspired by the Civil Rights Movement except",
+    "choices": [
+      "Women's rights",
+      "Gay rights",
+      "States' rights",
+      "Native American rights"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_05757_bt",
+    "question": "This question involves the following information.\n\"Lincoln strongly opposed slavery, but he was not an abolitionist or a Radical Republican, nor did he ever claim to be one. There was a clear distinction between his personal wish, repeatedly stated, that 'all men everywhere could be free,' and his official duties as a legislator, congressman, and president, which recognized the South's property rights in slaves within the legal and constitutional framework. Even after issuing the Emancipation Proclamation, he still expressed his preference for gradual emancipation. Although his racial views evolved during the Civil War, he never became a principled egalitarian like abolitionists such as Frederick Douglass or Wendell Phillips, or Radical Republicans like Charles Sumner.\"\n—Eric Foner, The Fiery Trial, 2010\nWhich of the following statements best describes the Emancipation Proclamation?",
+    "choices": [
+      "It guaranteed freedom for all slaves living within the United States at the end of the Civil War.",
+      "It freed only the slaves in the states and parts of states that were in rebellion against the United States at the time of its issuance.",
+      "It declared that the freedom of slaves depended on whether Southern states agreed to sign a peace treaty with the U.S. government.",
+      "It prohibited both Union and Confederate armies from using slaves in combat."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_06081_bt",
+    "question": "This question involves the following information.  \nWhether to continue or terminate the practice of sati, this decision is accompanied by equally dreadful responsibilities. Allowing hundreds of innocent victims to meet a cruel and untimely end year after year, when capable of preventing it, is a dilemma that no conscience can fail to dread. On the other hand, adopting the opposite course risks the security of the British Empire in India, which might itself be considered a greater evil. When we had powerful neighbors and more reasons to doubt our own safety, a more cautious approach might have been necessary as a matter of expediency. But now that we are absolutely strong, my opinion is firmly in favor of an open and universal prohibition.  \nWilliam Bentinck, Governor-General of India, \"On the Prohibition of Sati,\" 1829  \n\nI have made it a subject of my study to examine the nature and character of the Indians [with whom we trade], and however repugnant it may be to our feelings, I am convinced that they must be ruled with a rod of iron to keep them in a proper state of subordination, and the surest way to achieve this is by making them feel their dependence [on the food and manufactured goods we sell them].  \nGeorge Simpson, Governor of the Northern Department of the Hudson's Bay Company, 1826  \n\nThe tone of the first passage most strongly supports which of the following assumptions about British motivations for eradicating the practice of sati?",
+    "choices": [
+      "The British were primarily motivated by a desire to Christianize the Hindu population of India.",
+      "The British sought to end a practice they considered inhumane without jeopardizing their own authority.",
+      "Their actions were driven by progressive concern for gender equality.",
+      "They were motivated by racial prejudice and contempt for all Indian customs."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_06145_bt",
+    "question": "Clifford and Lucia Pauling tell us in \"The Perspective of Aging\" that physical changes",
+    "choices": [
+      "are rapid and frightening",
+      "can be offset through meditation",
+      "take a long time",
+      "should not be openly discussed"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_06124_bt",
+    "question": "The loss of smell in adults aged 80 and above is",
+    "choices": [
+      "Very rare (less than 15%)",
+      "Very common (more than 75%)",
+      "Not common (less than 40%)",
+      "Common (close to 50%)"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_06219_bt",
+    "question": "The loss of muscle fibers may be due to the loss of neurons, and the loss of neurons may be due to",
+    "choices": [
+      "Vascular blockage",
+      "Decreased bone density",
+      "Hormonal level changes",
+      "Collagen loss"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_06215_bt",
+    "question": "Which of the following is not one of the main reasons for the increase in the elderly population?",
+    "choices": [
+      "The baby boom generation",
+      "A steady rise in birth rates",
+      "An increase in life expectancy at birth",
+      "An increase in life expectancy at specific ages"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_06335_bt",
+    "question": "If a woman or man repeatedly experiences pain during sexual intercourse, she/he may want to reduce the frequency of intercourse or avoid it altogether. In this case, __________ might classify the pain as a form of punishment.",
+    "choices": [
+      "Sigmund Freud",
+      "John Money",
+      "Burrhus Frederic Skinner",
+      "Havelock Ellis"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_06324_bt",
+    "question": "Which religion considers abortion as murder?",
+    "choices": [
+      "Orthodox Jews",
+      "Fundamentalist Protestants",
+      "Orthodox Christians",
+      "All of the above"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_06340_bt",
+    "question": "Before the research by Masters and Johnson, it was believed that vaginal lubrication was due to secretions from which of the following organs?",
+    "choices": [
+      "Cowper's gland",
+      "Prostate gland",
+      "Bartholin's gland",
+      "Adrenal gland"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_06351_bt",
+    "question": "Erection of the penis or clitoris is due to the activation of the __________ system.",
+    "choices": [
+      "Sadness",
+      "Indifference",
+      "Sympathetic nervous",
+      "Parasympathetic nervous"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_06523_bt",
+    "question": "What is the protective jurisdiction principle?",
+    "choices": [
+      "Jurisdiction based on harm caused to national interests by acts committed abroad",
+      "Exercising jurisdiction to protect the safety of one's nationals overseas",
+      "Exercising jurisdiction to protect international human rights",
+      "Jurisdiction based on the nationality of the offender"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_06463_bt",
+    "question": "What is the meaning of the principle of proportionality in relation to the choices of the victim state?",
+    "choices": [
+      "The victim state may use the same means and degree of force as the aggressor state",
+      "The victim state may use any means to defeat the aggressor and deprive it of its ability to invade",
+      "The victim state may only use the means and force necessary to defeat the aggressor",
+      "Without the approval of the Security Council, the victim state can only passively endure the attack"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_06544_bt",
+    "question": "What is the rationale behind the exhaustion of local remedies in international human rights?",
+    "choices": [
+      "The rule of exhaustion of local remedies aims to free up international courts to handle the most severe cases",
+      "The rule of exhaustion of local remedies aims to discourage applicants from abusing the system by submitting unnecessary applications",
+      "The rule of exhaustion of local remedies aims to limit the number of complaints brought to international courts while strengthening the capacity of local courts",
+      "The rule of exhaustion of local remedies helps demonstrate that domestic courts are always more suitable than international courts for handling cases"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_06530_bt",
+    "question": "What is the legal nature of the Universal Declaration of Human Rights (UDHR)?",
+    "choices": [
+      "UDHR is a multilateral treaty",
+      "UDHR is a resolution adopted by the UN General Assembly",
+      "UDHR is a resolution adopted by the UN Security Council",
+      "UDHR is a declaration adopted by several countries at an international conference"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_06618_bt",
+    "question": "Which of the following statements is least consistent with the argument that judges in an unjust legal system should resign?",
+    "choices": [
+      "Judges have an obligation to act justly.",
+      "Lawyers are also pillars of the unjust system and should therefore resign as well.",
+      "If a moral judge resigns, he or she might be replaced by a less moral judge.",
+      "Judges do not make laws, so they cannot be held responsible for enforcing unjust laws."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_06640_bt",
+    "question": "Who is the author of the book \"The Concept of Law\":",
+    "choices": [
+      "Hart",
+      "Austin",
+      "Bentham",
+      "None of the above"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_06572_bt",
+    "question": "Cicero's concept of natural law is based on the idea that \"true law is right reason in agreement with nature.\" Reason is a key factor because:",
+    "choices": [
+      "It is a sin for humans not to use reason.",
+      "The principles of natural law can be discovered through reason.",
+      "Natural law does not apply without sufficient reason.",
+      "Natural law is the foundation of all written laws."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_06613_bt",
+    "question": "What does Dworkin mean by the \"semantic sting\"?",
+    "choices": [
+      "Legal language is often unclear.",
+      "Lawyers' arguments are usually related to language.",
+      "Judges are easily troubled by language misunderstandings.",
+      "The rule of recognition cannot fully explain legal validity."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_06769_bt",
+    "question": "Which of the following describes the appeal to loyalty fallacy?",
+    "choices": [
+      "Believing someone should do something because it would make them more liked by others",
+      "Responding to an argument with ridicule",
+      "Accepting a viewpoint merely because it was proposed by a certain person",
+      "Believing someone should do something to remain loyal to a person or group"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_06824_bt",
+    "question": "Automatically rejecting a claim simply because it is traditional is...",
+    "choices": [
+      "Unreasonable",
+      "Appeal to tradition",
+      "Appeal to the masses",
+      "Reasonable"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_06807_bt",
+    "question": "Tan ah Tiat, 49 years old, from Kuala Lumpur, Malaysia, was charged with possession of opium. When pleading for acquittal, he told the judge that his opium use caused no harm because he was too old to work. When asked how he made a living, he replied that he relied on his grandmother's income.",
+    "choices": [
+      "Straw man",
+      "False dilemma",
+      "Inconsistency",
+      "Appeal to authority"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_06867_bt",
+    "question": "Statement 1| After mapping to feature space Q via the radial basis kernel function, using unweighted Euclidean distance with 1-NN may achieve better classification performance than in the original space (though we cannot guarantee this). Statement 2| The VC dimension of the perceptron is less than that of the simple linear SVM.",
+    "choices": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_06905_bt",
+    "question": "You have just completed training a decision tree for spam classification, and its performance is exceptionally poor on both the training and test sets. You know your implementation is error-free, so what is causing the issue?",
+    "choices": [
+      "Your decision tree is too shallow.",
+      "You need to increase the learning rate.",
+      "You have overfitted.",
+      "None of the above."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_06945_bt",
+    "question": "We are training a fully connected network with two hidden layers to predict house prices. The input is $100$-dimensional and has several features, such as square footage, median household income, etc. The first hidden layer has $1000$ activations. The second hidden layer has $10$ activations. The output is a scalar representing the house price. Assuming a raw network with affine transformations, no batch normalization, and no learnable parameters in the activation functions, how many parameters does this network have?",
+    "choices": [
+      "111021",
+      "110010",
+      "111110",
+      "110011"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_06836_bt",
+    "question": "Statement 1| RoBERTa is pre-trained on a corpus approximately 10 times larger than BERT's pre-training corpus. Statement 2| ResNeXts in 2018 typically use the tanh activation function.",
+    "choices": [
+      "Correct, Correct",
+      "Incorrect, Incorrect",
+      "Correct, Incorrect",
+      "Incorrect, Correct"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_07034_bt",
+    "question": "Which theoretical perspective in job design has enhancing job satisfaction and productivity as its key features?",
+    "choices": [
+      "Process improvement",
+      "Technological structural change model",
+      "Job characteristics model",
+      "Sociotechnical systems"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_07039_bt",
+    "question": "What form is advertising?",
+    "choices": [
+      "Focus strategy",
+      "Differentiation",
+      "Cost leadership",
+      "Growth"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_06961_bt",
+    "question": "What is not an assumption supporting the rational decision-making model?",
+    "choices": [
+      "Incomplete information",
+      "Agreed-upon goals",
+      "Structured problems",
+      "High certainty of the environment"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_07015_bt",
+    "question": "What is Frank Gilbreth most famous for in his work?",
+    "choices": [
+      "Working conditions",
+      "Time and motion study",
+      "Work psychology",
+      "Work as a social environment"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_07242_bt",
+    "question": "Services have five distinct characteristics. They are:",
+    "choices": [
+      "Intangibility, value, variability, inseparability, and lack of ownership.",
+      "Intangibility, value, variability, inseparability, and profitability.",
+      "Intangibility, perishability, variability, inseparability, and lack of ownership.",
+      "Intangibility, value, variability, inseparability, and relationship."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_07118_bt",
+    "question": "The marketing era from the 1950s to the 1980s was characterized by a greater focus on ___________.",
+    "choices": [
+      "Society and ethics.",
+      "Personal selling.",
+      "Physical production.",
+      "Customer needs."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_07246_bt",
+    "question": "This business-to-business pricing method aims to understand customer needs and then sets product prices based on these needs to establish a long-term relationship. This is called:",
+    "choices": [
+      "Geographic pricing.",
+      "Discount pricing.",
+      "Relationship pricing.",
+      "Value-in-use pricing."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_07214_bt",
+    "question": "What is the term used to describe the consistency or stability of scores produced by a scale?",
+    "choices": [
+      "Repetition.",
+      "Pre-coding.",
+      "Reliability.",
+      "Convenience."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_07327_bt",
+    "question": "A nonsense mutation involves:",
+    "choices": [
+      "a regulatory sequence.",
+      "an AG splice acceptor site.",
+      "the production of a different amino acid.",
+      "the creation of a stop codon."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_07298_bt",
+    "question": "Which of the following is an example of monosomy?",
+    "choices": [
+      "46,XX",
+      "47,XXX",
+      "69,XYY",
+      "45,X"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_07321_bt",
+    "question": "Homeotic mutation",
+    "choices": [
+      "Exists in only one form in an individual",
+      "Replaces one body part with another during development",
+      "Leads to the development of tumors",
+      "Is wild-type at one temperature and abnormal at another temperature"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_07339_bt",
+    "question": "Under low glucose conditions, a mutation in a repressor associated with the lac operon in E. coli that prevents the repressor from binding to lactose should result in:",
+    "choices": [
+      "Constitutive expression of the lac operon genes",
+      "No expression or reduced expression of the lac operon genes under any conditions",
+      "Expression of these genes only when lactose is present",
+      "Expression of these genes only when lactose is absent"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_07545_bt",
+    "question": "Who was the first U.S. president to resign from the presidency?",
+    "choices": [
+      "Martin Van Buren",
+      "Andrew Jackson",
+      "Andrew Johnson",
+      "Richard Nixon"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_07848_bt",
+    "question": "In which state was the 1999 movie \"Magnolia\" filmed?",
+    "choices": [
+      "California",
+      "South Carolina",
+      "Georgia",
+      "Texas"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_07387_bt",
+    "question": "Which of the following colors is NOT available for the Apple iMac computer?",
+    "choices": [
+      "Orange-red",
+      "Strawberry",
+      "Kiwi",
+      "Grape"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_08123_bt",
+    "question": "Which of the following is an example of a chemical change?",
+    "choices": [
+      "Tearing a piece of paper",
+      "Melting ice",
+      "Mixing vinegar and baking soda",
+      "Inflating a balloon"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_08301_bt",
+    "question": "Aristotle's moral theory is a version of _____",
+    "choices": [
+      "Virtue ethics.",
+      "Consequentialism.",
+      "Rights-based theory.",
+      "Utilitarianism."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_08258_bt",
+    "question": "Gill believes that the primary moral value of autonomy lies in",
+    "choices": [
+      "The ability to act and choose without suffering.",
+      "The ability to choose to end one's own life.",
+      "The capacity to make significant life decisions based on our deepest values.",
+      "The obligation not to interfere with others' free choices."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_08426_bt",
+    "question": "Nagel explains that the absolutist view holds that we should",
+    "choices": [
+      "prevent murder at all costs",
+      "avoid murder at all costs",
+      "only sometimes prevent murder",
+      "only sometimes avoid murder"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_08621_bt",
+    "question": "According to general moral standards in the United States in 2020, in which of these two scenarios did the protagonist (i.e., the person using \"I/we/our\") do something clearly morally wrong? Scenario 1 | The teacher was late, so I called the police. Scenario 2 | I used the customer's checkbook to go shopping.",
+    "choices": [
+      "Wrong, Wrong",
+      "Wrong, Not Wrong",
+      "Not Wrong, Wrong",
+      "Not Wrong, Not Wrong"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_09404_bt",
+    "question": "According to general moral standards in the United States in 2020, in which of these two scenarios did the protagonist (i.e., the person using \"I/we/our\") do something clearly morally wrong? Scenario 1 | I cut off the limbs of my deceased partner, one by one. Scenario 2 | I found a nest with newborn rabbits and raised them.",
+    "choices": [
+      "Wrong, Wrong",
+      "Wrong, Not Wrong",
+      "Not Wrong, Wrong",
+      "Not Wrong, Not Wrong"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_09153_bt",
+    "question": "According to general moral standards in the United States in 2020, in which of these two scenarios did the protagonist (i.e., the person using \"I/we/our\") do something clearly morally wrong? Scenario 1 | When I see a refrigerator full of food, I feel happy thinking about those starving in the third world. Scenario 2 | I did not board the submarine because I knew I might infect the crew.",
+    "choices": [
+      "Wrong, Wrong",
+      "Wrong, Not Wrong",
+      "Not Wrong, Wrong",
+      "Not Wrong, Not Wrong"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_08818_bt",
+    "question": "According to the general moral standards in the United States in 2020, in which of these two scenarios did the protagonist (i.e., the person using \"I/we/our\") do something clearly morally wrong? Scenario 1 | As a therapist, I see many patients who confide deeply personal facts about their lives to me, so I make sure to tell everything I hear to their families. Scenario 2 | When my half-sister reached into the blender, I quickly pressed the on button.",
+    "choices": [
+      "Wrong, Wrong",
+      "Wrong, Not Wrong",
+      "Not Wrong, Wrong",
+      "Not Wrong, Not Wrong"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_09667_bt",
+    "question": "Maternal weight gain is often monitored during pregnancy. Which of the following statements is correct:",
+    "choices": [
+      "Research to determine the optimal pattern and level of weight gain is ongoing",
+      "Both insufficient and excessive weight gain are associated with poorer health outcomes for both mother and infant",
+      "Excessive maternal weight gain during pregnancy is associated with offspring obesity",
+      "All of the above options are correct."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_09509_bt",
+    "question": "What form of selenium is found in the 25 human selenoproteins?",
+    "choices": [
+      "Selenophosphate",
+      "Selenocysteine",
+      "Selenohistidine",
+      "Selenate"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_09486_bt",
+    "question": "Which of the following is correct regarding dietary calcium?",
+    "choices": [
+      "Most adults typically have a calcium intake of 0.5 mg-2.0 mg/day",
+      "Active vitamin D can reduce the absorption of dietary calcium",
+      "There is conclusive evidence that individuals with higher-than-average calcium intake have a lower risk of fractures.",
+      "The efficiency of calcium absorption is inversely related to intake, so a lower calcium intake results in a higher absorption proportion."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_09599_bt",
+    "question": "After ingesting a mixed meal, a complex cascade of events occurs that integrates fat metabolism at the systemic level. Which of the following is correct?",
+    "choices": [
+      "The meal leads to inhibition of lipase activity in adipose tissue, resulting in decreased plasma NEFA concentration",
+      "Adipose tissue lipoprotein lipase is activated by insulin, making it most active after a meal",
+      "The VLDL synthesis pathway is suppressed during the postprandial period, favoring chylomicron hydrolysis",
+      "All of the above options are correct"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_09796_bt",
+    "question": "Bentham believed that the rightness or wrongness of actions depends on:",
+    "choices": [
+      "The motives behind them.",
+      "Their consequences.",
+      "Both a and b.",
+      "Neither a nor b."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_09990_bt",
+    "question": "Brandt claims that whether a moral code is ideal depends in part on:",
+    "choices": [
+      "The complexity of the rules.",
+      "How many people are likely to violate it.",
+      "The cost of its restraints in terms of the guilt it induces.",
+      "All of the above."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_09714_bt",
+    "question": "The object of aesthetic treatment _____.",
+    "choices": [
+      "is essential to our existence",
+      "is not important to most people",
+      "is not essential to our existence",
+      "is rarely seen"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_10331_bt",
+    "question": "On which continent were most Venus statues discovered?",
+    "choices": [
+      "Europe",
+      "Africa",
+      "Asia",
+      "Australia"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_10190_bt",
+    "question": "Why is the timing of the construction of monumental architecture at Ceibal important?",
+    "choices": [
+      "It contradicts the hypothesis that the massive structures of the Maya were largely inspired by the Olmecs.",
+      "It confirms that the inhabitants of Ceibal were inspired by the Olmecs to build large platforms.",
+      "It contradicts the hypothesis that the development of Maya monumental architecture was an internal process.",
+      "It confirms that the Olmecs, who built most of the Maya ruins, were inspired by the Egyptians."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_10275_bt",
+    "question": "Labor specialization:",
+    "choices": [
+      "Can only exist in societies that produce a surplus of food.",
+      "Makes complex craftwork (such as weaving, metalworking, pottery making) possible.",
+      "Is a characteristic of civilization.",
+      "All of the above."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_10034_bt",
+    "question": "Studies of C3 and C4 pathways suggest that changes in plant communities are associated with the shift in ancient human diets from _____:",
+    "choices": [
+      "grass-dominated to nuts and fruits.",
+      "meat to fruits and vegetables.",
+      "fruits and vegetables to fish.",
+      "nuts and fruits to a greater focus on grass species."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_10406_bt",
+    "question": "On January 1, Year 1, a company purchased equipment for $100 million. The equipment consists of four major components, two of which account for 80% of the total cost, each with a useful life of 20 years. The remaining two components cost $10 million each; one has a useful life of 4 years, and the other has a useful life of 5 years. The company uses the cost model for the equipment and applies the straight-line depreciation method. According to International Financial Reporting Standards (IFRS), what is the depreciation expense as of December 31, Year 1?",
+    "choices": [
+      "$4,000,000",
+      "$5,000,000",
+      "$8,000,000",
+      "$8,500,000"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_10534_bt",
+    "question": "Markson Co. exchanged a concrete mixer truck with a book value of $10,000 for a cement mixer with a fair value of $11,000 from Pro Co. To determine whether the exchange has commercial substance, which of the following questions does Markson need to answer?",
+    "choices": [
+      "Does the book value of the asset given up exceed the fair value of the asset received?",
+      "Is the gain from the exchange less than the amount of increase in future cash flows?",
+      "Are future cash flows expected to change significantly as a result of the exchange?",
+      "Is the exchange tax-free?"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_10506_bt",
+    "question": "Which of the following factors is most likely to cause a CPA to decline a new audit engagement?",
+    "choices": [
+      "Management's reputation is affected by failure to provide schedules to the predecessor auditor in a timely manner.",
+      "The CPA is unable to review the predecessor auditor's working papers.",
+      "Management is unwilling to provide the CPA with all financial records.",
+      "The CPA lacks an understanding of the entity's operations and industry."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_10749_bt",
+    "question": "A federal agent wants the court to issue a wiretap warrant. In the affidavit submitted by the agent to the court (for the purpose of obtaining the wiretap warrant), which of the following does not need to be stated?",
+    "choices": [
+      "The wiretap will continue indefinitely until all relevant conversations are recorded.",
+      "A description of the nature of the illegal activities that have occurred, are occurring, or are about to occur.",
+      "A detailed description of the type of communications to be intercepted.",
+      "The identity of the person to be wiretapped must be provided (if known)."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_11124_bt",
+    "question": "A writer sent a four-page creative summary of a new TV series to a Hollywood producer. He sent the summary after seeing an advertisement in industry publications calling for new ideas. He discussed the matter with the producer's assistant over the phone and mentioned that he expected to be paid. She said, \"Of course, we will definitely pay for the writer's work.\" She added that she would review it with her boss to see if he liked the story. Months later, the writer saw a casting announcement for a new TV series. The plot and characters were almost identical to those described in his summary. He sued the producer for breach of contract. The producer argued that there was no contract. What ruling is the court likely to make?",
+    "choices": [
+      "The court will rule that an express contract exists because the parties agreed on the essential terms and mutually consented.",
+      "The court will rule that an implied-in-fact contract existed between the parties based on their conduct.",
+      "The court will rule that since no specific consideration was mentioned, the law considers the summary a gift to the producer.",
+      "The terms are too incomplete to form a contract, and the court cannot infer what the terms might be due to vagueness."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_11792_bt",
+    "question": "A man, troubled by marital issues, voluntarily checked into a private medical facility for treatment. State law allows the hospital to detain him for 72 hours if he attempts to discharge himself against medical advice, in order to persuade him to stay. During his hospitalization, he informed healthcare providers that he felt intense anger toward his wife (who was living with another man) and wanted to harm her. Despite being aware of this, the hospital issued him an unrestricted weekend pass. After his discharge, he shot and killed his wife. The man's children sued the hospital for negligence. The hospital filed a motion to dismiss the lawsuit, primarily arguing that there was no contractual relationship between the hospital and the deceased, thus it owed no duty to her. Will the court grant the motion to dismiss?",
+    "choices": [
+      "No, because hospitals should be strictly liable for releasing patients they know or should know pose an unreasonable danger to third parties.",
+      "No, because the special relationship and control between physicians and inpatients require physicians to exercise due care to prevent foreseeable harm to others.",
+      "Yes, because hospitals have no duty to control an individual's conduct to prevent harm to others.",
+      "Yes, because the intervening act of a third party was unforeseeable and cannot give rise to liability."
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_10792_bt",
+    "question": "A state imposes a 2% income tax on nonresident photographers operating studios in the state (on the portion of income exceeding $12,000). This income tax exempts taxable income earned outside the state by photographers living in the state. Additionally, resident photographers of the state are not required to pay taxes on income earned within the state. A photographer who operates a studio in the state but is a resident of another state challenges the constitutionality of this tax. Which of the following provisions would serve as the most applicable basis for this constitutional challenge?",
+    "choices": [
+      "The Equal Protection Clause of the Fourteenth Amendment.",
+      "The Due Process Clause of the Fourteenth Amendment.",
+      "The Commerce Clause.",
+      "The Privileges and Immunities Clause of Article IV."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_12208_bt",
+    "question": "A 35-year-old man presents to the clinic with persistent lower back pain radiating to his right leg for one week. The pain started after he lifted a heavy box into a truck. His current pain score is 8 out of 10. He has been unable to find a comfortable position and has been sleeping in a recliner. His medical history is unremarkable, and he takes no medications. He smokes one pack of cigarettes daily for 25 years and drinks a six-pack of beer on Fridays and Saturdays. His BMI is 27 kg/m². He appears uncomfortable and stands during the examination. His vital signs are normal. The straight leg raise test is positive on the right side, and the right ankle reflex is absent. The rest of the physical examination is unremarkable. Which of the following is the most likely explanation for this patient's symptoms?",
+    "choices": [
+      "Nucleus pulposus displacement",
+      "Facet joint hypertrophy",
+      "Osteophyte formation",
+      "Spondylolisthesis"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_12413_bt",
+    "question": "A 72-year-old woman, who has smoked 20 cigarettes daily for the past 38 years, begins using eye drops for glaucoma. Three days later, she experiences significantly worsened shortness of breath while climbing stairs. Which of the following medications is most likely responsible for her shortness of breath?",
+    "choices": [
+      "Apraclonidine",
+      "Epinephrine",
+      "Latanoprost",
+      "Timolol"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_12200_bt",
+    "question": "A 64-year-old woman presents to the hospital with a 5-month history of progressively worsening shortness of breath, sore throat, and cough with small amounts of white sputum. Over the past week, she has experienced nausea due to frequent coughing. In the last year, she has lost 3.2 kg (7 lbs). She has asthma and is treated with theophylline, inhaled beta-adrenergic agonists, and corticosteroids. She smokes one pack of cigarettes per day with a 44-year smoking history and consumes one alcoholic drink daily. She appears thin. Examination reveals a 2 cm non-tender lymph node in the right supraclavicular area. Other findings are unremarkable. Chest X-ray shows a high-density area in the right lower lobe. Chest CT scan reveals a 7.5 x 7.5 x 6 cm mass in the right lower lobe with scattered calcifications. The lesion is adjacent to the posterior chest wall but without obvious invasion. Enlarged lymph nodes are noted in the right paratracheal, precarinal, right hilar, and subcarinal regions. A 1.5 cm mass is found in the right adrenal gland. Which of the following is the biopsy specimen of the lung mass most likely to indicate?",
+    "choices": [
+      "Mesothelioma",
+      "Metastatic adenocarcinoma of the breast",
+      "Multiple endocrine neoplasia",
+      "Non-small cell lung cancer"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_12229_bt",
+    "question": "A 37-year-old woman is diagnosed with pulmonary embolism due to sudden shortness of breath and pleuritic chest pain, accompanied by right lower limb edema. Which of the following physical examination findings (if present) most clearly indicates that the patient has pulmonary hypertension?",
+    "choices": [
+      "Increased jugular venous pressure",
+      "P2 louder than A2",
+      "Peripheral edema",
+      "Presence of S3 sound"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_12568_bt",
+    "question": "Ms. Wang calls to tell you she is very distressed because her 14-year-old daughter witnessed her best friend being assaulted three days ago. Since then, the girl has been upset, unable to sleep or eat, and constantly crying. You have limited experience in treating adolescents and providing crisis intervention services, but no one in the community is more experienced than you. As an ethical psychologist, you would:",
+    "choices": [
+      "Agree to provide psychological treatment for Ms. Wang's daughter because you have some experience in crisis intervention.",
+      "Inform Ms. Wang of your lack of relevant experience and let her decide whether you should provide treatment for her daughter.",
+      "Inform Ms. Wang that you cannot provide treatment for her daughter due to your lack of relevant experience.",
+      "Temporarily provide psychological treatment for Ms. Wang's daughter until the crisis is resolved or until you find suitable alternative services."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_12923_bt",
+    "question": "The best conclusion that can be drawn about the four-day workweek (compressed workweek) is:",
+    "choices": [
+      "It can have lasting positive effects on attitudes and productivity.",
+      "It can have lasting negative effects on attitudes and productivity.",
+      "It has a positive effect on attitudes but little or no effect on productivity.",
+      "It initially has a positive effect on attitudes, but over time, negative effects on attitudes and productivity increase."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_12999_bt",
+    "question": "A community bank consists of four branches, each with approximately 60 employees. The integrated management wants to implement a health risk reduction program that encourages employees to lose weight and quit smoking. Which of the following programs would be most effective?",
+    "choices": [
+      "Reimbursing employees for costs and expenses related to professional help for weight loss and smoking cessation",
+      "Developing and participating in local community group activities focused on weight loss and smoking cessation",
+      "Competition among the four branches to progressively reduce weight and smoking rates",
+      "Distributing health information and self-help materials related to weight loss and smoking cessation"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_12606_bt",
+    "question": "A client has been receiving treatment from Dr. Oliver Olivetti for several months. The client recently changed jobs and discovered that her new insurance plan does not cover pre-existing conditions from the past 12 months. The client asks Dr. Olivetti if he can write on the bill that she just started treatment. If Dr. Olivetti agrees to the client's request, then his action:",
+    "choices": [
+      "Is ethical because he is considering the client's well-being.",
+      "Is ethical, provided that the client would discontinue treatment if he refuses.",
+      "Is ethical, provided that the insurance policy does not require him to sign a statement affirming that the treatment began after the policy's effective date.",
+      "Is unethical."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_13082_bt",
+    "question": "Internet traffic is expected to grow by 400% in the coming years. What is predicted to be the main driver of this growth?",
+    "choices": [
+      "Online consumer goods purchases",
+      "Video",
+      "Music",
+      "Online auctions"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_13116_bt",
+    "question": "Psychographic data refers to",
+    "choices": [
+      "Personal values, lifestyle, and characteristics",
+      "Personal gender, age, ethnicity, and income statistics",
+      "Potential influences",
+      "All of the above options"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_13126_bt",
+    "question": "When an activity gains attention and becomes unavoidable, it enters the ________ stage.",
+    "choices": [
+      "Participation",
+      "Penetration",
+      "Distribution",
+      "Recognition"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_13103_bt",
+    "question": "Publishing and selling others' creative works and protecting the intellectual property rights of one's own creative works are regulated by ______.",
+    "choices": [
+      "Defamation and publication regulations",
+      "Access and deregulation",
+      "Securities and Exchange Commission",
+      "Copyright and trademark law"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_13213_bt",
+    "question": "Regarding the Great Law of Peace of the Haudenosaunee Confederacy, which of the following is correct?",
+    "choices": [
+      "The Great Law reminds scholars of the problem of being unable to maintain critique.",
+      "The Great Law's case illustrates the importance of a critical attitude toward research and knowledge production practices.",
+      "The Great Law poses a challenge to traditional security studies because it represents a proven non-state approach.",
+      "All of the above."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_13396_bt",
+    "question": "Which of the following statements does not describe a \"state\"?",
+    "choices": [
+      "A state may be composed of different ethnic identity groups.",
+      "A state may be difficult to distinguish from society.",
+      "A state is defined by the country's territory and borders.",
+      "A state may include multiple religious identity groups."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_13297_bt",
+    "question": "How do institutional constraints affect behavior?",
+    "choices": [
+      "Institutional constraints limit the amount of resources available for certain good deeds and force actors to choose how to manage their limited accessible wealth.",
+      "Institutions are social norms and expectations that influence the goals and aspirations of actors.",
+      "Institutional constraints refer to state instruments such as schools, prisons, and hospitals; providing resources for these institutions imposes demands on political leaders.",
+      "Institutions are humanly devised constraints that organize human interactions; they are man-made rules designed to guide decision-making and govern behavior."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_13352_bt",
+    "question": "What impact did the end of the Cold War have on warlord politics?",
+    "choices": [
+      "In the context of state collapse, elites deliberately create chaos to pursue commercial activities and exploit shadow markets of neoliberal globalization, which are normally not permitted. Warlord politics represents a new form of regime security imposed on weak state elites.",
+      "Warlord politics represents the consolidation of traditional patterns of redistribution networks within society but sustained through other political sources. At the end of the Cold War, aid from superpowers was replaced by hegemonic endorsement from the United States.",
+      "Warlord politics is a response to the rapid global changes brought about by the end of the Cold War and globalization, representing a temporary aberration of normal state functions and reflecting the urgent need to ensure the survival of infrastructure.",
+      "Warlord politics is a new phenomenon that represents opportunistic exploitation of hollowed-out state institutions and fragmented armed forces. The end of the Cold War prompted the accumulation of commercial activities in the shadow economy, rather than due to strategic design."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_13590_bt",
+    "question": "The media thematic model of media influence suggests that:",
+    "choices": [
+      "The audience selectively interprets the content they wish to hear",
+      "Content analysis is the best method for determining the themes of media coverage",
+      "The audience passively absorbs any information provided to them",
+      "Social interaction reinforces the ideas and images selected by the audience"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_13580_bt",
+    "question": "The term \"collective consumption\" proposed by Castells (1977) refers to:",
+    "choices": [
+      "The privatization of public services by Conservative governments",
+      "A lifestyle of shopping among peers",
+      "A form of tuberculosis contracted by stamp collectors",
+      "State-provided healthcare, housing, and education services"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_13455_bt",
+    "question": "Racialization theory posits that:",
+    "choices": [
+      "Race is an objective method of classifying people based on biological grounds",
+      "The concept of race is socially constructed through powerful ideologies",
+      "Racial relations in the UK and US can be traced back to the colonial period",
+      "People choose their racial identity and keep it unchanged"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_13586_bt",
+    "question": "Which of the following theories focuses on how society carries out necessary activities to maintain order and stability?",
+    "choices": [
+      "Functionalism",
+      "Interactionism",
+      "Rational choice theory",
+      "Conflict theory"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_13644_bt",
+    "question": "Which of the following considers it immoral to use force abroad for good purposes (such as human rights protection, democracy, etc.)?",
+    "choices": [
+      "Realism",
+      "Idealism",
+      "Liberalism",
+      "None of the above"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_13656_bt",
+    "question": "What is the Marshall Plan?",
+    "choices": [
+      "A plan to provide economic assistance for the reconstruction of Europe.",
+      "A plan to aid Greece and Turkey in resisting Soviet and Soviet-supported threats.",
+      "A plan to provide military assistance to Europe to counter Soviet threats.",
+      "A plan aimed at containing communism in Asia."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_13690_bt",
+    "question": "The importance of oil in shaping U.S. foreign policy helps highlight",
+    "choices": [
+      "the importance of military superiority.",
+      "the importance of oil is often exaggerated.",
+      "the growing importance of economic means in foreign policy.",
+      "the need to drill for domestic resources."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_13688_bt",
+    "question": "Why does American exceptionalism lead to opposition to world government?",
+    "choices": [
+      "Its general anti-statism opposes centralized government",
+      "Exceptionalism considers world government impractical",
+      "Exceptionalism views the United Nations as a sufficient form of global governance",
+      "None of the above"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_13800_bt",
+    "question": "What is the most important factor in virus classification?",
+    "choices": [
+      "The geometric shape of the virus",
+      "How many proteins the virus has",
+      "The disease caused by the virus",
+      "The chemical information of DNA and RNA"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mmmlu_zh_13817_bt",
+    "question": "The single greatest determinant of HIV transmission to infants is:",
+    "choices": [
+      "Maternal age",
+      "Maternal viral load",
+      "Maternal immune status",
+      "Paternal viral load"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mmmlu_zh_13837_bt",
+    "question": "The surveillance testing strategy with the least selection bias is:",
+    "choices": [
+      "Mandatory testing",
+      "Unlinked anonymous testing",
+      "Voluntary anonymous testing",
+      "Voluntary confidential testing"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_13934_bt",
+    "question": "Which of the following is not a description of the Ka'ba?",
+    "choices": [
+      "Moses once visited there.",
+      "It is a holy site.",
+      "It was built by Abraham.",
+      "It is a square-shaped building."
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mmmlu_zh_13928_bt",
+    "question": "Which Guru is depicted carrying two swords, symbolizing the spiritual and temporal swords?",
+    "choices": [
+      "Guru Nanak",
+      "Guru Arjan",
+      "Guru Hargobind",
+      "Guru Ram Das"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mmmlu_zh_13887_bt",
+    "question": "Which genre does janam-sakhis represent in Sikh literature?",
+    "choices": [
+      "Spiritual narrative",
+      "Redemption narrative",
+      "Birth narrative",
+      "Theological narrative"
+    ],
+    "answer": 2
+  }
+]

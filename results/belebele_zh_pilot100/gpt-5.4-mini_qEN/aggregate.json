@@ -1,0 +1,8 @@
+{
+  "model": "gpt-5.4-mini",
+  "set": "qEN",
+  "n": 100,
+  "correct": 95,
+  "accuracy": 0.95,
+  "valid_rate": 0.97
+}

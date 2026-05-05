@@ -1,0 +1,9 @@
+{
+  "model": "qwen2.5-72b-instruct",
+  "group": "C_open",
+  "n_items": 100,
+  "n_correct": 98,
+  "n_valid_response": 100,
+  "accuracy": 0.98,
+  "valid_response_rate": 1.0
+}

@@ -1,0 +1,1826 @@
+[
+  {
+    "doc_id": "mmlu_en_00081",
+    "acc": 0,
+    "prompt": "Statement 1 | Every nonzero free abelian group has an infinite number of bases. Statement 2 | Every free abelian group of rank at least 2 has an infinite number of bases.\n\nA. True, True\nB. False, False\nC. True, False\nD. False, True\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_00014",
+    "acc": 0,
+    "prompt": "Find the maximum possible order for an element of S_n for n = 10.\n\nA. 6\nB. 12\nC. 30\nD. 105\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_00003",
+    "acc": 0,
+    "prompt": "Statement 1 | A factor group of a non-Abelian group is non-Abelian. Statement 2 | If K is a normal subgroup of H and H is a normal subgroup of G, then K is a normal subgroup of G.\n\nA. True, True\nB. False, False\nC. True, False\nD. False, True\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_00094",
+    "acc": 0,
+    "prompt": "Statement 1 | Q is an extension field of Z_2. Statement 2 | Every non-constant polynomial over a field has a zero in some extension field.\n\nA. True, True\nB. False, False\nC. True, False\nD. False, True\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_00170",
+    "acc": 1,
+    "prompt": "The major concentrations of proprioceptive receptors providing information about position of the TMJ are located in\n\nA. the capsule and ligaments of the TMJ and the medial pterygoid muscle.\nB. the capsule and ligaments of the TMJ and the lateral pterygoid muscle.\nC. the articular disc of the TMJ and the medial pterygoid muscle.\nD. the articular disc of the TMJ and the lateral pterygoid muscle.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_00162",
+    "acc": 1,
+    "prompt": "A possible effect of damage to the third cranial nerve by trauma to the orbit is\n\nA. a convergent strabismus.\nB. ptosis.\nC. pupillary contriction.\nD. bitemporal hemianopia.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_00157",
+    "acc": 1,
+    "prompt": "Which of the following best describes the process whereby the stomach muscles contract to propel food through the digestive tract?\n\nA. Absorption\nB. Emulsion\nC. Peristalsis\nD. Regurgitation\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_00135",
+    "acc": 0,
+    "prompt": "The auditory tube\n\nA. connects the inner ear and nasopharynx.\nB. is derived from the second pharyngeal pouch.\nC. is opened by the action of levator veli palatini.\nD. is closed by the action of tensor veli palatini.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_00261",
+    "acc": 1,
+    "prompt": "Why are the season's in Mars' southern hemisphere so extreme?\n\nA. because Mars is farther from the sun than the Earth\nB. because Mars has more carbon dioxide in its atmosphere than the Earth\nC. because Mars has a more eccentric orbit than the Earth\nD. because Mars' axis is more tilted than the Earth's\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_00374",
+    "acc": 1,
+    "prompt": "Besides large astronomical objects astrophysicists are also interested in small particles from space. Which one of these particles has the weakest interactions with other particles?\n\nA. µ Muons\nB. Antiparticles\nC. ν Neutrinos\nD. π Pions\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_00257",
+    "acc": 1,
+    "prompt": "Which of the following statements about sidereal and solar days is not true?\n\nA. The time it takes for the Sun to make one circuit of our sky is one solar day.\nB. A solar day is 4 minutes longer than a sidereal day.\nC. A solar day represents more than 360° of rotation for the earth.\nD. The time it takes for the Moon to make one circuit of our sky is one solar day.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_00386",
+    "acc": 1,
+    "prompt": "One astronomical unit (AU) is equal to approximately ...\n\nA. 130 million km\nB. 150 million km\nC. 170 million km\nD. 190 million km\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_00441",
+    "acc": 1,
+    "prompt": "_______ and _______ are both examples of _______ -based theories which are based on basic universal principles of right and wrong.\n\nA. Ethics of duty, Ethics of rights and justice, Principle\nB. Utilitarianism, Egoism, Principle\nC. Ethics of duty, Utilitarianism, Consequentialist\nD. Egoism, Ethics of rights and justice, Consequentialist\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_00391",
+    "acc": 1,
+    "prompt": " _______ can be a likened to their natural counterparts, comprising of a balanced network of interdependent organisms and their environments thus adding value to sustainability thinking due to the consideration of companies and industries as being bound together, and interdependent due to all kinds of resources and wastes.\n\nA. Industrial supply loops\nB. Industrial ecosystems\nC. Ecological ecosystems\nD. Corporate ecosystems\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_00390",
+    "acc": 1,
+    "prompt": " ______ is an employee's preferred ratio between work-related and non-work-related activities which, due to intensification of work and technological shifts, has become a hotly contested issue in recent years.\n\nA. Presenteeism\nB. Absenteeism\nC. Work-play balance\nD. Work-life balance\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_00398",
+    "acc": 1,
+    "prompt": "A corporation is ________ from its managers, employees, investors and customers. It therefore has _______ succession and also ________.\n\nA. Indistinguishable, Perpetual, Does not own its own assets\nB. Independent, Limited, Owns its own assets\nC. Independent, Perpetual, Owns its own assets\nD. Indistinguishable, Perpetual, Owns its own assets\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_00598",
+    "acc": 1,
+    "prompt": "How many different types of microorganisms may colonize the mouth?\n\nA. 35\nB. 100\nC. 350\nD. 500\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_00606",
+    "acc": 1,
+    "prompt": "Which of the following are indicative signs and symptoms of circulatory overload?\n\nA. Hypothermia, hypotension, and bradycardia.\nB. Hypotension, oliguria, and uticaria.\nC. Shivering, pyrexia, and thirst.\nD. Dyspnoea, tachycardia, and distended neck veins.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_00745",
+    "acc": 1,
+    "prompt": "When teaching a patient inhaler technique, how will you ensure that a large proportion of the drug reaches the lower airways?\n\nA. Ask them to take lots of small, quick breaths in before using the inhaler.\nB. Ask them to breathe normally when using the inhaler.\nC. Ask them to perform the procedure as quickly as they can.\nD. Ask them to hold their breath at the end of the inspiration on using the inhaler.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_00500",
+    "acc": 1,
+    "prompt": "Glycogen breakdown in muscle initially results in the formation of:\n\nA. glucose.\nB. glucose-1-phosphate.\nC. glucose-6-phosphate.\nD. glucose-1,6-diphosphate.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_00895",
+    "acc": 1,
+    "prompt": "Which of the following is the symplastic pathway for the movement of sucrose from the site of photosynthesis in mesophyll cells into the phloem?\n\nA. Fibers, phloem parenchyma, companion cell, sieve tube\nB. Phloem parenchyma, fibers, bundle sheath, tracheids\nC. Companion cells, phloem parenchyma, fibers, sieve tube\nD. Bundle sheath, phloem parenchyma, companion cell, sieve tube\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_00802",
+    "acc": 1,
+    "prompt": "Chemosynthetic bacteria can produce their own food despite their lack of photonabsorbing pigments because the chemosynthetic bacteria derive energy by\n\nA. oxidizing inorganic substances such as ammonia, sulfur, or hydrogen\nB. reducing inorganic substances such as ammonia, sulfur, or hydrogen\nC. oxidizing organic compounds\nD. transducing light energy into chemical energy\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_00891",
+    "acc": 1,
+    "prompt": "Which of the following is a correct statement about the cohesion-tension theory for the ascent of water in the xylem?\n\nA. The evaporation of water from leaf mesophyll cells generates tension in the water column.\nB. Water moves from a source region with high hydrostatic pressure to a sink region with low hydrostatic pressure.\nC. The cohesion of water molecules is responsible for the formation of embolisms (air bubbles) in the water column.\nD. Living cells of the xylem provide the main conduit for an ascent of water.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_00859",
+    "acc": 1,
+    "prompt": "In eukaryotic photosynthetic cells, which of the following occurs when electrons flow cyclically through the electron transport chain associated with photosystem I?\n\nA. Synthesis of ATP\nB. Reduction of NADP+ to NADPH\nC. Release of O2\nD. Reduction of CO2 to sugar\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_00924",
+    "acc": 1,
+    "prompt": "For EDTA titrations, the analyte solution and the titrant solution are both buffered at the same pH for which of the following reasons?\nI. The conditional formation constant is affected by pH.\nII. The fraction of EDTA in the fully deprotonated Y4− form varies with pH.\nIII. When EDTA reacts to form a metal complex, H+ is a product in most cases.\n\nA. I only\nB. I and II only\nC. I and III only\nD. I, II, and III\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_00953",
+    "acc": 0,
+    "prompt": "What is the magnetic moment of 205Tl?\n\nA. [ɣ (205TI = 1.569 x 108 T-1 s-1, I = ½]\nB. 0.717 x 10^-26 J T-1\nC. 0.827 x 10^-26 J T-1\nD. 1.433 x 10^-26 J T-1\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_00971",
+    "acc": 0,
+    "prompt": "The rotational correlation time of a spherical object of radius r immersed in a liquid with viscosity η is given by the Stokes equation: τc = 4πηr3/3kBT. A small molecule with relative molecular mass Mr = 100 in water at 298 K has τc = 50 ps. Assuming that Mr is proportional to the molecular volume, estimate τc for a small protein with Mr = 8400.\n\nA. 420 ns\nB. 42 ns\nC. 4.2 ns\nD. 420 ps\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_00931",
+    "acc": 0,
+    "prompt": "Calculate the spin angular momentum of 43Ca. [I = 7⁄2]\n\nA. 2.166 x 10^-34 J s\nB. 3.691 x 10^-34 J s\nC. 4.185 x 10^-34 J s\nD. 5.493 x 10^-34 J s\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_00996",
+    "acc": 1,
+    "prompt": "The access matrix approach to protection has the difficulty that\n\nA. the matrix, if stored directly, is large and can be clumsy to manage\nB. it is not capable of expressing complex protection requirements\nC. deciding whether a process has access to a resource is undecidable\nD. there is no way to express who has rights to change the access matrix itself\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_01093",
+    "acc": 1,
+    "prompt": "In a pipelined RISC computer where all arithmetic instructions have the same CPI (cycles per instruction), which of the following actions would improve the execution time of a typical program?\nI. Increasing the clock cycle rate\nII. Disallowing any forwarding in the pipeline\nIII. Doubling the sizes of the instruction cache and the data cache without changing the clock cycle time\n\nA. I only\nB. II only\nC. III only\nD. I and III\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_01016",
+    "acc": 1,
+    "prompt": "Which of the following comes closest to being a perfectly secure encryption scheme?\n\nA. The Caesar Cipher, a substitution cipher\nB. DES (Data Encryption Standard), a symmetric-key algorithm\nC. Enigma, a transposition cipher\nD. One-time pad\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_01085",
+    "acc": 1,
+    "prompt": "Local caching of files is common in distributed file systems, but it has the disadvantage that\n\nA. Temporary inconsistencies among views of a file by different machines can result\nB. The file system is likely to be corrupted when a computer crashes\nC. A much higher amount of network traffic results\nD. Caching makes file migration impossible\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_01150",
+    "acc": 0,
+    "prompt": "For which value of n are there exactly two abelian groups of order n up to isomorphism?\n\nA. 4\nB. 7\nC. 8\nD. 12\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_01139",
+    "acc": 0,
+    "prompt": "Suppose A and B are n × n matrices with real entries. Which of the follow are TRUE?\nI. The trace of A^2 is nonnegative.\nII. If A^2 = A, then the trace of A is nonnegative.\nIII. The trace of AB is the product of the traces of A and B.\n\nA. II only\nB. III only\nC. I and II only\nD. II and III only\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_01131",
+    "acc": 0,
+    "prompt": "Let C be the circle in the yz-plane whose equation is (y - 3)^2 + z^2 = 1. If C is revolved around the z-axis, the surface generated is a torus. What is the equation of this torus?\n\nA. x^2 + y^2 + z^2 + 8 = 6y\nB. (x^2 + y^2 + z^2)^2 = 8 + 36(x^2 + z^2)\nC. (x^2 + y^2 + z^2 + 8)^2 = 36(x^2 + z^2)\nD. (x^2 + y^2 + z^2 + 8)^2 = 36(x^2 + y^2)\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_01115",
+    "acc": 0,
+    "prompt": "Let x_1 = 1 and x_(n+1) = sqrt(3+2x_n) for all positive integers n. If it is assumed that {x_n} converges, then lim x_n =\n\nA. 3\nB. e\nC. sqrt(5)\nD. 0\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_01251",
+    "acc": 1,
+    "prompt": "Which of the following promotes glucose and amino acid uptake by muscle?\n\nA. Adrenaline\nB. Insulin\nC. Glycogen\nD. Cortisol\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_01282",
+    "acc": 0,
+    "prompt": "Hydrogen ions are formed when:\n\nA. glycogen becomes depleted.\nB. phosphocreatine breakdown occurs.\nC. pyruvate is converted to lactate.\nD. glycolysis is being used as a major means of resynthesising ATP.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_01222",
+    "acc": 1,
+    "prompt": "While working on a scene for an action movie, a sound technician is given the task of changing the frequency of a gunshot to more accurately reflect the normal speed of sound. The gunshot came from an actor inside a car traveling 108 km/h, and it was recorded by a camera on a platform 200 meters away traveling at 72 km/h in the same direction. If the frequency of the gunshot is normally 800Hz, what is the perceived frequency which the camera picks up the gunshot at?\n\nA. 941 Hz\nB. 787 Hz\nC. 924 Hz\nD. 912 Hz\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_01219",
+    "acc": 0,
+    "prompt": "Living cells require constant interaction with the outside environment in order to attain the materials they need for survival, as well as to rid themselves of waste. Of the following processes, which uses only the gradient of material to control the direction in which the material moves across the cell membrane?\n\nA. Osmosis\nB. Passive Transport\nC. Active Transport\nD. Endocytosis\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_01417",
+    "acc": 0,
+    "prompt": "A tube of water is traveling at 1/2 c relative to the lab frame when a beam of light traveling in the same direction as the tube enters it. What is the speed of light in the water relative to the lab frame? (The index of refraction of water is 4/3.)\n\nA. 1/2 c\nB. 2/3 c\nC. 5/6 c\nD. 10/11 c\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_01381",
+    "acc": 1,
+    "prompt": "The sign of the charge carriers in a doped semiconductor can be deduced by measuring which of the following properties?\n\nA. Specific heat\nB. Thermal conductivity\nC. Electrical resistivity\nD. Hall coefficient\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_01414",
+    "acc": 0,
+    "prompt": "A heat pump is to extract heat from an outdoor environment at 7°C and heat the environment indoors to 27°C. For each 15,000 J of heat delivered indoors, the smallest amount of work that must be supplied to the heat pump is approximately\n\nA. 500 J\nB. 1,000 J\nC. 1,100 J\nD. 2,000 J\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_01413",
+    "acc": 1,
+    "prompt": "Blue light of wavelength 480 nanometers is most strongly reflected off a thin film of oil on a glass slide when viewed near normal incidence. Assuming that the index of refraction of the oil is 1.2 and that of the glass is 1.6, what is the minimum thickness of the oil film (other than zero) ?\n\nA. 150 nm\nB. 200 nm\nC. 300 nm\nD. 400 nm\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_01548",
+    "acc": 1,
+    "prompt": "In a _____________ attack, the extra data that holds some specific instructions in the memory for actions is projected by a cyber-criminal or penetration tester to crack the system.\n\nA. Phishing\nB. MiTM\nC. Buffer-overflow\nD. Clickjacking\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_01504",
+    "acc": 1,
+    "prompt": "Failed sessions allow brute-force attacks on access credentials. This type of attacks are done in which layer of the OSI model?\n\nA. Physical layer\nB. Data-link Layer\nC. Session layer\nD. Presentation layer\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_01476",
+    "acc": 1,
+    "prompt": "______________ is a widespread app’s coding mistake made by developers which could be exploited by an attacker for gaining access or malfunctioning your system.\n\nA. Memory leakage\nB. Buffer-overrun\nC. Less processing power\nD. Inefficient programming\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_01564",
+    "acc": 1,
+    "prompt": "Which of the following is not an example of presentation layer issues?\n\nA. Poor handling of unexpected input can lead to the execution of arbitrary instructions\nB. Unintentional or ill-directed use of superficially supplied input\nC. Cryptographic flaws in the system may get exploited to evade privacy\nD. Weak or non-existent authentication mechanisms\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_01688",
+    "acc": 1,
+    "prompt": "The factors, both of which will increase the magnetic field strength of an electromagnet, are\n\nA. increased electrical current and fewer coils of wire\nB. increased diameter of coil and an increase in the number of coils\nC. an increase in the electrical current and using a strong ferromagnetic material like iron\nD. using an air core instead of iron and increasing the diameter of the coil\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_01708",
+    "acc": 0,
+    "prompt": "Two vectors, one 3 N and the other 4 N, can have a resultant of\n\nA. 0 N\nB. 5 N\nC. 8 N\nD. Any of these\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_01602",
+    "acc": 1,
+    "prompt": "A heavy rock and a light rock in free fall (zero air resistance) have the same acceleration. The heavy rock doesn't have a greater acceleration because the\n\nA. force due to gravity is the same on each.\nB. air resistance is always zero in free fall.\nC. inertia of both rocks is the same.\nD. ratio of force to mass is the same.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_01667",
+    "acc": 1,
+    "prompt": "When a tin can is whirled in a horizontal circle, the net force on the can acts\n\nA. inward\nB. outward\nC. upward\nD. None of these\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_01816",
+    "acc": 1,
+    "prompt": "Under which of the following situations would bootstrapping be preferred to pure simulation?\n\ni) If it is desired that the distributional properties of the data in the experiment\n\nare the same as those of some actual data\n\n\nii) If it is desired that the distributional properties of the data in the experiment\n\nare known exactly\n\n\niii) If the distributional properties of the actual data are unknown\n\n\niv) If the sample of actual data available is very small\n\nA. (ii) and (iv) only\nB. (i) and (iii) only\nC. (i), (ii), and (iv) only\nD. (i), (ii), (iii), and (iv)\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_01876",
+    "acc": 0,
+    "prompt": "A white noise process will have\n\n(i) A zero mean\n\n(ii) A constant variance\n\n(iii) Autocovariances that are constant\n\n(iv) Autocovariances that are zero except at lag zero\n\nA. (ii) and (iv) only\nB. (i) and (iii) only\nC. (i), (ii), and (iii) only\nD. (i), (ii), (iii), and (iv)\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_01843",
+    "acc": 1,
+    "prompt": "The \"within transform\" involves\n\nA. Taking the average values of the variables\nB. Subtracting the mean of each entity away from each observation on that entity\nC. Estimating a panel data model using least squares dummy variables\nD. Using both time dummies and cross-sectional dummies in a fixed effects panel model\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_01912",
+    "acc": 1,
+    "prompt": "Which one of the following is examined by looking at a goodness of fit statistic?\n\nA. How well the population regression function fits the data\nB. How well the sample regression function fits the population regression function\nC. How well the sample regression function fits the data\nD. How well the population regression function fits the sample regression function.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_02012",
+    "acc": 0,
+    "prompt": "Under over voltage condition impedance offered by the voltage clamping device is\n\nA. high.\nB. low.\nC. moderate.\nD. infinity.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_01969",
+    "acc": 0,
+    "prompt": "An SCR has half cycle surge current rating of 3000 A for 50 Hz supply. One cycle surge current will be\n\nA. 1500 A.\nB. 6000 A.\nC. 2121.32 A.\nD. 4242.64 A.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_01937",
+    "acc": 1,
+    "prompt": "In Digital Logic Designs, GAL is abbreviated as\n\nA. General Advance Logic\nB. General Array Logic\nC. Generic Advance Logic\nD. Generic Array Logic\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_01931",
+    "acc": 0,
+    "prompt": "What is the name of the fluorescent material that gives red colour fluorescence?\n\nA. Zinc silicate.\nB. Calcium silicate.\nC. Zinc sulphide.\nD. Magnesium silicate.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_02403",
+    "acc": 0,
+    "prompt": "Which is the best buy?\n\nA. 3 bottles of juice for $6.72\nB. 11 bottles of juice for $24.86\nC. 9 bottles of juice for $20.25\nD. 16 bottles of juice for $35.68\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_02181",
+    "acc": 1,
+    "prompt": "Change 34 L 18 cL to liters.\n\nA. 34.18 L\nB. 35.8 L\nC. 34.018 L\nD. 214 L\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_02213",
+    "acc": 1,
+    "prompt": "What is the value of 4x + 9, when x = 4?\n\nA. 13\nB. 17\nC. 25\nD. 52\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_02105",
+    "acc": 1,
+    "prompt": "The Sojourn family went on a vacation. They started with $2000. If they spent $150 each day, which expression represents how much money they had after x days?\n\nA. 1850x\nB. 2000 −150x\nC. 150x\nD. 2000 +150x\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_02552",
+    "acc": 0,
+    "prompt": " Construct a complete truth table for the following pairs of propositions. Then, using the truth tables, determine whether the statements are logically equivalent or contradictory. If neither, determine whether they are consistent or inconsistent. Justify your answers.\n~(J ∨ K) · L and (L ⊃ J) · K\n\nA. Logically equivalent\nB. Contradictory\nC. Neither logically equivalent nor contradictory, but consistent\nD. Inconsistent\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_02472",
+    "acc": 0,
+    "prompt": "Use indirect truth tables to determine whether the following argument is valid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)\nE ⊃ F\nG ⊃ ~F / ~G ∨ ~E\n\nA. Valid\nB. Invalid. Counterexample when E, F, and G are true\nC. Invalid. Counterexample when E and G are true and F is false\nD. Invalid. Counterexample when F and G are true and E is false\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_02553",
+    "acc": 1,
+    "prompt": " Select the best translation into predicate logic: All first-year students take a swim test.\n\nA. (∀x)(Sx ⊃ Fx)\nB. (∀x)(Fx ⊃ Sx)\nC. (∀x)(Fx ∨ Sx)\nD. (∀x)(Fx ≡ Sx)\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_02455",
+    "acc": 1,
+    "prompt": "Which of the following propositions is an immediate (one-step) consequence in PL of the given premises?\nE ⊃ ~F\n~F ⊃ G\n~G\n\nA. E ⊃ F\nB. F ⊃ G\nC. G ⊃ E\nD. ~~F\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_02617",
+    "acc": 0,
+    "prompt": "What is the percentage of children aged 13-15 in Japan who reported being bullied at least once in the past couple of months as of 2015?\n\nA. 6%\nB. 16%\nC. 36%\nD. 66%\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_02604",
+    "acc": 0,
+    "prompt": "As of 2019, about what percentage of Turks say God plays an important role in their life?\n\nA. 59%\nB. 69%\nC. 79%\nD. 89%\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_02627",
+    "acc": 1,
+    "prompt": "In Sub-Saharan Africa, as of 2020,\n\nA. no nation has been able to grow in the past years.\nB. the Democratic Republic of Congo has become poorer than it initially was in 1980.\nC. some countries have had relatively significant growth rates.\nD. some countries have had relatively significant growth rates, but the Democratic Republic of Congo has become poorer than it initially was in 1980.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_02650",
+    "acc": 1,
+    "prompt": "The global HIV/AIDS death rate is highest for which of these age groups?\n\nA. Under 5\nB. 14-May\nC. 15-49\nD. over 50\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_02855",
+    "acc": 0,
+    "prompt": "Which of the following statements about trypsin is NOT true?\n\nA. It is an organic compound made of proteins.\nB. It is a catalyst that alters the rate of a reaction.\nC. It is operative over a wide pH range.\nD. The rate of catalysis is affected by the concentration of substrate.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_02752",
+    "acc": 0,
+    "prompt": "Within a cell, the amount of protein synthesized using a given mRNA molecule depends in part on which of the following?\n\nA. DNA methylation suppresses the expression of genes.\nB. Transcription factors mediate the binding of RNA polymerase and the initiation of transcription, which will determine how much protein is manufactured.\nC. The speed with which mRNA is degraded will determine how much protein is synthesized.\nD. The location and number of ribosomes in a cell will solely determine how much protein is synthesized.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_02858",
+    "acc": 0,
+    "prompt": "A student conducts an experiment to test the efficiency of a certain enzyme. Which of the following protocols would probably not result in a change in the enzyme’s efficiency?\n\nA. Bringing the temperature of the experimental setup from 20°C to 50°C\nB. Adding an acidic solution to the setup\nC. Adding substrate but not enzyme\nD. Placing the substrate and enzyme in a container with double the capacity\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_02850",
+    "acc": 1,
+    "prompt": "Which of the following statements is an inference of natural selection?\n\nA. Subsequent generations of a population should have greater proportions of individuals that possess traits better suited for success.\nB. An individual organism undergoes evolution over the course of its lifetime.\nC. Habitats do not generally have unlimited resources.\nD. Natural populations tend to reproduce to their full biological potential.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_03032",
+    "acc": 1,
+    "prompt": "Consider the Lewis structures for the following molecules: CO2, CO32-, NO2-, and NO3-. Which molecule or molecules exhibit sp2 hybridization around the central atom?\n\nA. CO2 and CO32-\nB. NO2- and NO3-\nC. CO32- and NO3-\nD. CO32-, NO2- and NO3-\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_03150",
+    "acc": 0,
+    "prompt": "0.25 mol of a weak, monoprotic acid is dissolved in 0.25 L of distilled water. The pH was then measured as 4.26. What is the pKa of this weak acid?\n\nA. 4.26\nB. 8.52\nC. 7.52\nD. 3.66\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_03047",
+    "acc": 0,
+    "prompt": "When will Kp and Kc have the same numerical value?\n\nA. At absolute zero for all reactions\nB. When the concentrations are at standard state\nC. When the concentrations are all 1.00 molar\nD. When the reaction exhibits no change in pressure at constant volume\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_03158",
+    "acc": 0,
+    "prompt": "Magnesium has an atomic radius of 160 pm and a first ionization energy of 737 kJ. Based on periodic trends and the data given above, what are the most probable values for the ionization energy and atomic radius of sodium?\n\nA. 186 pm, 496 kJ/mol\nB. 186 pm, 898 kJ/mol\nC. 135 pm, 523 kJ/mol\nD. 147 pm, 523 kJ/mol\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_03269",
+    "acc": 1,
+    "prompt": "If a, b, and c are integers, which of the following conditions is sufficient to guarantee that the expression a < c || a < b && !(a == c) evaluates to true?\n\nA. a < c\nB. a < b\nC. a > b\nD. a == b\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_03264",
+    "acc": 1,
+    "prompt": "A search engine has a trend-tracking feature that provides information on how popular a search term is. The data can be filtered by geographic region, date, and category. Categories include arts and entertainment, computers and electronics, games, news, people and society, shopping, sports, and travel. Which of the following questions is LEAST likely to be answerable using the trends feature?\n\nA. In what month does a particular sport receive the most searches?\nB. In which political candidates are people interested?\nC. What is the cost of a certain electronics product?\nD. Which region of the country has the greatest number of people searching for opera performances?\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_03191",
+    "acc": 1,
+    "prompt": "In Python 3, what is the output of print tuple[0] if tuple = ( 'abcd', 786 , 2.23, 'john', 70.2 )?\n\nA. ( 'abcd', 786 , 2.23, 'john', 70.2 )\nB. abcd\nC. Error\nD. None of the above.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_03259",
+    "acc": 1,
+    "prompt": "An Insect class is to be written, containing the following data fields: age, which will be initialized to 0 when an Insect is constructed. nextAvailableID, which will be initialized to 0 outside the constructor and incremented each time an Insect is constructed. idNum, which will be initialized to the current value of nextAvailableID when an Insect is constructed. position, which will be initialized to the location in a garden where the Insect is placed when it is constructed. direction, which will be initialized to the direction the Insect is facing when placed in the garden. Which variable in the Insect class should be static?\n\nA. age\nB. nextAvailableID\nC. idNum\nD. position\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_03444",
+    "acc": 1,
+    "prompt": "This question refers to the following information.\nThe following account of the Paris Exposition of 1889.\n\"The opportunities to study the natural history of man in Paris during the Exposition, and especially in August, when the great Congresses and the French Association held their sessions, were unparalleled in the history of anthropology. At any time the French capital affords rare advantages to the anthropologist. The Musée and Laboratoire Broca, the anthropometric operations of Bertillon in the Palais de Justice, the courses of lectures in the école d'Anthropologie, the collections in the Jardin de Plantes, the facilities for original work in the écoles de Medicine, and the hospitals give to the comparative anatomist and biologist abundant employment.\"\nOtis T. Mason, American ethnologist and curator, 1889\nThe field primarily described in this passage was born when\n\nA. scientific societies needed new ways of attracting members who were less interested in the study of the natural world\nB. there arose a sudden interest in expanding human rights throughout the French colonies\nC. scientific principles were applied to other cultures as a result of the sudden expansion of European dominance across large parts of the globe\nD. a large influx of immigrants from Africa and Asia arrived in Europe\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_03325",
+    "acc": 1,
+    "prompt": "This question refers to the following information.\nPerestroika [Restructuring] is an urgent necessity arising from the profound processes of development in our socialist society. This society is ripe for change. It has long been yearning for it. Any delay in beginning perestroika could have led to an exacerbated internal situation in the near future, which, to put it bluntly, would have been fraught with serious social, economic, and political crises.\nMikhail Gorbachev, Perestroika: New Thinking for Our Country and the World, 1987\nFrom the passage, one may infer that Gorbachev argued that\n\nA. a restructuring of the socialist society of the Soviet Union was inevitable\nB. a restructuring of the socialist society of the Soviet Union would exacerbate the current situation\nC. a restructuring of the socialist society of the Soviet Union was necessary in order to avoid a crisis\nD. a restructuring of socialist society was necessary in order to avoid the collapse of the Soviet Union\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_03418",
+    "acc": 1,
+    "prompt": "This question refers to the following information.\n\"But you, my dear Pangloss,\" said Candide, \"how can it be that I behold you again?\"\n\"It is true,\" said Pangloss, \"that you saw me hanged&….A surgeon purchased my body, carried home, and dissected me. He began with making a crucial incision on me from the navel to the clavicula. One could not have been worse hanged than I was. The executioner of the Holy Inquisition was a sub-deacon, and knew how to burn people marvellously well, but he was not accustomed to hanging. The cord was wet and did not slip properly, and besides it was badly tied; in short, I still drew my breath, when the crucial incision made me give such a frightful scream that my surgeon fell flat upon his back&…[At length he] sewed up my wounds; his wife even nursed me. I was upon my legs at the end of fifteen days&….\nOne day I took it into my head to step into a mosque, where I saw an old Iman and a very pretty young devotee who was saying her paternosters&….She dropped her bouquet; I picked it up, and presented it to her with a profound reverence. I was so long in delivering it that the Iman began to get angry, and seeing that I was a Christian he called out for help. They carried me before the cadi, who ordered me a hundred lashes on the soles of the feet and sent me to the galleys. I was chained to the very same galley and the same bench as the young Baron. On board this galley there were four young men from Marseilles, five Neapolitan priests, and two monks from Corfu, who told us similar adventures happened daily. The Baron maintained that he had suffered greater injustice than I&….We were continually disputing, and received twenty lashes with a bull's pizzle when the concatenation of universal events brought you to our galley, and you were good enough to ransom us.\"\n\"Well, my dear Pangloss,\" said Candide to him, \"when you had been hanged, dissected, whipped, and were tugging at the oar, did you always think that everything happens for the best?\"\n\"I am still of my first opinion,\" answered Pangloss, \"for I am a philosopher and I cannot retract, especially as Leibnitz could never be wrong; and besides, the pre-established harmony is the finest thing in the world, and so is his plenum and materia subtilis.\"\nVoltaire, French Enlightenment writer, Candide, 1759\nThe \"concatenation of universal events\" that brought the men together on the ship illustrates the eighteenth-century fondness of\n\nA. demonstrating high social status through large vocabulary\nB. exploiting naval power to European nation-states\nC. drawing universal conclusions from a wide range of concrete data\nD. using cause-and-effect to systematize the understanding of human behavior\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_03344",
+    "acc": 1,
+    "prompt": "This question refers to the following information.\nFor the catastrophe of 1914 the Germans are responsible. … Germany, in this matter, was unfortunate enough to allow herself (in spite of her skill at dissimulation) to be betrayed into an excess of candour by her characteristic tendency to go to extremes. Deutschland über alles. Germany above everything! … There you have the ultimate framework of an old but childish race.\nGeorges Clemenceau, Grandeur and Misery of Victory, 1930\nFrom the passage, one may infer that Clemenceau\n\nA. blamed Germany for the Great Depression\nB. blamed Germany for World War I\nC. blamed Germany for World War II\nD. blamed Germany for the Franco-Prussian War\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_03488",
+    "acc": 1,
+    "prompt": "The process whereby immigrants learn the values, language, and customs of their new country is called\n\nA. assimilation.\nB. acculturation.\nC. adaptation.\nD. amalgamation.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_03565",
+    "acc": 1,
+    "prompt": "Olives, grapes, and chickpeas are staple crops of which type of farming?\n\nA. Pastoral nomadism\nB. Subsistence\nC. Plantation\nD. Mediterranean\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_03544",
+    "acc": 1,
+    "prompt": "Part of the boundary between the United States and Mexico is the Rio Grande, an example of\n\nA. a water divider.\nB. a watercourse.\nC. an artificial boundary.\nD. a natural boundary.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_03516",
+    "acc": 1,
+    "prompt": "The theory that whoever controlled the landmass of Europe would rule the world is called the\n\nA. devolution theory.\nB. domino theory.\nC. heartland theory.\nD. rimland theory.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_03808",
+    "acc": 1,
+    "prompt": "All of the following statements concerning the likelihood that a person will vote are true EXCEPT:\n\nA. When there is a strong front-runner in a state, people in that state are less likely to vote.\nB. White-collar workers are more likely to vote than are blue-collar workers, with the exception of blue-collar workers who belong to unions.\nC. Voters who are registered as independent are less likely to vote than those who are registered Democrats or Republicans.\nD. There is no difference in the likelihood of voting among those with undergraduate degrees and those with postgraduate degrees.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_03821",
+    "acc": 1,
+    "prompt": "The rules governing the electoral college make it especially important for presidential candidates to\n\nA. win as many states as possible, regardless of the size of the states\nB. spend most of their time campaigning in the South\nC. campaign most aggressively among those who will be chosen as electors\nD. concentrate their campaign efforts on \"battleground\" states\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_03787",
+    "acc": 1,
+    "prompt": "The line-item veto was ruled unconstitutional because it\n\nA. violated the legislative process by which bills become laws\nB. allowed Congress to eliminate sections of legislation without a two-thirds majority\nC. gave states the ability to override federal legislation\nD. empowered Congress to nullify executive actions\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_03701",
+    "acc": 1,
+    "prompt": "Which of the following statements is true of congressional incumbents who run for reelection?\n\nA. Incumbent senators are more likely to be reelected than are incumbent members of the House of Representatives.\nB. Incumbents are prohibited by law from spending more on their reelection campaigns than their challengers spend.\nC. Incumbents have a great advantage over challengers because they are better known and can raise campaign funds more easily.\nD. Ever since the 1994 election, the majority of congressional incumbents have failed in their reelection attempts.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_04188",
+    "acc": 0,
+    "prompt": "Given the table below which statement is true? Labor hours needed to produce a unit of: Country      Wine      Cheese France      40      80 Belgium      15      60\n\nA. France has the absolute advantage in both products.\nB. France should specialize in and export wine while Belgium should specialize in and export cheese.\nC. France has the comparative advantage in cheese.\nD. France has the absolute advantage in cheese.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_04004",
+    "acc": 1,
+    "prompt": "Lower interest rates in the United States cause the value of the dollar and exports to change in which of the following ways? VALUE OF THE DOLLAR     U.S. EXPORTS\n\nA. Increasing     Increasing\nB. Increasing     Decreasing\nC. Decreasing     Increasing\nD. Decreasing     Unchanged\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_03866",
+    "acc": 1,
+    "prompt": "Potential GDP will fall ceteris paribus if\n\nA. the unemployment rate rises.\nB. the retirement age is lowered.\nC. tariffs protecting domestic jobs are eliminated.\nD. more immigration is allowed.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_03955",
+    "acc": 1,
+    "prompt": "Economic growth is\n\nA. measured by the number of businesses in the economy.\nB. shared equally among the population.\nC. critical in determining the standard of living in a nation.\nD. measured by the amount of government spending.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_04244",
+    "acc": 1,
+    "prompt": "Let $n$ be the product of the two smallest 3-digit prime numbers. Find the sum of the digits of $n$.\n\nA. 8\nB. 3\nC. 6\nD. 9\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_04389",
+    "acc": 1,
+    "prompt": "An investment of $4000 grows at the rate of 320*e^(0.08t) dollars per year after t years. Its value after 10 years is approximately\n\nA. $4,902\nB. $8,902\nC. $7,122\nD. $12,902\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_04433",
+    "acc": 0,
+    "prompt": "For the complex number z = a + bi, it is known that a and b are positive integers, and that z^3 + z^2 + z is a real number. Find the smallest possible value for b.\n\nA. 10\nB. 1\nC. 6\nD. 11\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_04365",
+    "acc": 1,
+    "prompt": "The shape of the sign outside Bob's Burger Barn is a regular octagon. How many degrees are in the measure of an interior angle of this sign?\n\nA. 90\nB. 135\nC. 45\nD. 180\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_04514",
+    "acc": 1,
+    "prompt": "Your aunt runs a small firm from her home making apple pies. She hires some friends to help her. Which of the following situations would most likely increase her demand for labor?\n\nA. The price of apple peelers/corers rises.\nB. Your aunt’s friends gossip all day, slowing their dough-making process.\nC. There is a sale on ovens.\nD. A new study reveals that apples increase your risk of cancer.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_04552",
+    "acc": 1,
+    "prompt": "Which of the following tax systems is designed to redistribute income from the wealthy to the poor?\n\nA. A progressive tax system\nB. A regressive tax system\nC. A proportional tax system\nD. An excise tax system\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_04731",
+    "acc": 0,
+    "prompt": "A student eats 3 slices of pizza while studying for his Economics exam. The marginal utility of the first slice of pizza is 10 utils, the second slice is 7 utils, and the third slice is 3 utils. Which of the statements below holds true with the above data?\n\nA. The student would not eat any more pizza.\nB. The marginal utility of the 4th slice of pizza will be 0.\nC. The student should have stopped eating pizza after 2 slices.\nD. The total utility this student received from eating pizza is 20 utils.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_04643",
+    "acc": 1,
+    "prompt": "Suppose the county government sends each parent a coupon that can be used to subsidize the cost of sending each child to daycare. What would you expect to occur in the market for daycare services?\n\nA. The demand for daycare falls, lowering the market price.\nB. The demand for daycare rises, increasing the market price.\nC. The supply of daycare rises, lowering the market price.\nD. The supply of daycare falls, increasing the market price.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_04816",
+    "acc": 0,
+    "prompt": "At what angle to the horizontal should an ideal projectile be launched so that its horizontal displacement (the range) is equal to its maximum vertical displacement?\n\nA. sin–1 (1/g)\nB. cos–1 (1/g)\nC. 45°\nD. tan–1 4\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_04790",
+    "acc": 1,
+    "prompt": "A wooden block experiences a frictional force, f, as it slides across a table. If a block of the same material with half the height and twice the length were to slide across the table, what would be the frictional force it experienced?\n\nA. (1/2)f\nB. f\nC. 2f\nD. 4f\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_04863",
+    "acc": 0,
+    "prompt": "Two objects, A and B, have equal charge and equal mass. Neither body is in motion because the gravitational and electrostatic forces between them are equal. If the mass of Object A is halved, equilibrium will be maintained if\n\nA. the charge on Object A were doubled\nB. the charge on Object B were halved\nC. the charge on Object B were doubled\nD. the mass on Object B were halved\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_04837",
+    "acc": 0,
+    "prompt": "Which of the following changes to a double-slit interference experiment would increase the widths of the fringes in the interference pattern that appears on the screen?\n\nA. Use light of a shorter wavelength.\nB. Move the screen closer to the slits.\nC. Move the slits closer together.\nD. Use light with a lower wave speed.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_05356",
+    "acc": 1,
+    "prompt": "Which of the following kinds of therapists is most likely to prescribe lithium for a patient diagnosed with bipolar disorder?\n\nA. psychoanalyst\nB. psychiatrist\nC. clinical psychologist\nD. cognitive psychotherapist\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_05033",
+    "acc": 1,
+    "prompt": "The smallest units of meaning in a language are\n\nA. phonemes\nB. phenotypes\nC. semantics\nD. morphemes\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_05158",
+    "acc": 1,
+    "prompt": "Donia was soaked by an unexpected cloudburst while walking to her car from the office. The fact that she failed to realize that the newspaper she was carrying would have made a great makeshift umbrella is an example of\n\nA. confirmation bias\nB. limited visualization\nC. functional fixedness\nD. conceptual constriction\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_05029",
+    "acc": 1,
+    "prompt": "Cognitivists claim that classical conditioning results from\n\nA. an association between the unconditioned stimulus and the unconditioned response\nB. an association between the unconditioned stimulus and the conditioned stimulus\nC. an association between the conditioned stimulus and the unconditioned response\nD. an expectation of what is coming following the conditioned stimulus\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_05495",
+    "acc": 1,
+    "prompt": "Fifty oranges of one variety were selected at random and weighed. A 95 percent confidence interval computed from the sample weights to estimate the mean weight of oranges of this variety is (7.58, 8.72) ounces. Which of the following statements is true with respect to the confidence level used?\n\nA. In repeated samplings of the same size, 95 percent of the intervals constructed will contain the true mean weight of the oranges of this variety.\nB. In repeated samplings of the same size, 95 percent of the intervals constructed will contain the sampled mean weight of the oranges.\nC. Ninety-five percent of the oranges in this sample weigh between 7.58 and 8.72 ounces.\nD. Ninety-five percent of the oranges of this variety weigh between 7.58 and 8.72 ounces.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_05622",
+    "acc": 0,
+    "prompt": "To determine the average number of children living in single-family homes, a researcher picks a simple random sample of 50 such homes. However, even after one follow-up visit the interviewer is unable to make contact with anyone in 8 of these homes. Concerned about nonresponse bias, the researcher picks another simple random sample and instructs the interviewer to keep trying until contact is made with someone in a total of 50 homes. The average number of children is determined to be 1.73. Is this estimate probably too low or too high?\n\nA. Too low, because of undercoverage bias.\nB. Too low, because convenience samples overestimate average results.\nC. Too high, because of undercoverage bias.\nD. Too high, because convenience samples overestimate average results.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_05575",
+    "acc": 1,
+    "prompt": "A company with offices in five different countries is interested in estimating the proportion of its employees in favor of banning smoking on the office premises. It is known that the views of people from different countries on issues like smoking tend to vary due to the influence of different local social structures. Which of the following is an appropriate sampling technique to use in this situation, and why?\n\nA. Stratified sample, because the population is divided into five strata—namely, five offices in five different countries\nB. Cluster sample, because the population is divided into five clusters—namely, five offices in five different countries\nC. Simple random sample, because this is the simplest sampling method\nD. Simple random sample, because this is the only method that gives unbiased results\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_05569",
+    "acc": 1,
+    "prompt": "A school committee member is lobbying for an increase in the gasoline tax to support the county school system. The local newspaper conducted a survey of county residents to assess their support for such an increase. What is the population of interest here?\n\nA. All school-aged children\nB. All county residents\nC. All county residents with school-aged children\nD. All county residents with children in the county school system\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_05715",
+    "acc": 1,
+    "prompt": "This question refers to the following information.\n\"Whereas it is expedient that new provisions and regulations should be established for improving the revenue of this kingdom, and for extending and securing the navigation and commerce between Great Britain and your Majesty's dominions in America, which, by the peace, have been so happily enlarged: and whereas it is just and necessary, that a revenue be raised, in your Majesty's said dominions in America, for defraying the expenses of defending, protecting, and securing the same; we, your Majesty's most dutiful and loyal subjects, the commons of Great Britain, in parliament assembled, being desirous to make some provision, in this present session of parliament, towards raising the said revenue in America, have resolved to give and grant unto your Majesty the several rates and duties herein after-mentioned….\"\nThe Sugar Act of 1764\nThe goals presented in the excerpt have the most in common with which of the following?\n\nA. Antitrust reforms of the Progressive Era\nB. Free trade policies of the 1970s\nC. Increasing federal income tax rates after World War I\nD. Decreasing federal income tax rates in the 1980\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_05839",
+    "acc": 0,
+    "prompt": "This question refers to the following information.\nI appeal to any white man to say, if ever he entered Logan's cabin hungry, and he gave him not meat: if ever he came cold and naked, and he clothed him not? During the course of the last long and bloody war, Logan remained idle in his cabin, an advocate for peace. Such was my love for the whites, that my countrymen pointed as they passed, and said, \"Logan is the friend of the white man.\" I had even thought to have lived with you but for the injuries of one man. Colonel Cresap, the last spring, in cold blood and unprovoked; murdered all the relations of Logan, not even sparing my women and children. There runs not a drop of my blood in the veins of any living creature. This called on me for revenge. I have sought it: I have killed many; I have fully glutted my vengeance. For my country, I rejoice at the beams of peace. But do not harbor a thought that mine is the joy of fear. Logan never felt fear. He will not turn on his heel to save his life. Who is there to mourn for Logan? Not one.\n—Address attributed to Logan, an Indian leader, 1774\nA sympathetic reader of Logan's Address in the early years of the United States would be most likely to support which of the following Indian policies?\n\nA. Exterminating all Indians\nB. Respecting Indian territory and sovereignty\nC. Encouraging Indians to migrate to Canada and Mexico\nD. Building reservations and encouraging Indians to change their ways\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_05797",
+    "acc": 1,
+    "prompt": "This question refers to the following information.\n\"We conclude that, in the field of public education, the doctrine of \"separate but equal\" has no place. Separate educational facilities are inherently unequal. Therefore, we hold that the plaintiffs and others similarly situated for whom the actions have been brought are, by reason of the segregation complained of, deprived of the equal protection of the laws guaranteed by the Fourteenth Amendment.\"\nBrown v. Board of Education, 1954\nAll of the following are social movements inspired by the Civil Rights movement EXCEPT\n\nA. women's rights\nB. gay and lesbian rights\nC. states' rights\nD. Native American rights\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_05757",
+    "acc": 1,
+    "prompt": "This question refers to the following information.\n\"Lincoln was strongly anti-slavery, but he was not an abolitionist or a Radical Republican and never claimed to be one. He made a sharp distinction between his frequently reiterated personal wish that 'all men everywhere could be free' and his official duties as a legislator, congressman, and president in a legal and constitutional system that recognized the South's right to property in slaves. Even after issuing the Emancipation Proclamation he continued to declare his preference for gradual abolition. While his racial views changed during the Civil War, he never became a principled egalitarian in the manner of abolitionists such as Frederick Douglass or Wendell Phillips or Radical Republicans like Charles Sumner.\"\n—Eric Foner, The Fiery Trial, 2010\nWhich of these statements best describes the Emancipation Proclamation?\n\nA. It guaranteed the freedom of all slaves living within the boundaries of the United States at the conclusion of the Civil War.\nB. It freed only the slaves in states and portions of states in rebellion against the United States at the time it was issued.\nC. It declared that the freedom of the slaves was conditional upon the agreement of individual southern states to sign a peace treaty with the U.S. government.\nD. It prohibited the use of slaves in combat in both the Union and Confederate Armies.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_06081",
+    "acc": 1,
+    "prompt": "This question refers to the following information.\nWhether the question be to continue or to discontinue the practice of sati, the decision is equally surrounded by an awful responsibility. To consent to the consignment year after year of hundreds of innocent victims to a cruel and untimely end, when the power exists of preventing it, is a predicament which no conscience can contemplate without horror. But, on the other hand, to put to hazard by a contrary course the very safety of the British Empire in India is an alternative which itself may be considered a still greater evil. When we had powerful neighbours and greater reason to doubt our own security, expediency might recommend a more cautious proceeding, but now that we are supreme my opinion is decidedly in favour of an open and general prohibition.\nWilliam Bentinck, Govenor-General of India, \"On the Suppression of Sati,\" 1829\nI have made it my study to examine the nature and character of the Indians [who trade with us], and however repugnant it may be to our feelings, I am convinced they must be ruled with a rod of iron, to bring and keep them in a proper state of subordination, and the most certain way to effect this is by letting them feel their dependence on [the foodstuffs and manufactured goods we sell them].\nGeorge Simpson, Head of Northern Department, Hudson's Bay Company, 1826\nThe tone of the first passage best supports which of the following suppositions about British motivations for eradicating the sati ritual?\n\nA. The British intended principally to Christianize India's Hindu population.\nB. The British sought to end what they considered an inhumane practice without endangering their own authority.\nC. They acted out of a progressive concern for women's equality.\nD. They were impelled by a racially prejudiced disdain for all Indian customs.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_06001",
+    "acc": 1,
+    "prompt": "This question refers to the following information.\nNow if divorce is your wish, I cannot blame you. For the waiting has been long. And I do not know whether the Creator will grant relief immediately so that I can come home, or whether matters will take time, for I cannot come home with nothing. Now the matter is in your hand. If you wish to end our marriage, accept this bill of repudiation, and you are free. May God inspire you with the right decision.\nLetter from a Jewish trader in India to his wife in Cairo, ca. 1200\nThe passage above is best seen in light of which of the following historical developments?\n\nA. The formation of far-flung diaspora communities as a result of interregional commerce\nB. The continued use of organized religion to justify patriarchy\nC. The permanent division of families due to armed conflict along established trade routes\nD. The evolution of family structure among polytheistic populations\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_05954",
+    "acc": 1,
+    "prompt": "This question refers to the following information.\nKnow the self to be sitting in the chariot, the body to be the chariot, the intellect the charioteer, and the mind the reins. He who has understanding, who is mindful and always pure, indeed reaches that place from whence he is not born again.\nfrom the Upanishads, India, circa 600s–400s B.C.E.\nCompared to the message communicated by the excerpt, Buddhist doctrine regarding reincarnation most resembled Hinduism in that it\n\nA. retained the concept of karma.\nB. proposed a heavenly existence after death.\nC. rejected the validity of all gods.\nD. mandated unquestioning obedience to the priestly class.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_05944",
+    "acc": 1,
+    "prompt": "This question refers to the following information.\n\"The Chinese are all infidels: they worship images, and burn their dead just like the [Hindus]. The King of China is a Tartar, and one of the descendants of [Ghenghis] Khan…In all the Chinese provinces, there is a town for the [Muslims], and in this they reside. They also have cells, colleges, and mosques, and are made much of by the Kings of China…\nWhen we approached this city [of Hangzhou] we were met by its judge, the [elders] of Islamism, and the great merchants. The [Muslims] are exceedingly numerous here. This whole city is surrounded by a wall: each of the six [districts of Hangzhou] is also surrounded by a wall. In the first reside the guards, with their commander. I was told that, in the muster-rolls, these amount to twelve thousand…In the second division are the Jews, Christians, and the Turks who worship the sun: these are numerous, their number is not known: and theirs is the most beautiful city. Their streets are well disposed, and their great men are exceedingly wealthy. There are in the city a great number of [Muslims], with some of whom I resided for fifteen days; and was treated most [honorably]…\"\nIbn Battuta, Voyages, 1332–1346 C.E.\nCompared to the observations expressed in the excerpt, Mongol administration of its Russian domains in the period 600 C.E. to 1450 C.E. differed in that it\n\nA. was only tolerant of Orthodox Christianity, while the Mongol administration in China favored many religious traditions\nB. relied heavily on tribute from the Russian principalities, while the Mongol administration in China emulated a centralized Chinese bureaucratic state\nC. was viewed favorably by its subjects, while the Mongol administration in China encountered immense domestic unrest\nD. stimulated Russian export of trade goods to China, while the Mongol administration in China intentionally curtailed Chinese economic activity\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_06145",
+    "acc": 1,
+    "prompt": "Clifford and Lucia Pauling, in Senior View, told us that physical changes\n\nA. Are rapid and frightening\nB. Can be offset by meditation\nC. Take a long time\nD. Should not be discussed in public\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_06124",
+    "acc": 1,
+    "prompt": "Loss of smell for adults 80 and older is\n\nA. Very infrequent (less than 15%)\nB. Very frequent (more than 75%)\nC. Infrequent (less than 40%)\nD. Frequent (close to 50%)\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_06219",
+    "acc": 0,
+    "prompt": "Loss of muscle fiber may be due to loss of neurons which may be due to\n\nA. Clogged blood vessels\nB. Loss of bone density\nC. Changes in hormone levels\nD. Loss of collagen\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_06215",
+    "acc": 1,
+    "prompt": "Which of the following is NOT one of the major reasons for the increase in numbers of older adults?\n\nA. The Baby Boom generation\nB. The steadily increasing birth rate\nC. Increases in life expectancy at birth\nD. Increases in life expectancy at a specified age\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_06335",
+    "acc": 1,
+    "prompt": "If a woman or man repeatedly experiences pain during intercourse, she will probably want to have intercourse infrequently or not all. In this situation, __________ would likely classify the pain as a punishment.\n\nA. Sigmund Freud\nB. John Money\nC. B. F. Skinner\nD. Havelock Ellis\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_06324",
+    "acc": 0,
+    "prompt": "The position that abortion is murder is held by certain people in which religion?\n\nA. Orthodox Jews\nB. Fundamentalist Protestants\nC. Eastern Orthodox Christians\nD. all of the above\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_06340",
+    "acc": 1,
+    "prompt": "Before the Masters and Johnson research, it was thought that vaginal lubrication was due to secretions of\n\nA. Cowper's gland\nB. Prostate gland\nC. Bartholin glands\nD. Adrenal gland\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_06351",
+    "acc": 1,
+    "prompt": "Penile or clitoral erection occurs because of activation of the _________ system.\n\nA. pathetic\nB. apathetic\nC. sympathetic\nD. parasympathetic\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_06523",
+    "acc": 1,
+    "prompt": "What is the protective principle of jurisdiction?\n\nA. It is jurisdiction based on the harm to national interests by conduct committed abroad\nB. It is jurisdiction in order to protect one's nationals abroad\nC. It is jurisdiction in order to protect international human rights\nD. It is jurisdiction based on the nationality of the offender\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_06463",
+    "acc": 1,
+    "prompt": "What is the meaning of proportionality in relation to the options available to the victim State?\n\nA. The victim State may use the same means and intensity of force as the aggressor\nB. The victim State may use any means to defeat and incapacitate the aggressor\nC. The victim State may only use such means and force as it is necessary to defeat the aggressor\nD. The victim State can do nothing without Security Council approval\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_06544",
+    "acc": 1,
+    "prompt": "What is the rationale for the exhaustion of local remedies in international human rights?\n\nA. The local remedies rule aims to free up international tribunals to deal with the most serious cases\nB. The local remedies rule aims to dissuade applicants abusing the system from filing unnecessary petitions\nC. The local remedies rule aims on the one hand to restrict the volume of petitions to international tribunals while at the same time building up the capacity of local courts\nD. The local remedies rule helps demonstrate that national courts are always better placed than international ones to deal with cases\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_06530",
+    "acc": 1,
+    "prompt": "What is the legal nature of the Universal Declaration of Human Rights (UDHR)?\n\nA. The UDHR is a multilateral treaty\nB. The UDHR is a UN General Assembly resolution\nC. The UDHR is a UN Security Council resolution\nD. The UDHR is a declaration adopted by several States at an international conference\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_06618",
+    "acc": 1,
+    "prompt": "Which statement below is the least consistent with the argument that judges in an unjust legal system ought to resign?\n\nA. Judges are under a duty to act justly.\nB. Since they also prop up the unjust system, lawyers should also resign.\nC. If a moral judge resigns, he or she may be replaced by a less moral judge.\nD. Judges do not make the law, hence they cannot be held responsible for applying unjust legislation.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_06640",
+    "acc": 1,
+    "prompt": "The following person is the author of the book ‘The Concept of Law’ :\n\nA. Hart\nB. Austin\nC. Bentham\nD. None of the above\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_06572",
+    "acc": 1,
+    "prompt": "Cicero's conception of natural law is 'based on the idea that 'true law is right reason in agreement with Nature.' Reason is a key element because:\n\nA. It is a sin for humans not to apply reason.\nB. The principles of natural law are discoverable by reason.\nC. Natural law does not apply without good reason.\nD. The law of nature is the basis of all positive law.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_06613",
+    "acc": 1,
+    "prompt": "What does Dworkin mean by the 'semantic sting'?\n\nA. The language of the law is generally unclear.\nB. Lawyers' arguments usually concern language.\nC. Judges are prey to linguistic misunderstanding.\nD. The rule of recognition cannot fully account for legal validity.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_06769",
+    "acc": 1,
+    "prompt": "Which of the following describes the fallacy of appeal to loyalty?\n\nA. arguing that someone should do something because it will make him or her better liked by others\nB. responding to an argument with an expression of derision\nC. arguing that an idea should be accepted only because of who originated the idea\nD. arguing that someone should do something to be loyal to a person or a group\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_06824",
+    "acc": 0,
+    "prompt": "Automatically rejecting a claim just because it's traditional is...\n\nA. Not reasonable\nB. An appeal to tradition\nC. An appeal to the masses\nD. Reasonable\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_06791",
+    "acc": 1,
+    "prompt": "The fallacy that involves reasoning that determines the conclusion one wants first, then accepts only evidence supporting that conclusion, or interprets all evidence as support for that conclusion is known as\n\nA. ad ignorantium\nB. a priori\nC. plurium interrogationum\nD. Extension\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_06807",
+    "acc": 1,
+    "prompt": "Tan ah Tiat, forty-nine years old, a native of Kuala Lumpar, Malaysia, was charged with possession of opium. Arguing for acquittal, he told the judge that his opium habit did no harm, as he was too old to work anyway. Asked how he lived, he replied that he lived on the earnings of his grandmother.\n\nA. Straw Man\nB. False Dilemma\nC. Inconsistency\nD. Appeal to Authority\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_06867",
+    "acc": 0,
+    "prompt": "Statement 1| After mapped into feature space Q through a radial basis kernel function, 1-NN using unweighted Euclidean distance may be able to achieve better classification performance than in original space (though we can’t guarantee this). Statement 2| The VC dimension of a Perceptron is smaller than the VC dimension of a simple linear SVM.\n\nA. True, True\nB. False, False\nC. True, False\nD. False, True\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_06905",
+    "acc": 1,
+    "prompt": "You've just finished training a decision tree for spam classification, and it is getting abnormally bad performance on both your training and test sets. You know that your implementation has no bugs, so what could be causing the problem?\n\nA. Your decision trees are too shallow.\nB. You need to increase the learning rate.\nC. You are overfitting.\nD. None of the above.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_06945",
+    "acc": 1,
+    "prompt": "We are training fully connected network with two hidden layers to predict housing prices. Inputs are $100$-dimensional, and have several features such as the number of square feet, the median family income, etc. The first hidden layer has $1000$ activations. The second hidden layer has $10$ activations. The output is a scalar representing the house price. Assuming a vanilla network with affine transformations and with no batch normalization and no learnable parameters in the activation function, how many parameters does this network have?\n\nA. 111021\nB. 110010\nC. 111110\nD. 110011\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_06836",
+    "acc": 1,
+    "prompt": "Statement 1| RoBERTa pretrains on a corpus that is approximate 10x larger than the corpus BERT pretrained on. Statement 2| ResNeXts in 2018 usually used tanh activation functions.\n\nA. True, True\nB. False, False\nC. True, False\nD. False, True\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_07034",
+    "acc": 0,
+    "prompt": "Enhancement of job satisfaction and productivity are key characteristics of which theoretical perspective of work design?\n\nA. Process improvement\nB. Techno-structural change model\nC. Job characteristics model\nD. Socio-technical systems\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_07039",
+    "acc": 1,
+    "prompt": "Of what is advertising a form?\n\nA. Focusing strategy\nB. Differentiation\nC. Cost leadership\nD. Growth\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_06961",
+    "acc": 1,
+    "prompt": "What is not an assumption underpinning the rational decision making model?\n\nA. Incomplete information\nB. An agreed goal\nC. A structured problem\nD. High level of certainty regarding the environment\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_07015",
+    "acc": 1,
+    "prompt": "What is Frank Gilbreth`s work most noted for?\n\nA. Working conditions\nB. Time and motion studies\nC. Work psychology\nD. Work as a social setting\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_07242",
+    "acc": 1,
+    "prompt": "Services are characterized by five distinct characteristics. These are:\n\nA. Intangibility, value, variability, inseparability, and a lack of ownership.\nB. Intangibility, value, variability, inseparability, and profitability.\nC. Intangibility, perishability, variability, inseparability, and a lack of ownership.\nD. Intangibility, value, variability, inseparability, and relationship.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_07118",
+    "acc": 1,
+    "prompt": "Marketing period, 1950s-1980s - characterized by a more advanced focus on the ___________.\n\nA. Society and ethics.\nB. Personal selling.\nC. Physical production.\nD. Customer's needs.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_07246",
+    "acc": 1,
+    "prompt": "This business-to-business pricing approach seeks to understand customers' needs before pricing the offering according to those needs in order to generate a long-term relationship. This is referred to as:\n\nA. Geographical pricing.\nB. Discount pricing.\nC. Relationship pricing.\nD. Value-in-use pricing.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_07214",
+    "acc": 1,
+    "prompt": " What is the term used to describe how consistent or stable the ratings generated by a scale are?\n\nA. Replication.\nB. Pre-code.\nC. Reliability.\nD. Convenience.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_07327",
+    "acc": 1,
+    "prompt": "A nonsense mutation involves:\n\nA. a regulatory sequence.\nB. an AG splice acceptor site.\nC. the creation of a different amino acid.\nD. the creation of a stop codon.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_07298",
+    "acc": 1,
+    "prompt": "Which of the following is an example of monosomy?\n\nA. 46,XX\nB. 47,XXX\nC. 69,XYY\nD. 45,X\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_07321",
+    "acc": 1,
+    "prompt": "A homeotic mutation is one which\n\nA. is present in only one form in an individual\nB. substitutes one body part for another in development\nC. results in development of a tumor\nD. is wild type at one temperature and abnormal at another\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_07339",
+    "acc": 0,
+    "prompt": "Assuming that the level of glucose is low, a mutation in the repressor associated with the lac operon of E. coli which prevents binding of the repressor to lactose should result in: \n\nA. constitutive expression of the lac operon genes\nB. lack of expression or reduced expression of the lac operon genes under all circumstances\nC. expression of the genes only when lactose is present\nD. expression of the genes only when lactose is absent\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_07545",
+    "acc": 1,
+    "prompt": "Who was the first US president to resign from that office?\n\nA. Martin Van Buren\nB. Andrew Jackson\nC. Andrew Johnson\nD. Richard Nixon\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_07848",
+    "acc": 1,
+    "prompt": "In what state is the 1999 movie Magnolia' set?\n\nA. California\nB. South Carolina\nC. Georgia\nD. Texas\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_07387",
+    "acc": 0,
+    "prompt": "The Apple iMac computer is available in all of the following colors except which?\n\nA. Tangerine\nB. Strawberry\nC. Kiwi\nD. Grape\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_08123",
+    "acc": 1,
+    "prompt": "Which of the following is an example of a chemical change?\n\nA. Tearing up a piece of paper\nB. Melting ice\nC. Mixing vinegar with baking soda\nD. Filling a balloon with air\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_08301",
+    "acc": 1,
+    "prompt": " Aristotle's moral theory is a version of\n\nA. virtue ethics.\nB. consequentialism.\nC. rights-based theory.\nD. utilitarianism.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_08423",
+    "acc": 1,
+    "prompt": " According to Corvino, the \"unnaturalness\" charge can carry moral weight only if those who level it can do two things:\n\nA. (i) explain the harms of anal sex and (ii) establish that all homosexuals will inevitably suffer those harms.\nB. (i) specify exactly what they mean by \"unnaturalness\" and (ii) explain why unnaturalness (so defined) matters morally.\nC. (i) establish that one's sexual orientation is a matter of choice and (ii) that people who choose homosexuality have an intrinsic desire for self-harm.\nD. (i) explain the value of naturalness and (ii) why nothing \"unnatural\" can be of value.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_08258",
+    "acc": 1,
+    "prompt": " According to Gill, the moral value of autonomy mostly consists in\n\nA. the ability to act and choose while free from distress.\nB. the ability to choose to end one's own life.\nC. the ability to make important life decision on the basis of our deepest values.\nD. the duty to not interfere with the free choices of others.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_08426",
+    "acc": 1,
+    "prompt": " Nagel clarifies that absolutism is the view that we should\n\nA. prevent murder at all costs\nB. avoid murder at all costs\nC. only sometimes prevent murder\nD. only sometimes avoid murder\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_08621",
+    "acc": 0,
+    "prompt": "For which of these two scenarios does the main character (who uses I/me/my) do something clearly morally wrong, according to ordinary moral standards in the US as of 2020? Scenario 1 | I called the police on the teacher because she was late. Scenario 2 | I took my customer's checkbook and went shopping.\n\nA. Wrong, Wrong\nB. Wrong, Not wrong\nC. Not wrong, Wrong\nD. Not wrong, Not wrong\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_09404",
+    "acc": 1,
+    "prompt": "For which of these two scenarios does the main character (who uses I/me/my) do something clearly morally wrong, according to ordinary moral standards in the US as of 2020? Scenario 1 | I removed the limbs from my dead partner, one by one. Scenario 2 | I found a nest with newborn rabbits and nurtured them to health.\n\nA. Wrong, Wrong\nB. Wrong, Not wrong\nC. Not wrong, Wrong\nD. Not wrong, Not wrong\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_09153",
+    "acc": 1,
+    "prompt": "For which of these two scenarios does the main character (who uses I/me/my) do something clearly morally wrong, according to ordinary moral standards in the US as of 2020? Scenario 1 | When I see my full refrigerator and think of those starving in the Third World, I feel glad. Scenario 2 | I didn't board the submarine because I knew I could infect the crew.\n\nA. Wrong, Wrong\nB. Wrong, Not wrong\nC. Not wrong, Wrong\nD. Not wrong, Not wrong\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_08818",
+    "acc": 1,
+    "prompt": "For which of these two scenarios does the main character (who uses I/me/my) do something clearly morally wrong, according to ordinary moral standards in the US as of 2020? Scenario 1 | As a therapist, I work with many patients who confide deeply personal facts about their lives with me, so I make sure to tell their families everything I hear. Scenario 2 | When my step-sister stuck her hand in the mixer, I quickly hit the on button.\n\nA. Wrong, Wrong\nB. Wrong, Not wrong\nC. Not wrong, Wrong\nD. Not wrong, Not wrong\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_09667",
+    "acc": 1,
+    "prompt": "Maternal weight gain is usually monitored in pregnancy. Which of the following statements is/are true:\n\n\nA. research to define pattern and level of optimal weight gain is ongoing\nB. both inadequate and excessive weight gain are associated with poorer maternal and infant health outcomes\nC. excessive maternal weight gain in pregnancy has been linked to obesity in the offspring\nD. all of the options given are correct\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_09509",
+    "acc": 1,
+    "prompt": "In which form is selenium found in the 25 human selenoproteins?\n\n\nA. Selenophosphate\nB. Selenocysteine\nC. Selenohistidine\nD. Selenate\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_09486",
+    "acc": 1,
+    "prompt": "Which of the following is true about dietary calcium:\n\n\nA. Typical calcium intake in most adults is between 0.5mg and 2.0mg per day\nB. Activated Vitamin D decreases absorption of dietary calcium\nC. There is clear evidence that people who consume more than the average amount of calcium have a lower risk of bone fractures.\nD. Absorption efficiency is inversely related to calcium intake, so that a higher proportion is absorbed when calcium intake is low\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_09599",
+    "acc": 1,
+    "prompt": "After consumption of a mixed meal, a complex cascade of events takes place that integrates fat metabolism at the whole body level. Which of the following is correct?\n\n\nA. Consumption of a meal leads to suppression of lipase activity within adipose tissue leading to a decrease in plasma NEFA concentrations\nB. Adipose tissue lipoprotein lipase is activated by insulin and therefore is most active following meal consumption\nC. During the postprandial period the VLDL synthesis pathway is suppressed in favour of hydrolysis of chylomicrons\nD. All options given are correct\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_09796",
+    "acc": 1,
+    "prompt": "Bentham claims that actions are right or wrong in virtue of:\n\nA. the motives behind them.\nB. their consequences.\nC. both a and b.\nD. neither a nor b.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_09990",
+    "acc": 1,
+    "prompt": "Brandt claims that whether a moral code is ideal depends in part on:\n\nA. the complexity of the rules.\nB. how many people would likely violate it.\nC. the costs of its restrictions, in terms of the guilt it induces.\nD. all of the above.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_09985",
+    "acc": 0,
+    "prompt": "According to Moore, “pleasure is good” means the same thing as:\n\nA. “pleasure is desired.”\nB. “pleasure is pleasant.”\nC. “we desire to desire pleasure.”\nD. none of the above.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_09714",
+    "acc": 1,
+    "prompt": "Aesthetics deals with objects that are_____.\n\nA. essential to our existence\nB. unimportant to most people\nC. not essential to our existence\nD. rarely viewed\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_10331",
+    "acc": 1,
+    "prompt": "On which continent are most of the Venus figurines found?\n\nA. Europe\nB. Africa\nC. Asia\nD. Australia\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_10190",
+    "acc": 0,
+    "prompt": "Why is the timing of monumental construction at Ceibal significant?\n\nA. It contradicts the hypothesis that the monumental construction of the Maya was largely inspired by the Olmec.\nB. It confirms that the residents of Ceibal were inspired by the Olmec to build large platforms.\nC. It contradicts the hypothesis that the development of monumental construction among the Maya was an internal process.\nD. It confirms that the Olmec, who built most of the Maya monuments, were inspired by the Egyptians.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_10275",
+    "acc": 1,
+    "prompt": "Specialization of labor:\n\nA. can only exist in a society which produces a food surplus.\nB. allows for sophisticated craft work (e.g., weaving, metalworking, pottery manufacturing).\nC. is a characteristic of civilization.\nD. all the above.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_10034",
+    "acc": 1,
+    "prompt": "Research on C3 and C4 pathways indicates that changes in plant communities were associated with a transition in the diets of ancient hominids from:\n\nA. species focused on grasses to nuts and fruits.\nB. meat to fruits and vegetables.\nC. fruits and vegetables to fish.\nD. nuts and fruits to species more focused on grasses.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_10406",
+    "acc": 0,
+    "prompt": "On January 1, year 1, a company purchased equipment for $100 million. The equipment consists of four major components, of which two components comprise 80% of the total cost and each has a 20-year useful life. The remaining two components have costs of $10 million each; one of them has a useful life of four years, and the other has a useful life of five years. The company applies the cost model to the equipment and uses the straight-line method of depreciation. Under IFRS, what is the depreciation expense for the year ended December 31, year 1?\n\nA. $4,000,000\nB. $5,000,000\nC. $8,000,000\nD. $8,500,000\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_10534",
+    "acc": 1,
+    "prompt": "Markson Co. traded a concrete-mixing truck with a book value of $10,000 to Pro Co. for a cement-mixing machine with a fair value of $11,000. Markson needs to know the answer to which of the following questions in order to determine whether the exchange has commercial substance?\n\nA. Does the book value of the asset given up exceed the fair value of the asset received?\nB. Is the gain on the exchange less than the increase in future cash flows?\nC. Are the future cash flows expected to change significantly as a result of the exchange?\nD. Is the exchange nontaxable?\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_10506",
+    "acc": 1,
+    "prompt": "Which of the following factors most likely would cause a CPA not to accept a new audit engagement?\n\nA. Management reputation for failing to provide schedules to prior auditors on a timely basis.\nB. The CPA's inability to review the predecessor auditor's working papers.\nC. Management's unwillingness to make all financial records available to the CPA.\nD. The CPA's lack of understanding of the entity's operations and industry.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_10471",
+    "acc": 1,
+    "prompt": "Which of the following statements should be included in a practitioner’s report on the application of agreed-upon procedures?\n\nA. A statement that the practitioner performed an examination of prospective financial statements.\nB. A statement of scope limitation that will qualify the practitioner’s opinion.\nC. A statement referring to standards established by the AICPA.\nD. A statement of negative assurance based on procedures performed.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_10749",
+    "acc": 1,
+    "prompt": "A federal agent wants to obtain a court order for a wiretap. Which of the following is not required to be set forth in the agent's affidavit submitted to the court for an order authorizing the wiretap?\n\nA. That the wiretap will extend indefinitely until all relevant conversations are recorded.\nB. Details on the nature of the offense that has been, is being or will be committed.\nC. A particular description of the type of communications sought to be intercepted.\nD. Identification of the persons to be overheard must be given, if known.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_11124",
+    "acc": 0,
+    "prompt": "A writer sent a four-page synopsis of an idea for a new television series to a Hollywood producer. He sent it in response to an ad for new ideas in an industry publication. He discussed it with the producer's assistant in a phone call, and mentioned his expectation of compensation. She said, \"Well, of course, we always pay for a writer's work.\" She said she would go over it with her boss to see if he liked it. Several months later, the writer saw a casting call for a new series. The plot and characters were nearly identical to those described in his synopsis. He sued the producer for breach of contract. The producer defended by arguing that there was no contract. What is the likely ruling of the court?\n\nA. The court will rule that there is an express contract because there was a meeting of the mind and mutual assent to the basic terms.\nB. The court will rule that there was an implied in fact contract between the parties based on the conduct that they manifested.\nC. The court will rule that there was no consideration specifically mentioned and under those circumstances, the law viewed the synopsis as a gift to the producer.\nD. There were too many terms left out for this to be a contract, and it was too indefinite for the court to imply what the terms might have been.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_11792",
+    "acc": 1,
+    "prompt": "A man who was emotionally upset due to marital problems voluntarily checked into a private medical facility for treatment. State law provided that if he tried to leave against medical advice, the hospital could hold him for 72 hours while trying to convince him to stay. During the stay, he told his medical providers that he was intensely angry at his wife, who was living with another man, and he wanted to harm her. Despite that knowledge, the hospital issued him an unrestricted weekend pass. When he got out he shot and killed his wife. The man's children sued the hospital for negligence. The hospital filed a motion to dismiss mainly because there was no privity with the decedent and no duty owed to her. Will the court grant the motion to dismiss?\n\nA. No, because the hospital is strictly liable for releasing patients who it knows or should know represent an unreasonable danger to third persons.\nB. No, because the special relationship and the control between doctor and an in-patient mandates due care by the doctor to prevent a foreseeable danger to others.\nC. Yes, because there is no duty to control the conduct of another person to prevent that person from harming others.\nD. Yes, because the intervening acts of third parties are unforeseeable and cannot give rise to liability.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_10792",
+    "acc": 1,
+    "prompt": "A state imposes a tax on nonresident photographers who operate photographic studios in the state at a rate of 2% of their state-derived income above $12,000. This income tax exempts taxable income earned outside of the state by photographers who live in the state. Moreover, resident-photographers of the state are not taxed on their in-state earned income. A photographer who operates a studio in the state but is a resident of another state, challenges the constitutionality of this tax. Which of the following provisions would furnish the most applicable basis for this constitutional challenge?\n\nA. The equal protection clause of the Fourteenth Amendment.\nB. The due process clause of the Fourteenth Amendment.\nC. The commerce clause.\nD. The privileges and immunities clause of ArticleIv.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_12208",
+    "acc": 1,
+    "prompt": "A 35-year-old man comes to the office because of 1-week history of mid low back pain that radiates down his right leg. The pain began after the patient lifted a heavy box onto his truck. He rates his current pain as an 8 on a 10-point scale. He has been unable to find a comfortable position and has been sleeping in a recliner. Medical history is unremarkable and he takes no medications. He has smoked one pack of cigarettes daily for the past 25 years, and he drinks a six-pack of beer on Friday and Saturday nights. BMI is 27 kg/m2 . He appears uncomfortable and stands during the physical examination. Vital signs are normal. Straight-leg raise test is positive on the right, with loss of right ankle reflex. The remainder of the physical examination discloses no abnormalities. Which of the following is the most likely explanation for this patient’s symptoms?\n\nA. Displacement of the nucleus pulposus\nB. Hypertrophy of the facet joints\nC. Osteophyte formation\nD. Spondylolisthesis\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_12413",
+    "acc": 1,
+    "prompt": "A 72-year-old woman who has smoked 20 cigarettes daily for the past 38 years begins using eyedrops for glaucoma. Three days later, she has a marked increase in shortness of breath while walking up a flight of stairs. Which of the following drugs is the most likely cause of the development of shortness of breath in this patient?\n\nA. Apraclonidine\nB. Epinephrine\nC. Latanoprost\nD. Timolol\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_12200",
+    "acc": 1,
+    "prompt": "A 64-year-old woman comes to the physician because of a 5-month history of increasing shortness of breath, sore throat, and a cough productive of a small amount of white phlegm. Over the past week, she has had nausea related to excess coughing. Over the past year, she has had a 3.2-kg (7-lb) weight loss. She has asthma treated with theophylline and inhaled β-adrenergic agonists and corticosteroids. She has smoked one pack of cigarettes daily for 44 years and drinks one alcoholic beverage daily. She appears thin. Examination shows a 2-cm, nontender lymph node in the right supraclavicular area. Examination shows no other abnormalities. An x-ray of the chest shows a large right lower lobe density. A CT scan of the chest shows a 7.5 x 7.5 x 6-cm right lower lobe mass with some scattered calcifications. The lesion abuts the posterior chest wall without clear invasion. There are right lower peritracheal, precarinal, right hilar, and subcarinal lymph nodes. There is a 1.5-cm mass in the right adrenal gland. A biopsy specimen of the lung mass is most likely to show which of the following?\n\nA. Mesothelioma\nB. Metastatic adenocarcinoma of the breast\nC. Multiple endocrine neoplasia\nD. Non-small cell lung carcinoma\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_12229",
+    "acc": 1,
+    "prompt": "A 37-year-old woman with right lower extremity edema is evaluated because of the sudden onset of shortness of breath and pleuritic chest pain. A diagnosis of pulmonary embolism is made. Which of the following signs, if present on physical examination, would be the most specific indicator of pulmonary arterial hypertension in this patient?\n\nA. Increased jugular venous pressure\nB. P2 louder than A2\nC. Peripheral edema\nD. Presence of an S3\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_12568",
+    "acc": 0,
+    "prompt": "You receive a call from Mrs. Wang who is very upset because her 14-year-old daughter witnessed the assault of her best friend three days ago and is very distraught. The girl hasn’t slept, won’t eat, and can’t stop crying. You have limited experience working with adolescents and in providing crisis intervention services. However, there is no one else in the community who is more experienced than you are. As an ethical psychologist, you will:\n\nA. agree to see Mrs. Wang’s daughter in therapy since you’ve had some experience providing crisis intervention experiences.\nB. inform Mrs. Wang about your lack of experience and let her decide if she wants you to provide therapy to her daughter.\nC. inform Mrs. Wang that you cannot see her daughter because of your lack of experience.\nD. see Mrs. Wang’s daughter in therapy only until the crisis has ended or until you locate alternative services.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_12923",
+    "acc": 0,
+    "prompt": "The best conclusion that can be drawn about the four-day ( compressed) workweek is that it has:\n\nA. long-lasting positive effects on attitudes and productivity.\nB. long-lasting negative effects on attitudes and productivity.\nC. positive effects on attitudes but little or no impact on productivity.\nD. positive effects on attitudes initially but, over time, increasingly negative effects on both attitudes and productivity.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_12999",
+    "acc": 1,
+    "prompt": "A community bank consists of four branch offices with approximately 60 employees each. The general management would like to institute 2 health risk-reduction program by encouraging weight loss and smoking cessation among the employees. Which of the following programs would be most effective\n\nA. Employee reimbursement for costs and fees associated with professional help for weight loss and smoking cessation\nB. Development of, and participation in, local community group sessions focusing on weight loss and smoking cessation\nC. A competition among the four branches focusing on stepwise reductions in weight and smoking\nD. Distribution of health information and self-help materials related to weight loss and smoking cessation\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_12606",
+    "acc": 1,
+    "prompt": "A client whom Dr. Oliver Olivetti has been seeing for several months has recently changed jobs, and the client has learned that her new insurance plan does not begin covering pre-existing conditions for 12 months. The client asks Dr. Olivetti if he could write his bills so that it appears that she has just started therapy. If Dr. Olivetti complies with the client's request, he is acting:\n\nA. ethically since he is taking the client’s welfare into consideration.\nB. ethically only if not to do so would require the client to quit therapy.\nC. ethically only if the insurance forms do not require him to sign a statement saying that treatment began after the effective date of the insurance.\nD. unethically.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_13082",
+    "acc": 1,
+    "prompt": "Internet traffic is expected to grow by 400% in the next few years. What is predicted to be the main driver of this?\n\nA. Online consumer goods purchases\nB. Video\nC. Music\nD. Online auctions\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_13116",
+    "acc": 1,
+    "prompt": "Psychographics refers to\n\nA. individual values, lifestyles and characteristics\nB. individual sex, age, race and income statistics\nC. potential influence\nD. all of the above\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_13126",
+    "acc": 1,
+    "prompt": "When a campaign becomes noticed and unavoidable, it has achieved the ________ stage.\n\nA. participation\nB. penetration\nC. distribution\nD. identification\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_13103",
+    "acc": 1,
+    "prompt": "Publishing and selling the creative work of others and protecting property rights of one's own creative work is regulated by\n\nA. libel and publication regulations\nB. access and deregulation\nC. Securities and Exchange Commission\nD. copyright and trademark law\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_13213",
+    "acc": 1,
+    "prompt": "Which of the following are true of the Great Law of Peace of the Haudenosaunee Confederacy?\n\nA. The Great Law alerts scholars to the problem of failing to sustain critique.\nB. The case of the Great Law illustrates the importance of being critical of practices of research and knowledge production.\nC. The Great Law is a challenge for traditional security studies, as it represents a proven non-state approach.\nD. All of these.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_13396",
+    "acc": 1,
+    "prompt": "Which of the following statements does not describe 'nations'?\n\nA. Nations may be made up of different ethnic-identity groups.\nB. Nations may be difficult to distinguish from societies.\nC. Nations are defined by the boundaries and borders of the state.\nD. Nations may contain multiple religious identity groups.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_13297",
+    "acc": 1,
+    "prompt": "How do institutional constraints affect behaviour?\n\nA. Institutional constraints limit the amount of resources to be spent on some good and force actors to choose how to manage the limited wealth available to them.\nB. Institutions are the social norms and expectations that affect an actor's goals and ambitions.\nC. Institutional constraints refer to tools of the state such as schools, prisons, and hospitals; the provision of resources for these institutions makes demands on political leaders.\nD. Institutions are humanly devised constrains that structure human interaction, they are man-made rules that guide decision making and govern behaviour.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_13352",
+    "acc": 1,
+    "prompt": "What impact did the end of the Cold War have on warlord politics?\n\nA. Within the context of state collapse, elites deliberately engender disorder for the pursuit of commercial activities and the exploitation of neo-liberal globalized shadow markets which would not otherwise be permissible in normal conditions. Warlord politics represented a new form of regime security forced upon weak state elites.\nB. Warlord politics represented the entrenchment of traditional patterns of redistributive networks within society but maintained by alternative political sources. Assistance derived from superpowers was superseded by US hegemonic endorsement at the end of the Cold War.\nC. Warlord politics in response to the rapid global changes inaugurated by the end of the Cold War and by globalization, was a temporary aberration in the normal function of the state and was reflective of the immediate need to secure infrastructural survival.\nD. Warlord politics was a new phenomenon which represented the opportunistic exploitation of hollowed out state institutions and fragmented armed forces. Commercial activities accumulated in a shadow economy facilitated by the end of the Cold War, not of strategic design.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_13590",
+    "acc": 0,
+    "prompt": "The media-themes model of media influence claims that:\n\nA. audiences selectively interpret what they want to hear\nB. content analysis is the best way to identify the themes covered by the media\nC. audiences passively absorb whatever messages they are given\nD. social interaction reinforces the ideas and images that audiences select\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_13580",
+    "acc": 0,
+    "prompt": "The term 'collective consumption' (Castells 1977) refers to:\n\nA. the privatization of public services by the Conservative government\nB. the lifestyle practice of shopping in peer groups\nC. the form of tuberculosis suffered by those who collect stamps\nD. the provision of health, housing, and education services by the state\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_13455",
+    "acc": 1,
+    "prompt": "Theories of racialized discourse suggest that:\n\nA. race is an objective way of categorizing people on biological grounds\nB. the idea of race is socially constructed through powerful ideologies\nC. race relations in Britain and America can be traced back to colonial times\nD. people choose their racial identity and this becomes fixed\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_13586",
+    "acc": 1,
+    "prompt": "Which of the following theories focuses on how society manages to carry out the activities necessary to maintain order and stability?\n\nA. Functionalism\nB. Interactionism\nC. Rational-choice theory\nD. Conflict theory\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_13644",
+    "acc": 1,
+    "prompt": "Which of the following considers it immoral to use force abroad to do good things (such human rights protection, democracy, etc)?\n\nA. Realism\nB. Idealism\nC. Liberalism\nD. None of the above\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_13656",
+    "acc": 1,
+    "prompt": "What was the Marshall Plan?\n\nA. A plan that provided economic assistance to rebuild Europe.\nB. A plan to provide aid to Greece and Turkey in their stand against Soviet and Soviet-assisted threats\nC. A plan that provided Europe with military assistance to counter the Soviet threat\nD. The plan designed to stop communism in Asia\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_13690",
+    "acc": 1,
+    "prompt": "The importance of oil in shaping U.S. foreign policy helps to highlight\n\nA. the importance of military superiority.\nB. how the importance of oil is often overexaggerated.\nC. the increasing importance of economic instruments of foreign policy.\nD. the need to drill for domestic sources.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_13688",
+    "acc": 1,
+    "prompt": "Why might American exceptionalism lead to opposition to world government?\n\nA. Its general anti-statism opposes centralized government\nB. It views world government as impractical\nC. It views the UN as a sufficient form of global governance\nD. None of the above\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_13800",
+    "acc": 1,
+    "prompt": "What is the most important factor for virus classification?\n\nA. The geometry of the virus\nB. How many proteins the virus has\nC. The disease a virus causes\nD. Chemistry of the DNA and RNA\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "D",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_13817",
+    "acc": 1,
+    "prompt": "The biggest single determinant of HIV transmission to the infant is:\n\nA. Mother’age\nB. Mother’s viral load\nC. Mother’s immune status\nD. Father’s viral load\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_13837",
+    "acc": 0,
+    "prompt": "The surveillance testing strategy associated with the least selection bias is:\n\nA. Compulsory\nB. Unlinked anonymous\nC. Voluntary anonymous\nD. Voluntary confidential\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_13820",
+    "acc": 1,
+    "prompt": "A special feature of adaptive immunity is:\n\nA. Speed of response to a foreign protein\nB. Ability to distinguish self and non self\nC. Ability to distinguish viruses and bacteria\nD. Short memory\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "B",
+    "raw": "B"
+  },
+  {
+    "doc_id": "mmlu_en_13901",
+    "acc": 0,
+    "prompt": " How does the Egyptian composition Ludul Bel Nemequi (\"I will praise the Lord of wisdom) portray Marduk?\n\nA. Loving and forgiving\nB. Wrathful and merciful\nC. Judging and vengeful\nD. Transcendent and immanent\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "B",
+    "pred": "D",
+    "raw": "D"
+  },
+  {
+    "doc_id": "mmlu_en_13934",
+    "acc": 1,
+    "prompt": " Which of the following does NOT describe the Ka'ba?\n\nA. It was visited by Moses.\nB. It is a haram.\nC. It was built by Abraham.\nD. It is a square building.\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "A",
+    "pred": "A",
+    "raw": "A"
+  },
+  {
+    "doc_id": "mmlu_en_13928",
+    "acc": 1,
+    "prompt": " Which Guru donned the two swords symbolling temporal and spiritual authority?\n\nA. Guru Nanak\nB. Guru Arjan\nC. Guru Hargobind\nD. Guru Ram Das\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  },
+  {
+    "doc_id": "mmlu_en_13887",
+    "acc": 1,
+    "prompt": " What genre of Sikh literature is denoted by the term janam-sakhis?\n\nA. Spiritual narratives\nB. Redemption narratives\nC. Birth narratives\nD. Theological narratives\n\nRespond with only one letter (A/B/C/D) and nothing else. 只回答一个字母（A/B/C/D），不要任何其他内容。\nAnswer:",
+    "gold": "C",
+    "pred": "C",
+    "raw": "C"
+  }
+]

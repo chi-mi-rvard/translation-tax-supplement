@@ -1,0 +1,9 @@
+{
+  "model": "qwen-max",
+  "group": "B_zh",
+  "n_items": 100,
+  "n_correct": 97,
+  "n_valid_response": 100,
+  "accuracy": 0.97,
+  "valid_response_rate": 1.0
+}
